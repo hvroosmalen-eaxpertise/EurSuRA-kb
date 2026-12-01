@@ -3263,10 +3263,6 @@ In summary, the calculation of projected lifetime emissions requires a combinati
 
 ## Figures
 
-![Figure 1 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-01.png)
-
-*Figure 1 (p. 1)*
-
 ![Figure 2 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-02.png)
 
 *Figure 2 (p. 6)*
@@ -3330,9 +3326,5 @@ In summary, the calculation of projected lifetime emissions requires a combinati
 ![Figure 15.2 Decision tree for selecting a calculation method for emissions from project finance and debt investments with known use of proceeds](../../assets/figures/scope3_calculation_guidance_0-1/fig-17.png)
 
 *Figure [15.2] Decision tree for selecting a calculation method for emissions from project finance and debt investments with known use of proceeds (p. 147)*
-
-![Figure 18 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-18.png)
-
-*Figure 18 (p. 159)*
 
 <!-- figures:end scope3_calculation_guidance_0-1 -->

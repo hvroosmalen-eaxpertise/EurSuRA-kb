@@ -2438,10 +2438,6 @@ In all its policy research and work with institutions, WRI tries to build bridge
 
 ## Figures
 
-![Figure 1 from corporate-value-chain-accounting-reporing-standard_041613_2](../../assets/figures/corporate-value-chain-accounting-reporing-standard_041613_2/fig-01.png)
-
-*Figure 1 (p. 1)*
-
 ![Figure 2 from corporate-value-chain-accounting-reporing-standard_041613_2](../../assets/figures/corporate-value-chain-accounting-reporing-standard_041613_2/fig-02.png)
 
 *Figure 2 (p. 4)*
@@ -2669,9 +2665,5 @@ In all its policy research and work with institutions, WRI tries to build bridge
 ![Figure 58 from corporate-value-chain-accounting-reporing-standard_041613_2](../../assets/figures/corporate-value-chain-accounting-reporing-standard_041613_2/fig-58.png)
 
 *Figure 58 (p. 150)*
-
-![Figure 59 from corporate-value-chain-accounting-reporing-standard_041613_2](../../assets/figures/corporate-value-chain-accounting-reporing-standard_041613_2/fig-59.png)
-
-*Figure 59 (p. 152)*
 
 <!-- figures:end corporate-value-chain-accounting-reporing-standard_041613_2 -->
