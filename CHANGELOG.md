@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-01
+
+### Added (ingested)
+- **Scope3_Calculation_Guidance_0[1].pdf** → `scope3_calculation_guidance_0[1].md` — Scope 3 Emissions Calculation Guidance (domain: GHG, EFRAG)
+
+- **Most professionals know ESG matters.pdf** → `reports\2026\most-professionals-know-esg-matters.md` — ISO Standards for ESG Implementation (domain: —)
+
+- **Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf** → `reports\2026\corporate-value-chain-accounting-reporing-standard_041613_2.md` — Corporate Value Chain (Scope 3) Accounting and Reporting Standard (domain: GHG, SDG)
+
+---
+
+
 ## 2026-10-23
 
 ### Added (ingested)

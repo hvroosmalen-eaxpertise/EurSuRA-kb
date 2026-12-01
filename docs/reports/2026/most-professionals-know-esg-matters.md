@@ -81,7 +81,7 @@ The real value of these standards comes when they are integrated into everyday d
 - [[Environmental Management Systems]]
 - [[Life Cycle Assessment]]
 - [[Greenhouse Gas Accounting]]
-- [[Corporate Governance]]
+- Corporate Governance
 - [[Sustainable Procurement]]
 
 ## References

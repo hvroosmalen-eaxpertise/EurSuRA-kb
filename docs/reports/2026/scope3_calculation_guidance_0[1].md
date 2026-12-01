@@ -8,7 +8,7 @@ summary: This document provides practical methods for calculating Scope 3 emissi
   of emissions outside direct operations.
 date_added: 2026-12-01
 date_updated: '2026-12-01'
-content_type: guidance
+content_type: report
 domain:
 - GHG
 - EFRAG
@@ -24,6 +24,9 @@ topics:
 - corporate-responsibility
 status: draft
 source_file: Scope3_Calculation_Guidance_0[1].pdf
+source_type: guidance
+report_type: standards-guidance
+source_year: 2013
 ---
 
 # Scope 3 Emissions Calculation Guidance
@@ -64,9 +67,9 @@ The 15 Scope 3 categories are designed to be mutually exclusive, ensuring that c
 
 ### Table [I] Description and boundaries of scope 3 categories (continued)
 
-The [[Scope 3 emissions]] categories outlined above are defined by [[EFRAG]] to ensure consistency and transparency in [[carbon accounting]]. Each category specifies the [[emissions boundary]] that must be considered when calculating [[greenhouse gas emissions]]. For instance, [[purchased goods and services]] encompass all emissions from the extraction, production, and transportation of these goods, excluding those already captured in [[Scope 2]] emissions. Similarly, [[capital goods]] include emissions from the entire lifecycle of these assets up to the point of delivery to the reporting company. 
+The [[Scope 3 emissions]] categories outlined above are defined by [[EFRAG]] to ensure consistency and transparency in [[carbon accounting]]. Each category specifies the emissions boundary that must be considered when calculating [[greenhouse gas emissions]]. For instance, [[purchased goods and services]] encompass all emissions from the extraction, production, and transportation of these goods, excluding those already captured in [[Scope 2]] emissions. Similarly, [[capital goods]] include emissions from the entire lifecycle of these assets up to the point of delivery to the reporting company. 
 
-The [[fuel- and energy-related activities]] category is particularly complex, as it includes emissions from both the production of fuels and the generation of electricity. [[Transmission and distribution (T&D) losses]] are also included, representing emissions associated with energy lost during the [[energy distribution]] process. These boundaries are crucial for accurately quantifying [[Scope 3 emissions]] and ensuring that all relevant [[carbon footprints]] are accounted for.
+The fuel- and energy-related activities category is particularly complex, as it includes emissions from both the production of fuels and the generation of electricity. Transmission and distribution (T&D) losses are also included, representing emissions associated with energy lost during the energy distribution process. These boundaries are crucial for accurately quantifying [[Scope 3 emissions]] and ensuring that all relevant carbon footprints are accounted for.
 
 ## Table [I] Description and boundaries of scope 3 categories (continued)
 
@@ -3187,7 +3190,7 @@ The activity data required includes total quantities of products sold, quantitie
 
 The end-of-life treatment of sold products encompasses emissions associated with the disposal, recycling, or recovery of products after their useful life. These emissions can arise from various processes such as landfilling, incineration, or mechanical and material recovery. The calculation of these emissions requires identifying the end-of-life scenarios and their associated emission factors. 
 
-For each end-of-life scenario, the total emissions can be calculated using the formula: ∑ (number of products sold × emission factor for the end-of-life scenario). The emission factor for each scenario is typically derived from [[life cycle assessment]] data or [[emission factor databases]]. 
+For each end-of-life scenario, the total emissions can be calculated using the formula: ∑ (number of products sold × emission factor for the end-of-life scenario). The emission factor for each scenario is typically derived from [[life cycle assessment]] data or emission factor databases. 
 
 Activity data needed includes the number of products sold and the proportion of products subjected to each end-of-life scenario. Emission factors required are specific to the end-of-life process and may include factors for landfill methane emissions, incineration with energy recovery, or recycling processes. 
 
@@ -3260,75 +3263,75 @@ In summary, the calculation of projected lifetime emissions requires a combinati
 
 ## Figures
 
-![Figure 1 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-01.png)
+![Figure 1 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-01.png)
 
 *Figure 1 (p. 1)*
 
-![Figure 2 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-02.png)
+![Figure 2 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-02.png)
 
 *Figure 2 (p. 6)*
 
-![Figure 3 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-03.png)
+![Figure 3 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-03.png)
 
 *Figure 3 (p. 21)*
 
-![Figure 1.2 Decision tree for selecting a calculation method for emissions from purchased goods and services](assets/figures/scope3_calculation_guidance_0-1/fig-04.png)
+![Figure 1.2 Decision tree for selecting a calculation method for emissions from purchased goods and services](../../assets/figures/scope3_calculation_guidance_0-1/fig-04.png)
 
 *Figure [1.2] Decision tree for selecting a calculation method for emissions from purchased goods and services (p. 23)*
 
-![Figure 5 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-05.png)
+![Figure 5 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-05.png)
 
 *Figure 5 (p. 43)*
 
-![Figure 4.1 Decision tree for selecting a calculation method for emissions from upstream transportation](assets/figures/scope3_calculation_guidance_0-1/fig-06.png)
+![Figure 4.1 Decision tree for selecting a calculation method for emissions from upstream transportation](../../assets/figures/scope3_calculation_guidance_0-1/fig-06.png)
 
 *Figure [4.1] Decision tree for selecting a calculation method for emissions from upstream transportation (p. 51)*
 
-![Figure 7 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-07.png)
+![Figure 7 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-07.png)
 
 *Figure 7 (p. 63)*
 
-![Figure 4.2 Decision tree for selecting a calculation method for emissions from upstream distribution](assets/figures/scope3_calculation_guidance_0-1/fig-08.png)
+![Figure 4.2 Decision tree for selecting a calculation method for emissions from upstream distribution](../../assets/figures/scope3_calculation_guidance_0-1/fig-08.png)
 
 *Figure [4.2] Decision tree for selecting a calculation method for emissions from upstream distribution (p. 67)*
 
-![Figure 5.2 Decision tree for selecting a calculation method for emissions from waste generated in operations](assets/figures/scope3_calculation_guidance_0-1/fig-09.png)
+![Figure 5.2 Decision tree for selecting a calculation method for emissions from waste generated in operations](../../assets/figures/scope3_calculation_guidance_0-1/fig-09.png)
 
 *Figure [5.2] Decision tree for selecting a calculation method for emissions from waste generated in operations (p. 73)*
 
-![Figure 10 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-10.png)
+![Figure 10 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-10.png)
 
 *Figure 10 (p. 79)*
 
-![Figure 6.1 Decision tree for selecting a calculation method for emissions from business travel](assets/figures/scope3_calculation_guidance_0-1/fig-11.png)
+![Figure 6.1 Decision tree for selecting a calculation method for emissions from business travel](../../assets/figures/scope3_calculation_guidance_0-1/fig-11.png)
 
 *Figure [6.1] Decision tree for selecting a calculation method for emissions from business travel (p. 82)*
 
-![Figure 7.1 Decision tree for selecting a calculation method for emissions from employee commuting](assets/figures/scope3_calculation_guidance_0-1/fig-12.png)
+![Figure 7.1 Decision tree for selecting a calculation method for emissions from employee commuting](../../assets/figures/scope3_calculation_guidance_0-1/fig-12.png)
 
 *Figure [7.1] Decision tree for selecting a calculation method for emissions from employee commuting (p. 88)*
 
-![Figure 8.1 Decision tree for selecting a calculation method for emissions from upstream leased assets](assets/figures/scope3_calculation_guidance_0-1/fig-13.png)
+![Figure 8.1 Decision tree for selecting a calculation method for emissions from upstream leased assets](../../assets/figures/scope3_calculation_guidance_0-1/fig-13.png)
 
 *Figure [8.1] Decision tree for selecting a calculation method for emissions from upstream leased assets (p. 95)*
 
-![Figure 14 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-14.png)
+![Figure 14 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-14.png)
 
 *Figure 14 (p. 103)*
 
-![Figure 10.1 Decision tree for selecting a calculation method for emissions from processing of sold products](assets/figures/scope3_calculation_guidance_0-1/fig-15.png)
+![Figure 10.1 Decision tree for selecting a calculation method for emissions from processing of sold products](../../assets/figures/scope3_calculation_guidance_0-1/fig-15.png)
 
 *Figure [10.1] Decision tree for selecting a calculation method for emissions from processing of sold products (p. 107)*
 
-![Figure 15.1 Decision tree for selecting a calculation method for emissions from equity investments](assets/figures/scope3_calculation_guidance_0-1/fig-16.png)
+![Figure 15.1 Decision tree for selecting a calculation method for emissions from equity investments](../../assets/figures/scope3_calculation_guidance_0-1/fig-16.png)
 
 *Figure [15.1] Decision tree for selecting a calculation method for emissions from equity investments (p. 141)*
 
-![Figure 15.2 Decision tree for selecting a calculation method for emissions from project finance and debt investments with known use of proceeds](assets/figures/scope3_calculation_guidance_0-1/fig-17.png)
+![Figure 15.2 Decision tree for selecting a calculation method for emissions from project finance and debt investments with known use of proceeds](../../assets/figures/scope3_calculation_guidance_0-1/fig-17.png)
 
 *Figure [15.2] Decision tree for selecting a calculation method for emissions from project finance and debt investments with known use of proceeds (p. 147)*
 
-![Figure 18 from scope3_calculation_guidance_0-1](assets/figures/scope3_calculation_guidance_0-1/fig-18.png)
+![Figure 18 from scope3_calculation_guidance_0-1](../../assets/figures/scope3_calculation_guidance_0-1/fig-18.png)
 
 *Figure 18 (p. 159)*
 

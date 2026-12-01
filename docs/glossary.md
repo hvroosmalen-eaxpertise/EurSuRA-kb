@@ -7,6 +7,8 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+---
+
 ### 2030 Agenda for Sustainable Development
 
 **Definition:** A United Nations plan of action for people, planet, and prosperity, adopted in 2015, which includes 17 Sustainable Development Goals (SDGs) to be achieved by 2030.
@@ -208,26 +210,26 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Anti-Bribery Management Systems
 
-**Definition:** A framework for preventing and mitigating the risk of bribery within an organization to ensure ethical business practices and compliance.  
-**Domain:** General  
-**Synonyms:** Anti-bribery system  
-**Abbreviation:** none  
-**Related terms:** ISO 37001, Corporate Governance, Risk Management  
+**Definition:** A framework for preventing and mitigating the risk of bribery within an organization to ensure ethical business practices and compliance.
+**Domain:** General
+**Synonyms:** Anti-bribery system
+**Abbreviation:** none
+**Related terms:** ISO 37001, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
 
 ### Assurance
 
-**Definition:** A process to verify the accuracy and reliability of reported greenhouse gas emissions data.  
+**Definition:** A process to verify the accuracy and reliability of reported greenhouse gas emissions data.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Reporting and Assurance, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Reporting and Assurance, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -845,15 +847,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Carbon Dioxide (CO₂)
 
-**Definition:** A greenhouse gas primarily emitted through the burning of fossil fuels, deforestation, and other industrial processes.  
+**Definition:** A greenhouse gas primarily emitted through the burning of fossil fuels, deforestation, and other industrial processes.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** CO₂  
+**Abbreviation:** CO₂
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -1013,11 +1015,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Carbon Footprint
 
-**Definition:** The total amount of greenhouse gas emissions associated with a product, service, or organization, calculated across all stages of its life cycle.  
-**Domain:** General  
-**Synonyms:** Product carbon footprint  
-**Abbreviation:** CF  
-**Related terms:** ISO 14067, Life Cycle Assessment, Greenhouse Gas Accounting  
+**Definition:** The total amount of greenhouse gas emissions associated with a product, service, or organization, calculated across all stages of its life cycle.
+**Domain:** General
+**Synonyms:** Product carbon footprint
+**Abbreviation:** CF
+**Related terms:** ISO 14067, Life Cycle Assessment, Greenhouse Gas Accounting
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -1774,11 +1776,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Compliance Management Systems
 
-**Definition:** A standard for managing an organization's compliance with legal and regulatory requirements to ensure ethical and lawful operations.  
-**Domain:** General  
-**Synonyms:** Compliance system  
-**Abbreviation:** none  
-**Related terms:** ISO 37301, Corporate Governance, Risk Management  
+**Definition:** A standard for managing an organization's compliance with legal and regulatory requirements to ensure ethical and lawful operations.
+**Domain:** General
+**Synonyms:** Compliance system
+**Abbreviation:** none
+**Related terms:** ISO 37301, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -2053,15 +2055,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Corporate Value Chain (Scope 3) Accounting and Reporting Standard
 
-**Definition:** A framework for quantifying and reporting greenhouse gas emissions from activities along a company's value chain, specifically Scope 3 emissions.  
+**Definition:** A framework for quantifying and reporting greenhouse gas emissions from activities along a company's value chain, specifically Scope 3 emissions.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** GHG Protocol, Scope 3 emissions, Greenhouse Gas Protocol Corporate Standard  
+**Related terms:** GHG Protocol, Scope 3 emissions, Greenhouse Gas Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.1, 2004
 
@@ -2177,11 +2179,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Customer Satisfaction and Complaints Handling
 
-**Definition:** A standard for managing customer satisfaction and addressing complaints to improve service quality and stakeholder relationships.  
-**Domain:** General  
-**Synonyms:** Customer service management  
-**Abbreviation:** none  
-**Related terms:** ISO 10002, Social Responsibility, Stakeholder Engagement  
+**Definition:** A standard for managing customer satisfaction and addressing complaints to improve service quality and stakeholder relationships.
+**Domain:** General
+**Synonyms:** Customer service management
+**Abbreviation:** none
+**Related terms:** ISO 10002, Social Responsibility, Stakeholder Engagement
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -2255,15 +2257,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Data Quality
 
-**Definition:** The accuracy, completeness, and reliability of data used in greenhouse gas accounting and reporting.  
+**Definition:** The accuracy, completeness, and reliability of data used in greenhouse gas accounting and reporting.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Accounting and Reporting Principles, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Accounting and Reporting Principles, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -3008,11 +3010,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Energy Management Systems (EnMS)
 
-**Definition:** A framework for improving energy performance and managing energy use to achieve energy efficiency and sustainability goals.  
-**Domain:** General  
-**Synonyms:** Energy Management System  
-**Abbreviation:** EnMS  
-**Related terms:** ISO 50001, Environmental Management Systems, Greenhouse Gas Accounting  
+**Definition:** A framework for improving energy performance and managing energy use to achieve energy efficiency and sustainability goals.
+**Domain:** General
+**Synonyms:** Energy Management System
+**Abbreviation:** EnMS
+**Related terms:** ISO 50001, Environmental Management Systems, Greenhouse Gas Accounting
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -3151,11 +3153,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Environmental Management Systems (EMS)
 
-**Definition:** A structured approach for an organization to manage its environmental responsibilities in a systematic and continuous improvement manner.  
-**Domain:** General  
-**Synonyms:** Environmental Management System  
-**Abbreviation:** EMS  
-**Related terms:** ISO 14001, Life Cycle Assessment, Greenhouse Gas Accounting  
+**Definition:** A structured approach for an organization to manage its environmental responsibilities in a systematic and continuous improvement manner.
+**Domain:** General
+**Synonyms:** Environmental Management System
+**Abbreviation:** EMS
+**Related terms:** ISO 14001, Life Cycle Assessment, Greenhouse Gas Accounting
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -3271,11 +3273,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Environmental, Social, and Governance (ESG)
 
-**Definition:** A framework encompassing environmental, social, and governance factors that organizations use to manage their impact and align with stakeholder expectations.  
-**Domain:** General  
-**Synonyms:** ESG criteria, ESG factors  
-**Abbreviation:** ESG  
-**Related terms:** Environmental Management Systems (EMS), Social Responsibility, Corporate Governance  
+**Definition:** A framework encompassing environmental, social, and governance factors that organizations use to manage their impact and align with stakeholder expectations.
+**Domain:** General
+**Synonyms:** ESG criteria, ESG factors
+**Abbreviation:** ESG
+**Related terms:** Environmental Management Systems (EMS), Social Responsibility, Corporate Governance
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -4578,15 +4580,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### GHG Protocol Corporate Standard
 
-**Definition:** A standard for developing and reporting a company-wide greenhouse gas inventory, classifying emissions into three scopes.  
+**Definition:** A standard for developing and reporting a company-wide greenhouse gas inventory, classifying emissions into three scopes.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.3, 2004
 
@@ -4739,11 +4741,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Governance of Organizations
 
-**Definition:** A framework for guiding the structure, operations, and accountability of an organization to ensure ethical behavior, transparency, and effective decision-making.  
-**Domain:** General  
-**Synonyms:** Organizational governance  
-**Abbreviation:** none  
-**Related terms:** ISO 37000, Corporate Governance, Risk Management  
+**Definition:** A framework for guiding the structure, operations, and accountability of an organization to ensure ethical behavior, transparency, and effective decision-making.
+**Domain:** General
+**Synonyms:** Organizational governance
+**Abbreviation:** none
+**Related terms:** ISO 37000, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -4883,44 +4885,28 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Greenhouse Gas (GHG) Protocol
-
-**Definition:** A multi-stakeholder partnership that develops internationally accepted standards for greenhouse gas accounting and reporting.  
-
-**Domain:** General  
-
-**Synonyms:** None  
-
-**Abbreviation:** GHG  
-
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol Corporate Standard  
-
-**Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.3, 2004
-
----
-
 ### Greenhouse Gas Accounting
 
-**Definition:** A process for quantifying, monitoring, and reporting greenhouse gas emissions to assess and manage an organization's environmental impact.  
-**Domain:** General  
-**Synonyms:** GHG accounting  
-**Abbreviation:** GHG  
-**Related terms:** ISO 14064, Carbon Footprint, Environmental Management Systems  
+**Definition:** A process for quantifying, monitoring, and reporting greenhouse gas emissions to assess and manage an organization's environmental impact.
+**Domain:** General
+**Synonyms:** GHG accounting
+**Abbreviation:** GHG
+**Related terms:** ISO 14064, Carbon Footprint, Environmental Management Systems
 **Source:** Most professionals know ESG matters.pdf
 
 ---
 
 ### Greenhouse Gas Inventory
 
-**Definition:** A comprehensive record of a company's greenhouse gas emissions, including direct and indirect emissions across all scopes.  
+**Definition:** A comprehensive record of a company's greenhouse gas emissions, including direct and indirect emissions across all scopes.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.3, 2004
 
@@ -5135,11 +5121,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Human Capital Reporting
 
-**Definition:** A process for reporting on an organization's workforce, including demographics, performance, and development, to enhance transparency and accountability.  
-**Domain:** General  
-**Synonyms:** Human capital disclosure  
-**Abbreviation:** none  
-**Related terms:** ISO 30414, Social Responsibility, Corporate Governance  
+**Definition:** A process for reporting on an organization's workforce, including demographics, performance, and development, to enhance transparency and accountability.
+**Domain:** General
+**Synonyms:** Human capital disclosure
+**Abbreviation:** none
+**Related terms:** ISO 30414, Social Responsibility, Corporate Governance
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -5200,15 +5186,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Hydrofluorocarbons (HFCs)
 
-**Definition:** A group of synthetic greenhouse gases used in refrigeration and air conditioning systems.  
+**Definition:** A group of synthetic greenhouse gases used in refrigeration and air conditioning systems.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** HFCs  
+**Abbreviation:** HFCs
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -5390,11 +5376,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Information Security Management Systems (ISMS)
 
-**Definition:** A framework for managing information security risks to protect an organization's data and digital assets.  
-**Domain:** General  
-**Synonyms:** Information security system  
-**Abbreviation:** ISMS  
-**Related terms:** ISO/IEC 27001, Corporate Governance, Risk Management  
+**Definition:** A framework for managing information security risks to protect an organization's data and digital assets.
+**Domain:** General
+**Synonyms:** Information security system
+**Abbreviation:** ISMS
+**Related terms:** ISO/IEC 27001, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -6012,17 +5998,6 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Life Cycle Assessment (LCA)
-
-**Definition:** A method for evaluating the environmental impacts of products and services throughout their life cycle, from raw material acquisition to disposal.  
-**Domain:** General  
-**Synonyms:** Life Cycle Analysis  
-**Abbreviation:** LCA  
-**Related terms:** ISO 14040, ISO 14044, Environmental Management Systems  
-**Source:** Most professionals know ESG matters.pdf
-
----
-
 ### Limited Assurance
 
 **Definition:** An assurance engagement level under which a practitioner expresses a conclusion that no material misstatements have come to attention, representing a lower level of scrutiny than reasonable assurance, mandated for sustainability statements under the initial phase of the CSRD framework.
@@ -6334,15 +6309,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Methane (CH₄)
 
-**Definition:** A potent greenhouse gas emitted from agricultural activities, landfills, and fossil fuel production.  
+**Definition:** A potent greenhouse gas emitted from agricultural activities, landfills, and fossil fuel production.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** CH₄  
+**Abbreviation:** CH₄
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -6350,15 +6325,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Methodology
 
-**Definition:** A systematic approach or set of procedures used to quantify and report greenhouse gas emissions.  
+**Definition:** A systematic approach or set of procedures used to quantify and report greenhouse gas emissions.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, GHG Protocol, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, GHG Protocol, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -6738,15 +6713,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Nitrous Oxide (N₂O)
 
-**Definition:** A greenhouse gas primarily emitted from agricultural and industrial activities, including the use of fertilizers.  
+**Definition:** A greenhouse gas primarily emitted from agricultural and industrial activities, including the use of fertilizers.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** N₂O  
+**Abbreviation:** N₂O
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -6837,11 +6812,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Occupational Health and Safety Management Systems (OHSMS)
 
-**Definition:** A framework for managing occupational health and safety risks to ensure a safe and healthy workplace environment.  
-**Domain:** General  
-**Synonyms:** OHS management system  
-**Abbreviation:** OHSMS  
-**Related terms:** ISO 45001, Social Responsibility, Risk Management  
+**Definition:** A framework for managing occupational health and safety risks to ensure a safe and healthy workplace environment.
+**Domain:** General
+**Synonyms:** OHS management system
+**Abbreviation:** OHSMS
+**Related terms:** ISO 45001, Social Responsibility, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -7119,15 +7094,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Perfluorocarbons (PFCs)
 
-**Definition:** A group of synthetic greenhouse gases used in various industrial processes, including semiconductor manufacturing.  
+**Definition:** A group of synthetic greenhouse gases used in various industrial processes, including semiconductor manufacturing.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** PFCs  
+**Abbreviation:** PFCs
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -7863,15 +7838,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Reporting
 
-**Definition:** The process of disclosing greenhouse gas emissions data in a standardized and transparent manner.  
+**Definition:** The process of disclosing greenhouse gas emissions data in a standardized and transparent manner.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** None  
+**Abbreviation:** None
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Reporting and Assurance, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Reporting and Assurance, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -7980,11 +7955,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Risk Management Guidelines
 
-**Definition:** A set of guidelines for managing risks across an organization to ensure resilience, accountability, and informed decision-making.  
-**Domain:** General  
-**Synonyms:** Risk management framework  
-**Abbreviation:** none  
-**Related terms:** ISO 31000, Corporate Governance, Compliance Management Systems  
+**Definition:** A set of guidelines for managing risks across an organization to ensure resilience, accountability, and informed decision-making.
+**Domain:** General
+**Synonyms:** Risk management framework
+**Abbreviation:** none
+**Related terms:** ISO 31000, Corporate Governance, Compliance Management Systems
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -8416,11 +8391,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Social Responsibility
 
-**Definition:** The obligation of organizations to act in ways that are ethical, beneficial, and sustainable for society, including considerations of human rights, labor practices, and community engagement.  
-**Domain:** General  
-**Synonyms:** Corporate social responsibility  
-**Abbreviation:** none  
-**Related terms:** ISO 26000, Human Capital Reporting, Sustainable Procurement  
+**Definition:** The obligation of organizations to act in ways that are ethical, beneficial, and sustainable for society, including considerations of human rights, labor practices, and community engagement.
+**Domain:** General
+**Synonyms:** Corporate social responsibility
+**Abbreviation:** none
+**Related terms:** ISO 26000, Human Capital Reporting, Sustainable Procurement
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -8875,15 +8850,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Sulphur Hexafluoride (SF₆)
 
-**Definition:** A potent greenhouse gas used in electrical insulation and other industrial applications.  
+**Definition:** A potent greenhouse gas used in electrical insulation and other industrial applications.
 
-**Domain:** General  
+**Domain:** General
 
-**Synonyms:** None  
+**Synonyms:** None
 
-**Abbreviation:** SF₆  
+**Abbreviation:** SF₆
 
-**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard  
+**Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Greenhouse Gas Inventory, GHG Protocol Corporate Standard
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.5, 2004
 
@@ -9276,11 +9251,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Sustainable Procurement
 
-**Definition:** A process for integrating sustainability considerations into procurement decisions to promote responsible sourcing and environmental and social benefits.  
-**Domain:** General  
-**Synonyms:** Sustainable purchasing  
-**Abbreviation:** none  
-**Related terms:** ISO 20400, Social Responsibility, Environmental Management Systems  
+**Definition:** A process for integrating sustainability considerations into procurement decisions to promote responsible sourcing and environmental and social benefits.
+**Domain:** General
+**Synonyms:** Sustainable purchasing
+**Abbreviation:** none
+**Related terms:** ISO 20400, Social Responsibility, Environmental Management Systems
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -10214,11 +10189,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Water Footprint Assessment
 
-**Definition:** A method for assessing the water usage and impact associated with products and services throughout their life cycle.  
-**Domain:** General  
-**Synonyms:** Water footprint  
-**Abbreviation:** WF  
-**Related terms:** ISO 14046, Life Cycle Assessment, Environmental Management Systems  
+**Definition:** A method for assessing the water usage and impact associated with products and services throughout their life cycle.
+**Domain:** General
+**Synonyms:** Water footprint
+**Abbreviation:** WF
+**Related terms:** ISO 14046, Life Cycle Assessment, Environmental Management Systems
 **Source:** Most professionals know ESG matters.pdf
 
 ---
@@ -10292,11 +10267,11 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Whistleblowing Management Systems
 
-**Definition:** A standard for managing whistleblowing processes to ensure transparency, accountability, and the protection of individuals who report wrongdoing.  
-**Domain:** General  
-**Synonyms:** Whistleblowing system  
-**Abbreviation:** none  
-**Related terms:** ISO 37002, Corporate Governance, Risk Management  
+**Definition:** A standard for managing whistleblowing processes to ensure transparency, accountability, and the protection of individuals who report wrongdoing.
+**Domain:** General
+**Synonyms:** Whistleblowing system
+**Abbreviation:** none
+**Related terms:** ISO 37002, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
 
 ---
