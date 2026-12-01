@@ -56,6 +56,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{E3364E31-7
 		docs\catalog.md = docs\catalog.md
 		docs\cross-reference-matrix.md = docs\cross-reference-matrix.md
 		docs\glossary.md = docs\glossary.md
+		docs\scope3_calculation_guidance_0[1].md = docs\scope3_calculation_guidance_0[1].md
 		docs\sdg-summary.md = docs\sdg-summary.md
 	EndProjectSection
 EndProject
@@ -112,6 +113,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2026", "2026", "{2D6AB9A8-5
 		docs\reports\2026\carbon_sequestration_methodology_benefit.md = docs\reports\2026\carbon_sequestration_methodology_benefit.md
 		docs\reports\2026\collaborative_networks_in_industry_4_0_a.md = docs\reports\2026\collaborative_networks_in_industry_4_0_a.md
 		docs\reports\2026\corp.sust.strategies-specialissuesd_original.md = docs\reports\2026\corp.sust.strategies-specialissuesd_original.md
+		docs\reports\2026\corporate-value-chain-accounting-reporing-standard_041613_2.md = docs\reports\2026\corporate-value-chain-accounting-reporing-standard_041613_2.md
 		docs\reports\2026\corporate_social_responsibility_applying_sustainab.md = docs\reports\2026\corporate_social_responsibility_applying_sustainab.md
 		docs\reports\2026\corporate_sustainability_strategies_are.md = docs\reports\2026\corporate_sustainability_strategies_are.md
 		docs\reports\2026\corporate_sustainability_strategy_bridgi.md = docs\reports\2026\corporate_sustainability_strategy_bridgi.md
@@ -136,6 +138,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2026", "2026", "{2D6AB9A8-5
 		docs\reports\2026\international_law_and_climate_induced_mi.md = docs\reports\2026\international_law_and_climate_induced_mi.md
 		docs\reports\2026\management_accounting_as_a_strategic_dec.md = docs\reports\2026\management_accounting_as_a_strategic_dec.md
 		docs\reports\2026\modeling_corporate_sustainability_strate.md = docs\reports\2026\modeling_corporate_sustainability_strate.md
+		docs\reports\2026\most-professionals-know-esg-matters.md = docs\reports\2026\most-professionals-know-esg-matters.md
 		docs\reports\2026\oeso-richtlijnen+nederlandse+vertaling.md = docs\reports\2026\oeso-richtlijnen+nederlandse+vertaling.md
 		docs\reports\2026\online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md = docs\reports\2026\online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md
 		docs\reports\2026\q&a-nav-webinair-vsme_marlou-en-esther.md = docs\reports\2026\q&a-nav-webinair-vsme_marlou-en-esther.md
@@ -162,6 +165,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2026", "2026", "{2D6AB9A8-5
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "standards", "standards", "{5F0A2697-D330-5CE6-9D0A-9BE32690AABA}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csddd", "csddd", "{99386F18-7F77-5C65-9F4D-8B0971012D60}"
+	ProjectSection(SolutionItems) = preProject
+		docs\standards\csddd\index.md = docs\standards\csddd\index.md
+	EndProjectSection
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csrd", "csrd", "{AB780F06-F178-5B55-9DA3-508C3ADD7DC5}"
 	ProjectSection(SolutionItems) = preProject
 		docs\standards\csrd\index.md = docs\standards\csrd\index.md
@@ -180,6 +188,16 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ghg-protocol", "ghg-protocol", "{3E333007-9C28-5279-813B-93E7CD968465}"
 	ProjectSection(SolutionItems) = preProject
 		docs\standards\ghg-protocol\index.md = docs\standards\ghg-protocol\index.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "issb", "issb", "{2CB2C62B-E443-5A6D-AEBD-16CF98B6585B}"
+	ProjectSection(SolutionItems) = preProject
+		docs\standards\issb\index.md = docs\standards\issb\index.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sfdr", "sfdr", "{555D943C-C48C-54DF-B5D8-1C6992DE7A1A}"
+	ProjectSection(SolutionItems) = preProject
+		docs\standards\sfdr\index.md = docs\standards\sfdr\index.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "vsme", "vsme", "{038C4B6A-C245-5111-AE90-AA117A92CDE2}"
@@ -207,10 +225,13 @@ Global
 		{F5269B7C-ED29-5329-90B9-F5E44B4CB22E} = {9E8DF812-D56D-53BE-9373-95608F73C1C2}
 		{2D6AB9A8-5844-51FA-80DA-36FA1DE8AAB1} = {9E8DF812-D56D-53BE-9373-95608F73C1C2}
 		{5F0A2697-D330-5CE6-9D0A-9BE32690AABA} = {E3364E31-74ED-59BC-A458-702C8FF4D647}
+		{99386F18-7F77-5C65-9F4D-8B0971012D60} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 		{AB780F06-F178-5B55-9DA3-508C3ADD7DC5} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 		{271012EF-917F-5FA5-8E42-467F793444C1} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 		{C940139B-D447-53C4-B437-BE3FC5EEA8E0} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 		{3E333007-9C28-5279-813B-93E7CD968465} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
+		{2CB2C62B-E443-5A6D-AEBD-16CF98B6585B} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
+		{555D943C-C48C-54DF-B5D8-1C6992DE7A1A} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 		{038C4B6A-C245-5111-AE90-AA117A92CDE2} = {5F0A2697-D330-5CE6-9D0A-9BE32690AABA}
 	EndGlobalSection
 EndGlobal

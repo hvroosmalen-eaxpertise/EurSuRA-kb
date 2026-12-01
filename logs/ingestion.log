@@ -333,3 +333,18 @@
 2026-10-23T12:04:16 [INFO] EXTRACTED 67K chars from The_Sustainability_Balanced_Scorecard_li.pdf
 2026-10-23T12:06:50 [INFO] WRITTEN docs\reports\2026\the_sustainability_balanced_scorecard_li.md
 2026-10-23T12:07:07 [INFO] DONE The_Sustainability_Balanced_Scorecard_li.pdf → the_sustainability_balanced_scorecard_li.md
+2026-12-01T09:33:08 [INFO] START Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
+2026-12-01T09:41:31 [INFO] EXTRACTED 442K chars from Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
+2026-12-01T12:40:37 [INFO] FIGURES 59 saved for Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
+2026-12-01T12:40:37 [INFO] WRITTEN docs\reports\2026\corporate-value-chain-accounting-reporing-standard_041613_2.md
+2026-12-01T12:44:53 [INFO] DONE Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf → corporate-value-chain-accounting-reporing-standard_041613_2.md
+2026-12-01T12:44:53 [INFO] START Most professionals know ESG matters.pdf
+2026-12-01T12:45:12 [INFO] EXTRACTED 2K chars from Most professionals know ESG matters.pdf
+2026-12-01T12:48:09 [INFO] FIGURES 0 saved for Most professionals know ESG matters.pdf
+2026-12-01T12:48:09 [INFO] WRITTEN docs\reports\2026\most-professionals-know-esg-matters.md
+2026-12-01T12:51:56 [INFO] DONE Most professionals know ESG matters.pdf → most-professionals-know-esg-matters.md
+2026-12-01T12:51:56 [INFO] START Scope3_Calculation_Guidance_0[1].pdf
+2026-12-01T12:58:20 [INFO] EXTRACTED 543K chars from Scope3_Calculation_Guidance_0[1].pdf
+2026-12-01T17:06:04 [INFO] FIGURES 18 saved for Scope3_Calculation_Guidance_0[1].pdf
+2026-12-01T17:06:04 [INFO] WRITTEN docs\scope3_calculation_guidance_0[1].md
+2026-12-01T17:12:30 [INFO] DONE Scope3_Calculation_Guidance_0[1].pdf → scope3_calculation_guidance_0[1].md
