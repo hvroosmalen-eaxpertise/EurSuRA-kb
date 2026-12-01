@@ -212,3 +212,15 @@
 2026-10-23T12:06:50 [INFO] STYLE_APPLIED The_Sustainability_Balanced_Scorecard_li.pdf
 2026-10-23T12:06:50 [INFO] TAGGED The_Sustainability_Balanced_Scorecard_li.pdf → domain=None
 2026-10-23T12:07:07 [INFO] GLOSSARY_UPSERT 1 entries
+2026-12-01T12:40:08 [INFO] STYLE_APPLIED Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
+2026-12-01T12:40:08 [INFO] TAGGED Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf → domain=['GHG Protocol', 'SDG']
+2026-12-01T12:40:08 [INFO] OWN_PAGE Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf: standard → report (article longer than the merge limit)
+2026-12-01T12:44:53 [INFO] GLOSSARY_UPSERT 15 entries
+2026-12-01T12:48:09 [INFO] STYLE_APPLIED Most professionals know ESG matters.pdf
+2026-12-01T12:48:09 [INFO] TAGGED Most professionals know ESG matters.pdf → domain=None
+2026-12-01T12:48:09 [INFO] OWN_PAGE Most professionals know ESG matters.pdf: standard → report (no recognised domain)
+2026-12-01T12:51:56 [INFO] GLOSSARY_UPSERT 18 entries
+2026-12-01T12:58:20 [WARN] LARGE_SOURCE Scope3_Calculation_Guidance_0[1].pdf: 543K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-01T17:06:00 [INFO] STYLE_APPLIED Scope3_Calculation_Guidance_0[1].pdf
+2026-12-01T17:06:00 [INFO] TAGGED Scope3_Calculation_Guidance_0[1].pdf → domain=['GHG Protocol', 'EFRAG']
+2026-12-01T17:12:30 [INFO] GLOSSARY_UPSERT 17 entries
