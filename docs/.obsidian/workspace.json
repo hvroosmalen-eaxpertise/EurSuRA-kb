@@ -13,13 +13,58 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "reports/2026/carbon_sequestration_methodology_benefit.md",
+                "file": "glossary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "carbon_sequestration_methodology_benefit"
-            }
+              "title": "glossary"
+            },
+            "group": "a4c9a370e123c838"
+          }
+        ]
+      },
+      {
+        "id": "4e64afbd56c958a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a74209bd003fb2a",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "glossary.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Grafiek van glossary"
+            },
+            "group": "a4c9a370e123c838"
           }
         ]
       }
@@ -99,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "reports/2026/carbon_sequestration_methodology_benefit.md",
+                "file": "glossary.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +163,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "reports/2026/carbon_sequestration_methodology_benefit.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +205,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "reports/2026/carbon_sequestration_methodology_benefit.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +233,13 @@
   },
   "active": "1f2acdb23db3b2dc",
   "lastOpenFiles": [
+    "Stakeholder Theory.md",
+    "TCFD.md",
+    "glossary.md",
+    "Ecodesign Regulation.md",
+    "reports/2026/carbon_sequestration_methodology_benefit.md",
     "Naamloos.md",
     "Naamloos",
-    "reports/2026/carbon_sequestration_methodology_benefit.md",
     "reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md",
     "frameworks/gri/index.md"
   ]
