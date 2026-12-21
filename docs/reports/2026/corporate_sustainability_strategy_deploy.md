@@ -22,9 +22,12 @@ topics:
 status: draft
 source_file: Corporate_sustainability_strategy_deploy.pdf
 source_type: case_study
+report_type: academic
 ---
 
 # Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri
+
+*Source: Roche, K. E., & Baumgartner, R. J. (2025). Corporate sustainability strategy deployment: A case study on the implementation of corporate sustainability using hoshin kanri. Corporate Social Responsibility and Environmental Management, 32, 927–946. <https://doi.org/10.1002/csr.2959>. © 2024 The Author(s). Licensed under the Creative Commons Attribution-NonCommercial License (CC BY-NC). Text adapted and partly summarised for this knowledge base.*
 
 Corporate sustainability (CS) strategy deployment remains a significant challenge for companies, particularly in linking operational activities to broader sustainability goals. This article presents a case study of a medium-sized company that implemented a CS strategy using the hoshin kanri (HoK) framework, a management system for strategy deployment. The study highlights the prerequisites and challenges of successful CS implementation and proposes a framework that integrates stakeholder, systems, and dynamic capabilities perspectives.
 
