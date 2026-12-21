@@ -21,11 +21,22 @@ Behaviour:
 
 import os
 import re
+import sys
 import logging
 from pathlib import Path, PurePosixPath
 
 from markdown.extensions.toc import slugify
 from mkdocs.structure.files import File
+
+# Shared kb-framework code. Optional: the site also builds without kb-framework,
+# or with a version that has no chat_autostart yet.
+_FRAMEWORK_PIPELINE = Path(__file__).resolve().parent.parent / "kb-framework" / "pipeline"
+if str(_FRAMEWORK_PIPELINE) not in sys.path:
+    sys.path.append(str(_FRAMEWORK_PIPELINE))
+try:
+    import chat_autostart
+except ImportError:
+    chat_autostart = None
 
 log = logging.getLogger("mkdocs.plugins.eursura.wikilinks")
 
@@ -325,6 +336,19 @@ def _build_reports_index(docs_dir):
                 (str(title), rel, rtype))
 
 
+def on_startup(command, dirty, **kwargs):
+    """Start the "Ask the KB" chat server together with ``mkdocs serve``
+    (not for ``build``; see kb-framework/pipeline/chat_autostart.py)."""
+    if chat_autostart:
+        chat_autostart.start(Path(__file__).parent, command, log=log.info)
+
+
+def on_shutdown(**kwargs):
+    """Stop the chat server again, if on_startup started it."""
+    if chat_autostart:
+        chat_autostart.stop()
+
+
 def on_files(files, config, **kwargs):
     """Expose every ingested source in ``pipeline/processed/`` (PDF or Markdown)
     under ``assets/sources/`` so report pages can link back to the original
@@ -360,13 +384,14 @@ def on_config(config, **kwargs):
     # watched, so an unconditional rewrite touches the file on every build and
     # triggers an endless rebuild loop.
     fw_dir = Path(docs_dir).parent / ".." / "kb-framework"
-    local = Path(docs_dir) / "assets" / "javascripts" / "mermaid-toolbar.js"
-    source = fw_dir / "assets" / "javascripts" / "mermaid-toolbar.js"
-    if source.exists():
-        content = source.read_bytes()
-        if not local.exists() or local.read_bytes() != content:
-            local.parent.mkdir(parents=True, exist_ok=True)
-            local.write_bytes(content)
+    for name in ("mermaid-toolbar.js", "kb-chat.js"):
+        local = Path(docs_dir) / "assets" / "javascripts" / name
+        source = fw_dir / "assets" / "javascripts" / name
+        if source.exists():
+            content = source.read_bytes()
+            if not local.exists() or local.read_bytes() != content:
+                local.parent.mkdir(parents=True, exist_ok=True)
+                local.write_bytes(content)
     LINK_INDEX.clear()
     # Priority order (first wins): manual aliases, page titles, glossary terms, slugs.
     for key, target in MANUAL_ALIASES.items():

@@ -23,6 +23,14 @@ enrich:
     synthesis: ollama-xl    # cross-domain insight pages (query.py)
     lint:      ollama-xl    # deep contradiction check (lint.py --deep)
 
+# "Ask the KB" chatbot (kb-framework/pipeline/chat.py), answers locally via Ollama.
+# The port must match docs/assets/javascripts/kb-chat-config.js.
+chat:
+  autostart: true       # `mkdocs serve` starts and stops the chat server too (hooks.py)
+  port: 8004
+  model: qwen3.5:4b
+  embed_model: bge-m3   # multilingual: English and Dutch pages and questions
+
 lint:
   hard_fail: [ORPHAN, STALE, GLOSSDUP, GLOSSFMT, UNREVIEWED]  # kinds that fail CI; XREF and CONTRADICTION are advisory
   ignore_terms:                   # glossary terms too common to require wikilinking

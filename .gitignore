@@ -10,3 +10,5 @@ __pycache__/
 graphify-out/
 logs/
 docs/assets/javascripts/mermaid-toolbar.js
+docs/assets/javascripts/kb-chat.js
+.chat-index/
