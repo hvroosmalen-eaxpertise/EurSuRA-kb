@@ -2,6 +2,9 @@
 
 ## 2026-12-21
 
+### Added (ingested)
+- **Corporate_sustainability_strategy_deploy.pdf** → `reports\2026\corporate_sustainability_strategy_deploy.md` — Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri (domain: ESRS, CSRD, CSDDD)
+
 ### Added
 - "Ask the KB" chat: answers questions from this KB's pages with links to the sources. Runs locally on Ollama (`qwen3.5:4b`, with `bge-m3` embeddings so Dutch questions also work) through the shared `chat.py` in kb-framework, on port 8004.
 - `mkdocs serve` starts and stops the chat server.
