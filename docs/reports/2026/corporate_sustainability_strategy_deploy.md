@@ -127,7 +127,7 @@ The prerequisites for CS implementation within HoK include a clear definition of
 
 ## 5.2 | Theoretical implications
 
-The key prerequisites for successful implementation of corporate sustainability (CS) are all quite well-known in the relevant literature. To integrate sustainability at the operational, strategic, and normative management levels, businesses need top management support and an open corporate culture [[Kiesnere & Baumgartner, 2019]]. For CS, a common understanding of sustainability throughout the whole company is necessary; this is preceded by the formulation of CS by top management [[Fatima & Elbanna, 2023]]. Successful implementation of Hoshin Kanri (HoK) depends on similar factors. HoK promotes a culture of organizational learning and continuous improvement [[Löfving et al., 2021]]. These are key factors in integrating sustainability in companies. Concerning corporate social responsibility (CSR) or CS implementation [[Fatima & Elbanna, 2023]], HoK supports communication, awareness, embeddedness and the evaluation process. The case study shows that many of these prerequisites are found in the HoK and CS implementation in practice. Further, in addition to having a well-defined CS strategy, contextual factors also play a very important role. The company's top management needs to be intrinsically motivated when stressing the importance of sustainability for the company. Showing that attempts at sustainability are not merely a response to external pressures, clearly adds credibility to the company's sustainable development policy.
+The key prerequisites for successful implementation of corporate sustainability (CS) are all quite well-known in the relevant literature. To integrate sustainability at the operational, strategic, and normative management levels, businesses need top management support and an open corporate culture Kiesnere & Baumgartner, 2019. For CS, a common understanding of sustainability throughout the whole company is necessary; this is preceded by the formulation of CS by top management Fatima & Elbanna, 2023. Successful implementation of Hoshin Kanri (HoK) depends on similar factors. HoK promotes a culture of organizational learning and continuous improvement Löfving et al., 2021. These are key factors in integrating sustainability in companies. Concerning corporate social responsibility (CSR) or CS implementation Fatima & Elbanna, 2023, HoK supports communication, awareness, embeddedness and the evaluation process. The case study shows that many of these prerequisites are found in the HoK and CS implementation in practice. Further, in addition to having a well-defined CS strategy, contextual factors also play a very important role. The company's top management needs to be intrinsically motivated when stressing the importance of sustainability for the company. Showing that attempts at sustainability are not merely a response to external pressures, clearly adds credibility to the company's sustainable development policy.
 
 ### 5.2.1 | External stakeholder engagement
 
@@ -135,7 +135,7 @@ In the case company, internal processes and responsibilities were mapped out. Ho
 
 ### 5.2.2 | Higher-order dynamic capabilities
 
-In terms of implementing strategy deployment for sustainability, the higher-order dynamic capabilities play an important role. In order to incorporate sustainability in the company's vision, strategy, and business model, 'sensing capabilities' are necessary (in this case: those of top management and department managers). This entails scanning the environment in order to structure and organize external data such that it becomes relevant for the organizational system [[Teece, 2018]]. Agile strategy deployment frameworks such as HoK, help companies seize potential capabilities, and allow them to identify, and respond to relevant opportunities. In terms of transforming capabilities, the framework also facilitates the necessary alignment and coordination of various strategic elements within and across company departments.
+In terms of implementing strategy deployment for sustainability, the higher-order dynamic capabilities play an important role. In order to incorporate sustainability in the company's vision, strategy, and business model, 'sensing capabilities' are necessary (in this case: those of top management and department managers). This entails scanning the environment in order to structure and organize external data such that it becomes relevant for the organizational system Teece, 2018. Agile strategy deployment frameworks such as HoK, help companies seize potential capabilities, and allow them to identify, and respond to relevant opportunities. In terms of transforming capabilities, the framework also facilitates the necessary alignment and coordination of various strategic elements within and across company departments.
 
 ### 5.2.3 | Integration of theoretical perspectives
 
@@ -234,10 +234,10 @@ Note: Interest rep.,: interest representative; part., partially; x, topic of sig
 ## See Also
 
 - [[Corporate sustainability]]
-- [[Hoshin kanri]]
-- [[Strategy deployment]]
+- Hoshin kanri
+- Strategy deployment
 - [[Stakeholder theory]]
-- [[Dynamic capabilities]]
+- Dynamic capabilities
 
 ## References
 
