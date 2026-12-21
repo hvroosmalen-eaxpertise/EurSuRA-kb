@@ -26,6 +26,11 @@ or `config/synthesis.yaml`.
   via `pymdownx.superfences`. It also publishes every ingested source in
   `pipeline/processed/` under `assets/sources/` and injects a **Source document**
   footer link into any page carrying `source_file:` frontmatter (issue #15).
+- **Ask the KB chat.** `hooks.py` starts the shared `../kb-framework/pipeline/chat.py`
+  with `mkdocs serve` (port 8004, not for `build`) and stops it on exit. Settings are in
+  the `chat:` block of `config/kb.yaml`; the port must match
+  `docs/assets/javascripts/kb-chat-config.js`. The index in `.chat-index/` and the
+  copied `kb-chat.js` are gitignored; do not edit them.
 - **Rule — never lose ingested sources.** `pipeline/processed/` is load-bearing:
   the published site links back to every file in it. It is gitignored, so the only
   copy lives on the ingest host. Do not delete, rename, or re-sort files there;

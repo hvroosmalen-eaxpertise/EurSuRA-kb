@@ -93,6 +93,34 @@ The diagram is rendered client-side by loading Mermaid.js from CDN
 independent of the theme's built-in Mermaid loader. The file is copied to
 `docs/assets/javascripts/` by `hooks.py` on every build.
 
+## Ask the KB (local chat)
+
+The wiki has an "Ask the KB" chat button that answers questions from this KB's own
+pages and links to the pages it used. It runs entirely on your own machine through
+Ollama, using the shared
+[`chat.py`](../kb-framework/README.md#ask-the-kb-chatbot) from kb-framework.
+
+```bash
+ollama pull qwen3.5:4b   # once: writes the answers
+ollama pull bge-m3       # once: multilingual embeddings, used to find the pages
+```
+
+- **Start and stop.** `mkdocs serve` starts the chat server on port 8004 and stops it
+  again on Ctrl+C. `mkdocs build` never starts it. A server that already runs on that
+  port is used as is. Ollama must be running.
+- **First start.** The first run builds an index in `.chat-index/` (gitignored), which takes about 10
+  minutes.
+  After that only changed pages are indexed again.
+- **Local only.** The button shows only when you open the wiki on `localhost` or
+  `127.0.0.1`, so not on the public GitHub Pages site or from another
+  device on your network.
+- **Check the answers.** You can ask in Dutch or English. The answers come from a small local model, so check
+  claims against the linked sources.
+
+Settings are in the `chat:` block of `config/kb.yaml`; the port must match
+`docs/assets/javascripts/kb-chat-config.js`. Set `autostart: false` to stop
+`mkdocs serve` from starting the chat. Server output goes to `logs/chat-server.log`.
+
 ## Adding Content
 
 ### Edit an existing page
