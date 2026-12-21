@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21
+
+### Added
+- "Ask the KB" chat: answers questions from this KB's pages with links to the sources. Runs locally on Ollama (`qwen3.5:4b`, with `bge-m3` embeddings so Dutch questions also work) through the shared `chat.py` in kb-framework, on port 8004.
+- `mkdocs serve` starts and stops the chat server.
+
+---
+
+
 ## 2026-12-01
 
 ### Changed
