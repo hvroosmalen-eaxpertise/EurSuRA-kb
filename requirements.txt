@@ -8,4 +8,5 @@ anthropic>=0.40
 pyyaml>=6.0
 python-dotenv>=1.0
 docling>=2.0        # primary PDF extractor: preserves tables, headings, reading order
+trafilatura>=2.0   # article text from web pages (.html sources and web addresses)
 pypdf>=4.0          # last-resort fallback when docling is unavailable

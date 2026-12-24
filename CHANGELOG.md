@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-24
+
+### Added
+- "Add a source" page: upload documents or enter a web address, and follow the ingest in the wiki (kb-framework issue #23). It is part of the site; `mkdocs serve` starts and stops the helper server behind it on port 8006.
+- Web articles (`.html` or a web address) as sources, with a link to the original address.
+
+---
+
+
 ## 2026-12-23
 
 ### Added (ingested)

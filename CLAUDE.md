@@ -31,6 +31,11 @@ or `config/synthesis.yaml`.
   the `chat:` block of `config/kb.yaml`; the port must match
   `docs/assets/javascripts/kb-chat-config.js`. The index in `.chat-index/` and the
   copied `kb-chat.js` are gitignored; do not edit them.
+- **Add a source page.** `docs/add-source.md` is filled by the shared `kb-upload.js` and
+  talks to `../kb-framework/pipeline/upload.py` (port 8006, started and stopped by
+  `hooks.py` like the chat). Settings are in the `upload:` block of `config/kb.yaml`; the
+  port must match `docs/assets/javascripts/kb-upload-config.js`. A page from the web has
+  `source_url` in its frontmatter.
 - **Rule — never lose ingested sources.** `pipeline/processed/` is load-bearing:
   the published site links back to every file in it. It is gitignored, so the only
   copy lives on the ingest host. Do not delete, rename, or re-sort files there;

@@ -31,7 +31,8 @@ models, and a generated catalog.
 
 ## How it grows
 
-New sources are added by dropping a PDF into the ingestion pipeline, which
+New sources are added on the [Add a source](add-source.md) page (only when the wiki
+runs on your own computer) or by dropping a PDF into the ingestion pipeline, which
 enriches the content, merges it into the relevant domain page, upserts glossary
 terms, and regenerates the synthesis layer. See the
 [project README](https://github.com/hvroosmalen-eaxpertise/EurSuRA-kb#readme)
