@@ -51,6 +51,16 @@ interfaces and browse to `http://<this-machine-ip>:8000`:
 python -m mkdocs serve --config-file mkdocs.yml -a 0.0.0.0:8000
 ```
 
+This KB uses these local ports:
+
+| Port | Used for |
+|---|---|
+| 8000 | The wiki (the MkDocs default, `mkdocs.yml` sets no `dev_addr`) |
+| 8004 | The "Ask the KB" chat server (`chat.port` in `config/kb.yaml`) |
+| 8006 | Reserved for the helper server of the "Add a source" page |
+
+The other KBs use other ports, see the [port overview in kb-framework](../kb-framework/README.md#local-ports).
+
 ### Build the static site (compile once)
 
 ```bash
