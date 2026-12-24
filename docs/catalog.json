@@ -80,7 +80,6 @@
       "Expected Lifespan",
       "Extended Module (VSME)",
       "Financial Materiality",
-      "Financial Reporting",
       "Forced Labour Regulation (FLR)",
       "Functional Equivalence",
       "Functional Unit",
@@ -235,6 +234,16 @@
     "wikilinks": []
   },
   {
+    "title": "Reports — 2024",
+    "summary": "Source documents from 2024 in this knowledge base.",
+    "content_type": "",
+    "domain": [],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/",
+    "wikilinks": []
+  },
+  {
     "title": "Reports — 2025",
     "summary": "Placeholder for source documents ingested during 2025.",
     "content_type": "",
@@ -329,7 +338,7 @@
   },
   {
     "title": "Concept Map",
-    "summary": "Mermaid diagram mapping the key sustainability-reporting concepts and how they relate across standards and frameworks.",
+    "summary": "",
     "content_type": "model",
     "domain": [],
     "status": "",
@@ -339,7 +348,7 @@
   },
   {
     "title": "Ontology",
-    "summary": "Hierarchical ontology of sustainability-reporting concepts, grouping terms by parent/child relationships extracted from the corpus.",
+    "summary": "",
     "content_type": "model",
     "domain": [],
     "status": "",
@@ -366,6 +375,71 @@
     "generated": true,
     "url": "sdg-summary/",
     "wikilinks": []
+  },
+  {
+    "title": "Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)",
+    "summary": "EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted to the European Commission as part of EFRAG's technical advice. The VSME is a voluntary standard for SMEs not subject to the CSRD, and the report highlights the importance of cost-benefit analyses in informing sustainability reporting decisions.",
+    "content_type": "report",
+    "domain": [
+      "EFRAG",
+      "VSME"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme/",
+    "wikilinks": [
+      "Corporate Sustainability Reporting Directive (CSRD)",
+      "European Financial Reporting Advisory Group (EFRAG)",
+      "Voluntary Sustainability Reporting Standard (VSME)"
+    ]
+  },
+  {
+    "title": "EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)",
+    "summary": "The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) provides a simplified and standardized framework for SMEs to report on environmental, social, and governance (ESG) issues. Developed through public consultation and field testing, the standard aims to reduce reporting burdens and enhance SMEs' access to green financing. It aligns with the European Sustainability Reporting Standards (ESRS) and includes two modules to address varying levels of reporting complexity.",
+    "content_type": "report",
+    "domain": [
+      "VSME"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/vsme-basis-for-conclusions/",
+    "wikilinks": [
+      "16",
+      "17",
+      "Article 3 of Directive 2013/34/EU",
+      "BC134",
+      "BC135",
+      "BC136",
+      "BC137",
+      "BC138",
+      "BC139",
+      "BC140",
+      "BC141",
+      "BC142",
+      "BC143",
+      "BC64",
+      "Directive 2013/34/EU (the accounting directive)",
+      "SFDR PAI datapoints in ESRS S114 (b) and (c)",
+      "SOS"
+    ]
+  },
+  {
+    "title": "VSME Feedback Statement",
+    "summary": "EFRAG conducted a public consultation on a voluntary sustainability reporting standard for non-listed SMEs, gathering stakeholder input to inform the development of the final standard. Key themes included the need for online tools, simplifications, and adjustments to the reporting framework. The consultation received 311 online responses and 22 comment letters, highlighting concerns about complexity and the need for guidance.",
+    "content_type": "report",
+    "domain": [
+      "VSME"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/vsme-feedback-statement-from-the-public-consultation/",
+    "wikilinks": [
+      "Corporate Sustainability Reporting Directive",
+      "European Financial Reporting Advisory Group",
+      "Human Rights Due Diligence",
+      "Sustainability Reporting",
+      "workshops"
+    ]
   },
   {
     "title": "Sustainability and ESG Reporting Frameworks",
@@ -572,6 +646,25 @@
     "wikilinks": []
   },
   {
+    "title": "Corporate Value Chain (Scope 3) Accounting and Reporting Standard",
+    "summary": "The Corporate Value Chain (Scope 3) Accounting and Reporting Standard provides a framework for companies to quantify and report greenhouse gas emissions from activities along their value chains. It is part of the GHG Protocol suite, offering methodologies to assess and manage indirect emissions, which are critical for comprehensive climate action. The standard supports businesses in aligning with sustainability goals and regulatory requirements by enhancing transparency and data quality.",
+    "content_type": "report",
+    "domain": [
+      "GHG",
+      "SDG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/corporate-value-chain-accounting-reporing-standard_041613_2/",
+    "wikilinks": [
+      "Corporate Social Responsibility",
+      "Greenhouse Gas Protocol",
+      "Scope 1 Emissions",
+      "Scope 2 Emissions",
+      "Sustainability Reporting"
+    ]
+  },
+  {
     "title": "Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement",
     "summary": "",
     "content_type": "report",
@@ -620,6 +713,30 @@
       "Sustainability strategy",
       "Triple bottom line",
       "WCED, 1987"
+    ]
+  },
+  {
+    "title": "Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri",
+    "summary": "This article explores the challenges and methods of implementing corporate sustainability strategies through the Hoshin Kanri (HoK) framework, using a case study of a medium-sized company. It highlights the integration of stakeholder, systems, and dynamic capabilities perspectives in aligning sustainability goals with operational activities.",
+    "content_type": "report",
+    "domain": [
+      "ESRS",
+      "CSRD",
+      "CSDDD"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/corporate_sustainability_strategy_deploy/",
+    "wikilinks": [
+      "Corporate sustainability",
+      "Dynamic capabilities",
+      "Fatima & Elbanna, 2023",
+      "Hoshin kanri",
+      "Kiesnere & Baumgartner, 2019",
+      "Löfving et al., 2021",
+      "Stakeholder theory",
+      "Strategy deployment",
+      "Teece, 2018"
     ]
   },
   {
@@ -960,6 +1077,21 @@
     "wikilinks": []
   },
   {
+    "title": "ISO Standards for ESG Implementation",
+    "summary": "ISO standards offer structured frameworks for managing environmental, social, and governance (ESG) impacts, enabling organizations to transform sustainability commitments into measurable practices. These standards support accountability, consistency, and continual improvement across environmental management, social responsibility, and corporate governance. While not a substitute for ESG strategy or regulatory reporting, they provide valuable guidance for implementation and demonstration of commitments.",
+    "content_type": "report",
+    "domain": [],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/most-professionals-know-esg-matters/",
+    "wikilinks": [
+      "Environmental Management Systems",
+      "Greenhouse Gas Accounting",
+      "Life Cycle Assessment",
+      "Sustainable Procurement"
+    ]
+  },
+  {
     "title": "OECD Guidelines for Multinational Enterprises on Responsible Business Conduct",
     "summary": "The OECD Guidelines for Multinational Enterprises on Responsible Business Conduct — government-backed recommendations on due diligence and responsible business.",
     "content_type": "report",
@@ -1023,6 +1155,29 @@
       "Key Performance Indicators",
       "Small and Medium-sized Enterprises",
       "XBRL"
+    ]
+  },
+  {
+    "title": "Scope 3 Emissions Calculation Guidance",
+    "summary": "This document provides practical methods for calculating Scope 3 emissions across 15 categories, complementing the GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard. It offers data sources, calculation methods, and examples to help companies measure and manage indirect greenhouse gas emissions throughout their value chain. The guidance ensures accurate and consistent reporting of emissions outside direct operations.",
+    "content_type": "report",
+    "domain": [
+      "GHG",
+      "EFRAG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/scope3_calculation_guidance_0[1]/",
+    "wikilinks": [
+      "EFRAG",
+      "Scope 2",
+      "Scope 3",
+      "Scope 3 emissions",
+      "capital goods",
+      "carbon accounting",
+      "greenhouse gas emissions",
+      "life cycle assessment",
+      "purchased goods and services"
     ]
   },
   {
@@ -1336,6 +1491,39 @@
     ]
   },
   {
+    "title": "EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)",
+    "summary": "The VSME Standard is a voluntary framework developed by EFRAG to support small businesses in disclosing sustainability information. It is structured into two modules, the Basic and Comprehensive Module, offering varying levels of disclosure requirements. The standard is designed to align with the ESRS for large undertakings while being proportionate to the needs of SMEs.",
+    "content_type": "report",
+    "domain": [
+      "VSME"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/vsme-standard/",
+    "wikilinks": [
+      "6",
+      "Benchmark 39",
+      "Benchmark 41",
+      "Benchmark 44",
+      "Benchmark 48",
+      "Benchmark 51",
+      "Benchmark 54",
+      "Benchmark 55",
+      "Benchmark 57",
+      "EBA Pillar 3 40",
+      "EBA Pillar 3 47",
+      "EBA Pillar 3 50",
+      "EBA Pillar 3 53",
+      "EBA Pillar 3 55",
+      "SFDR 42",
+      "SFDR 43",
+      "SFDR 45",
+      "SFDR 49",
+      "SFDR 52",
+      "SFDR 56"
+    ]
+  },
+  {
     "title": "Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value",
     "summary": "A webinar on EFRAG's 2024 Voluntary SME (VSME) reporting standard — its framework, application, and value for SMEs.",
     "content_type": "report",
@@ -1536,29 +1724,36 @@
     "status": "published",
     "generated": false,
     "url": "standards/vsme/",
-    "wikilinks": []
+    "wikilinks": [
+      "Cost-Benefit Analysis",
+      "European Financial Reporting Advisory Group",
+      "European Sustainability Reporting Standards",
+      "Small and medium-sized enterprises",
+      "Sustainable finance"
+    ]
   },
   {
     "title": "Climate Disclosure Across Frameworks",
-    "summary": "Cross-framework synthesis of how ESRS, TCFD, GHG Protocol, and EU Taxonomy each structure climate-related disclosures.",
+    "summary": "",
     "content_type": "synthesis",
     "domain": [],
     "status": "",
     "generated": true,
     "url": "insights/climate-disclosure-across-frameworks/",
     "wikilinks": [
-      "Carbon Border Adjustment Mechanism (CBAM)",
+      "Corporate Sustainability Due Diligence Directive (CSDDD)",
       "Corporate Sustainability Reporting Directive (CSRD)",
-      "Double Materiality Assessment",
-      "EU Taxonomy Regulation",
+      "EU Taxonomy",
       "European Sustainability Reporting Standards (ESRS)",
-      "Task Force on Climate-Related Financial Disclosures (TCFD)",
+      "Greenhouse Gas Protocol (GHG Protocol)",
+      "Sustainable Finance Disclosure Regulation (SFDR)",
+      "Task Force on Climate-related Financial Disclosures (TCFD)",
       "Voluntary Sustainability Reporting Standard for SMEs (VSME)"
     ]
   },
   {
     "title": "Double Materiality Across Regimes",
-    "summary": "Comparative synthesis of how double materiality is defined and operationalised across CSRD/ESRS and GRI.",
+    "summary": "",
     "content_type": "synthesis",
     "domain": [],
     "status": "",
@@ -1569,7 +1764,13 @@
       "Double Materiality",
       "Double Materiality Assessment",
       "European Sustainability Reporting Standards (ESRS)",
+      "Financial Materiality",
       "Global Reporting Initiative (GRI)",
+      "Impact Materiality",
+      "International Sustainability Standards Board",
+      "OECD Guidelines for Multinational Enterprises",
+      "UN Global Compact",
+      "UN Guiding Principles on Business and Human Rights",
       "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   },
@@ -1582,26 +1783,14 @@
     "generated": true,
     "url": "insights/the-sme-reporting-pathway/",
     "wikilinks": [
-      "Adaptation Funds",
-      "Adaptation Strategies",
-      "Adsorbent",
-      "Adsorption",
-      "Adverse Impacts",
-      "Affected Stakeholders",
-      "Agriculture",
-      "Agriculture, Forestry, and Other Land Use (AFOLU)",
-      "Conflict Minerals Regulation (CMR)",
-      "Corporate Sustainability Reporting Directive (CSRD)",
+      "Corporate Sustainability Reporting Directive",
       "Double Materiality Assessment",
-      "Due Diligence",
       "ESG (Environmental, Social, and Governance)",
-      "European Sustainability Reporting Standards (ESRS)",
-      "Non-Financial Reporting Directive",
-      "Value Chain",
-      "Voluntary Sustainability Reporting Standard for SMEs",
-      "csrd",
-      "esrs",
-      "vsme"
+      "European Financial Reporting Advisory Group",
+      "European Sustainability Reporting Standards",
+      "Small and medium-sized enterprises",
+      "Sustainability Reporting",
+      "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   }
 ]

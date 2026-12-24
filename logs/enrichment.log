@@ -224,3 +224,28 @@
 2026-12-01T17:06:00 [INFO] STYLE_APPLIED Scope3_Calculation_Guidance_0[1].pdf
 2026-12-01T17:06:00 [INFO] TAGGED Scope3_Calculation_Guidance_0[1].pdf → domain=['GHG Protocol', 'EFRAG']
 2026-12-01T17:12:30 [INFO] GLOSSARY_UPSERT 17 entries
+2026-12-21T16:56:22 [INFO] STYLE_APPLIED Corporate_sustainability_strategy_deploy.pdf
+2026-12-21T16:56:22 [INFO] TAGGED Corporate_sustainability_strategy_deploy.pdf → domain=['ESRS', 'CSRD', 'CSDDD']
+2026-12-21T16:56:22 [INFO] OWN_PAGE Corporate_sustainability_strategy_deploy.pdf: unknown type 'case_study' → report
+2026-12-21T17:16:22 [WARN] GLOSSARY_SKIP Corporate_sustainability_strategy_deploy.pdf: timed out
+2026-12-21T17:27:20 [INFO] STYLE_APPLIED EFRAG Cover Letter for the VSME.pdf
+2026-12-21T17:27:20 [INFO] TAGGED EFRAG Cover Letter for the VSME.pdf → domain=['VSME', 'ESRS', 'CSRD', 'CSDDD']
+2026-12-21T17:34:35 [INFO] MERGED EFRAG Cover Letter for the VSME.pdf → index.md
+2026-12-21T17:40:59 [INFO] GLOSSARY_UPSERT 14 entries
+2026-12-21T19:07:43 [INFO] STYLE_APPLIED EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf
+2026-12-21T19:07:43 [INFO] TAGGED EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf → domain=['EFRAG', 'VSME']
+2026-12-21T19:10:55 [INFO] GLOSSARY_UPSERT 10 entries
+2026-12-21T19:41:59 [WARN] LARGE_SOURCE VSME Basis for Conclusions.pdf: 1230K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-22T01:48:13 [INFO] STYLE_APPLIED VSME Standard.pdf
+2026-12-22T01:48:13 [INFO] TAGGED VSME Standard.pdf → domain=['VSME']
+2026-12-22T01:48:13 [INFO] OWN_PAGE VSME Standard.pdf: standard → report (article longer than the merge limit)
+2026-12-22T02:00:52 [INFO] GLOSSARY_UPSERT 41 entries
+2026-12-22T10:00:03 [INFO] STYLE_APPLIED VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T10:00:03 [INFO] TAGGED VSME Feedback Statement from the Public Consultation.pdf → domain=['VSME']
+2026-12-22T10:07:05 [INFO] GLOSSARY_UPSERT 24 entries
+2026-12-22T10:45:20 [WARN] LARGE_SOURCE VSME Basis for Conclusions.pdf: 1230K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-23T11:05:14 [WARN] LARGE_SOURCE VSME Basis for Conclusions.pdf: 1230K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-23T16:40:34 [INFO] STYLE_APPLIED VSME Basis for Conclusions.pdf
+2026-12-23T16:40:34 [INFO] TAGGED VSME Basis for Conclusions.pdf → domain=['VSME']
+2026-12-23T16:40:34 [INFO] OWN_PAGE VSME Basis for Conclusions.pdf: standard → report (article longer than the merge limit)
+2026-12-23T16:54:10 [INFO] GLOSSARY_UPSERT 34 entries

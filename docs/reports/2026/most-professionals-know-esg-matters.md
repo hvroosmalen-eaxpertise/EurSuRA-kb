@@ -12,7 +12,7 @@ date_updated: '2026-12-01'
 content_type: report
 domain: []
 sdg: []
-topics: null
+topics: []
 status: draft
 source_file: Most professionals know ESG matters.pdf
 source_type: standard

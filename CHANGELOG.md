@@ -1,8 +1,28 @@
 # Changelog
 
+## 2026-12-23
+
+### Added (ingested)
+- **VSME Basis for Conclusions.pdf** → `reports\2024\vsme-basis-for-conclusions.md` — EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) (domain: VSME)
+
+---
+
+
+## 2026-12-22
+
+### Added (ingested)
+- **VSME Feedback Statement from the Public Consultation.pdf** → `reports\2024\vsme-feedback-statement-from-the-public-consultation.md` — VSME Feedback Statement (domain: VSME)
+
+- **VSME Standard.pdf** → `reports\2026\vsme-standard.md` — EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME) (domain: VSME)
+
+---
+
+
 ## 2026-12-21
 
 ### Added (ingested)
+- **EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf** → `reports\2024\efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md` — Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME) (domain: EFRAG, VSME)
+- **EFRAG Cover Letter for the VSME.pdf** → `standards\vsme\index.md` — Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) (domain: VSME, ESRS, CSRD, CSDDD)
 - **Corporate_sustainability_strategy_deploy.pdf** → `reports\2026\corporate_sustainability_strategy_deploy.md` — Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri (domain: ESRS, CSRD, CSDDD)
 
 ### Added

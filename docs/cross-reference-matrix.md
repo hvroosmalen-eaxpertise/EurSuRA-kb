@@ -2,7 +2,7 @@
 title: Cross-Reference Matrix
 content_type: model
 generated: true
-date_updated: 2026-10-23
+date_updated: 2026-12-23
 ---
 
 # Cross-Reference Matrix
@@ -28,7 +28,11 @@ date_updated: 2026-10-23
 | [GHG Protocol](standards/ghg-protocol/index.md) | GHG |  |  |
 | [ISSB](standards/issb/index.md) | ISSB |  |  |
 | [SFDR](standards/sfdr/index.md) | SFDR |  |  |
-| [VSME](standards/vsme/index.md) | VSME |  |  |
+| [VSME](standards/vsme/index.md) | VSME |  | sustainability-reporting, small-medium-enterprises, efg, eurpean-commission |
+| [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
+| [Reports — 2024](reports/2024/index.md) |  |  |  |
+| [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |
+| [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) | VSME |  | sustainability-reporting, stakeholder-input, public-consultation, reporting-framework |
 | [Reports — 2025](reports/2025/index.md) |  |  |  |
 | [Sustainability and ESG Reporting Frameworks](reports/2026/6-esg-reporting-frameworks.md) | ESRS, GRI, TCFD | SDG-15 |  |
 | [An Architecture for Sustainable Value Transition within Social and Planetary Boundaries](reports/2026/an-architecture-for-sustainable-value-transition-within-social-and-planetary-boundaries-.md) | ESRS | SDG-13, SDG-12, SDG-4 |  |
@@ -40,9 +44,11 @@ date_updated: 2026-10-23
 | [Carbon Sequestration](reports/2026/carbon_sequestration_methodology_benefit.md) | Climate | SDG-13, SDG-7, SDG-9 |  |
 | [Collaborative Networks in Industry 4.0 and Industry 5.0](reports/2026/collaborative_networks_in_industry_4_0_a.md) | Circular-Economy | SDG-12, SDG-9, SDG-15 |  |
 | [Corporate Sustainability Strategies](reports/2026/corp.sust.strategies-specialissuesd_original.md) | SDG, Sustainability-Management | SDG-9 |  |
+| [Corporate Value Chain (Scope 3) Accounting and Reporting Standard](reports/2026/corporate-value-chain-accounting-reporing-standard_041613_2.md) | GHG, SDG | SDG-13 | greenhouse-gas-emissions, value-chain-accounting, climate-action, sustainability-reporting |
 | [Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement](reports/2026/corporate_social_responsibility_applying_sustainab.md) |  |  |  |
 | [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md) |  |  |  |
 | [Corporate Sustainability Strategy Implementation](reports/2026/corporate_sustainability_strategy_bridgi.md) | Climate | SDG-14 |  |
+| [Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri](reports/2026/corporate_sustainability_strategy_deploy.md) | ESRS, CSRD, CSDDD |  | corporate-sustainability, hoshin-kanri, strategy-deployment, operational-activities |
 | [Crafting Corporate Sustainability Strategy](reports/2026/crafting_corporate_sustainability_strate.md) |  |  |  |
 | [Determinants of Reducing Greenhouse Gas Emissions in European Union Countries](reports/2026/determinants_of_reducing_greenhouse_gas.md) | GHG, Climate | SDG-13 |  |
 | [Determining Undergraduate Students’ Environmental Awareness and Environmental Sensitivity](reports/2026/determining_undergraduate_students_envir.md) | Adjacent | SDG-11, SDG-15, SDG-16 |  |
@@ -65,9 +71,11 @@ date_updated: 2026-10-23
 | [International Law and Climate-Induced Migration: Protection Without Status](reports/2026/international_law_and_climate_induced_mi.md) | Climate | SDG-13, SDG-16 |  |
 | [Management Accounting as a Strategic Decision-Making Tool](reports/2026/management_accounting_as_a_strategic_dec.md) | Adjacent | SDG-9 |  |
 | [Modeling corporate sustainability strategy](reports/2026/modeling_corporate_sustainability_strate.md) |  |  |  |
+| [ISO Standards for ESG Implementation](reports/2026/most-professionals-know-esg-matters.md) |  |  |  |
 | [OECD Guidelines for Multinational Enterprises on Responsible Business Conduct](reports/2026/oeso-richtlijnen+nederlandse+vertaling.md) | CSRD | SDG-9, SDG-8, SDG-15 |  |
 | [EU Sustainability Legislation: An Integrated Compliance Framework](reports/2026/online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md) | CSRD | SDG-12, SDG-9, SDG-8 |  |
 | [Voluntary Sustainability Reporting for SMEs: VSME Standard Implementation Guidance](reports/2026/q&a-nav-webinair-vsme_marlou-en-esther.md) | VSME | SDG-12, SDG-7, SDG-9 |  |
+| [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md) | GHG, EFRAG |  | scope-3-emissions, greenhouse-gas-emissions, carbon-accounting, emissions-reporting |
 | [SDG–CSRD–ESRS Alignment Matrix](reports/2026/sdg-csrd-esrs-matrix.md) | SDG, CSRD, ESRS | SDG-13, SDG-12, SDG-7 |  |
 | [Smart Port: Real-Time Greenhouse Gas Measurement & AI-Controlled Decarbonization System](reports/2026/smart_port_real_time_greenhouse_gas_meas.md) | CSRD, GHG, Climate | SDG-13, SDG-12, SDG-9 |  |
 | [Solar Powered Net Zero Energy Houses for Southern Europe](reports/2026/solar_powered_net_zero_energy_houses_for.md) | Adjacent | SDG-13, SDG-12, SDG-7 |  |
@@ -86,6 +94,7 @@ date_updated: 2026-10-23
 | [Transition to a Sustainable Circular Society: More than Just Resource Efficiency](reports/2026/transition_to_a_sustainable_circular_soc.md) | Circular-Economy, Climate | SDG-12, SDG-9, SDG-15 |  |
 | [VSME Digital Template and XBRL Taxonomy](reports/2026/vsme-digital-template-and-xbrl-taxonomy-explanatory-note-june-2026.md) | VSME | SDG-15 |  |
 | [Voluntary SME Standard (VSME)](reports/2026/vsme-standard-nl-onofficiële-vertaling-met-ai.md) | VSME | SDG-13, SDG-12, SDG-4 |  |
+| [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md) | VSME |  | sustainability-reporting, small-business, environmental-metrics, social-metrics |
 | [Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value](reports/2026/webinar-vsme---marlou-duchateau-en-esther-roelofsen.md) | VSME | SDG-12, SDG-7, SDG-8 |  |
 | [Sustainability Management: A Systems Approach](reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md) | Sustainability Management | SDG-12, SDG-9, SDG-15 |  |
 | [GRI](frameworks/gri/index.md) | GRI |  |  |
