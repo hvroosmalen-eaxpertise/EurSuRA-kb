@@ -121,6 +121,29 @@ Settings are in the `chat:` block of `config/kb.yaml`; the port must match
 `docs/assets/javascripts/kb-chat-config.js`. Set `autostart: false` to stop
 `mkdocs serve` from starting the chat. Server output goes to `logs/chat-server.log`.
 
+## Add a source (upload page)
+
+Open **Add a source** in the wiki, at http://127.0.0.1:8000/EurSuRA-kb/add-source/, to
+add documents (`.pdf`, `.docx`, `.md`, `.html`) or the web address of an article or
+document. The page shows the progress of each source and links to the page it was
+written to.
+
+- **Install once:** `pip install -r requirements.txt` (adds `trafilatura`, which takes the
+  article out of a web page). Ollama must be running, as for every ingest.
+- **Start and stop.** The page is part of the site. `mkdocs serve` also starts the helper
+  server behind it, on port 8006, and stops it on Ctrl+C. An ingest that is running then
+  may still finish.
+- **Local only.** It works only on `localhost` or `127.0.0.1`, and other web sites
+  cannot use it.
+- **Same ingest as before.** Sources go through `pipeline/inbox/` and `ingest.py`, which
+  commits `docs/` locally and never pushes. Review the result before you push.
+- Pages behind a login, or built entirely with JavaScript, cannot be fetched. Save
+  them as PDF and upload that.
+
+Settings are in the `upload:` block of `config/kb.yaml`; the port must match
+`docs/assets/javascripts/kb-upload-config.js`. Logs are in `logs/upload-server.log`
+and `logs/uploads/`.
+
 ## Adding Content
 
 ### Edit an existing page

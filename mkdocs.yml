@@ -33,6 +33,8 @@ extra_javascript:
 - assets/javascripts/mermaid-toolbar.js
 - assets/javascripts/kb-chat-config.js
 - assets/javascripts/kb-chat.js
+- assets/javascripts/kb-upload-config.js
+- assets/javascripts/kb-upload.js
 markdown_extensions:
 - tables
 - toc:
@@ -143,3 +145,4 @@ nav:
   - Double Materiality Across Regimes: insights/double-materiality-across-regimes.md
 - Glossary: glossary.md
 - Catalog: catalog.md
+- Add a source: add-source.md

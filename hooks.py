@@ -37,6 +37,10 @@ try:
     import chat_autostart
 except ImportError:
     chat_autostart = None
+try:
+    import upload_autostart
+except ImportError:
+    upload_autostart = None
 
 log = logging.getLogger("mkdocs.plugins.eursura.wikilinks")
 
@@ -337,16 +341,19 @@ def _build_reports_index(docs_dir):
 
 
 def on_startup(command, dirty, **kwargs):
-    """Start the "Ask the KB" chat server together with ``mkdocs serve``
-    (not for ``build``; see kb-framework/pipeline/chat_autostart.py)."""
-    if chat_autostart:
-        chat_autostart.start(Path(__file__).parent, command, log=log.info)
+    """Start the "Ask the KB" chat server and the "Add a source" upload server
+    together with ``mkdocs serve`` (not for ``build``; see
+    kb-framework/pipeline/server_autostart.py)."""
+    for server in (chat_autostart, upload_autostart):
+        if server:
+            server.start(Path(__file__).parent, command, log=log.info)
 
 
 def on_shutdown(**kwargs):
-    """Stop the chat server again, if on_startup started it."""
-    if chat_autostart:
-        chat_autostart.stop()
+    """Stop the servers again, if on_startup started them."""
+    for server in (chat_autostart, upload_autostart):
+        if server:
+            server.stop()
 
 
 def on_files(files, config, **kwargs):
@@ -384,7 +391,7 @@ def on_config(config, **kwargs):
     # watched, so an unconditional rewrite touches the file on every build and
     # triggers an endless rebuild loop.
     fw_dir = Path(docs_dir).parent / ".." / "kb-framework"
-    for name in ("mermaid-toolbar.js", "kb-chat.js"):
+    for name in ("mermaid-toolbar.js", "kb-chat.js", "kb-upload.js"):
         local = Path(docs_dir) / "assets" / "javascripts" / name
         source = fw_dir / "assets" / "javascripts" / name
         if source.exists():
@@ -493,9 +500,14 @@ def _inject_source_link(markdown, meta, current_dir, docs_dir):
     """Append a 'Source document' footer link to the ingested source file, if
     any (issue #15). The file itself is published by on_files() under
     ``assets/sources/``; this just adds the visible link. Silent no-op if the
-    page has no ``source_file`` or the file is missing from ``pipeline/processed/``."""
+    page has no ``source_file`` or the file is missing from ``pipeline/processed/``.
+    A source that came from the web also gets a link to its address; a saved
+    web page (``.html``) is not published, so it gets only that link."""
     source_file = (meta or {}).get("source_file")
-    if not source_file:
+    source_url = str((meta or {}).get("source_url") or "")
+    if re.match(r"https?://[^\s<>]+$", source_url):
+        markdown = markdown.rstrip() + f"\n\n---\n\n**Web source:** <{source_url}>"
+    if not source_file or source_file.lower().endswith(".html"):
         return markdown
     src_path = Path(docs_dir).parent / "pipeline" / "processed" / source_file
     if not src_path.is_file():

@@ -31,6 +31,15 @@ chat:
   model: qwen3.5:4b
   embed_model: bge-m3   # multilingual: English and Dutch pages and questions
 
+# "Add a source" page (kb-framework/pipeline/upload.py): documents and web addresses.
+# The page itself is part of the site (port 8000). This port is only for the helper
+# server behind it, and must match docs/assets/javascripts/kb-upload-config.js.
+# Not 8005: that is AI-kb's, and a page on the wrong port would add sources there.
+upload:
+  autostart: true       # `mkdocs serve` starts and stops the upload server too (hooks.py)
+  port: 8006
+  max_mb: 100
+
 lint:
   hard_fail: [ORPHAN, STALE, GLOSSDUP, GLOSSFMT, UNREVIEWED]  # kinds that fail CI; XREF and CONTRADICTION are advisory
   ignore_terms:                   # glossary terms too common to require wikilinking
