@@ -348,3 +348,48 @@
 2026-12-01T17:06:04 [INFO] FIGURES 18 saved for Scope3_Calculation_Guidance_0[1].pdf
 2026-12-01T17:06:04 [INFO] WRITTEN docs\scope3_calculation_guidance_0[1].md
 2026-12-01T17:12:30 [INFO] DONE Scope3_Calculation_Guidance_0[1].pdf → scope3_calculation_guidance_0[1].md
+2026-12-21T16:17:19 [INFO] START Corporate_sustainability_strategy_deploy.pdf
+2026-12-21T16:20:12 [INFO] EXTRACTED 115K chars from Corporate_sustainability_strategy_deploy.pdf
+2026-12-21T16:56:22 [INFO] FIGURES 6 saved for Corporate_sustainability_strategy_deploy.pdf
+2026-12-21T16:56:22 [INFO] WRITTEN docs\reports\2026\corporate_sustainability_strategy_deploy.md
+2026-12-21T17:16:22 [INFO] DONE Corporate_sustainability_strategy_deploy.pdf → corporate_sustainability_strategy_deploy.md
+2026-12-21T17:16:22 [INFO] START EFRAG Cover Letter for the VSME.pdf
+2026-12-21T17:16:46 [INFO] EXTRACTED 12K chars from EFRAG Cover Letter for the VSME.pdf
+2026-12-21T17:34:35 [INFO] FIGURES 0 saved for EFRAG Cover Letter for the VSME.pdf
+2026-12-21T17:34:35 [INFO] WRITTEN docs\standards\vsme\index.md
+2026-12-21T17:40:59 [INFO] DONE EFRAG Cover Letter for the VSME.pdf → index.md
+2026-12-21T17:40:59 [INFO] START EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf
+2026-12-21T17:44:19 [INFO] EXTRACTED 214K chars from EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf
+2026-12-21T19:07:44 [INFO] FIGURES 13 saved for EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf
+2026-12-21T19:07:44 [INFO] WRITTEN docs\reports\2024\efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md
+2026-12-21T19:10:55 [INFO] DONE EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf → efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md
+2026-12-21T19:10:55 [INFO] START VSME Basis for Conclusions.pdf
+2026-12-21T19:41:59 [INFO] EXTRACTED 1230K chars from VSME Basis for Conclusions.pdf
+2026-12-22T00:32:31 [ERROR] FAILED VSME Basis for Conclusions.pdf: ollama backend HTTP 500 (wikipedia-section 102/125, model=qwen3:8b): {"error":"prediction aborted, token repeat limit reached"}
+2026-12-22T00:32:31 [INFO] START VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T00:34:36 [INFO] EXTRACTED 161K chars from VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T00:38:56 [ERROR] FAILED VSME Feedback Statement from the Public Consultation.pdf: ollama backend HTTP 500 (wikipedia-section 2/15, model=qwen3:8b): {"error":"prediction aborted, token repeat limit reached"}
+2026-12-22T00:38:56 [INFO] START VSME Standard.pdf
+2026-12-22T00:42:52 [INFO] EXTRACTED 251K chars from VSME Standard.pdf
+2026-12-22T01:48:14 [INFO] FIGURES 4 saved for VSME Standard.pdf
+2026-12-22T01:48:14 [INFO] WRITTEN docs\reports\2026\vsme-standard.md
+2026-12-22T02:00:52 [INFO] DONE VSME Standard.pdf → vsme-standard.md
+2026-12-22T02:55:32 [INFO] FINALIZE_RECONCILE 28 external links recorded
+2026-12-22T02:56:00 [ERROR] FINALIZE_ABORT lint hard-failed
+2026-12-22T09:32:25 [INFO] START VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T09:36:02 [INFO] EXTRACTED 161K chars from VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T10:00:03 [INFO] FIGURES 1 saved for VSME Feedback Statement from the Public Consultation.pdf
+2026-12-22T10:00:03 [INFO] WRITTEN docs\reports\2024\vsme-feedback-statement-from-the-public-consultation.md
+2026-12-22T10:07:05 [INFO] DONE VSME Feedback Statement from the Public Consultation.pdf → vsme-feedback-statement-from-the-public-consultation.md
+2026-12-22T10:07:36 [INFO] START VSME Basis for Conclusions.pdf
+2026-12-22T10:45:20 [INFO] EXTRACTED 1230K chars from VSME Basis for Conclusions.pdf
+2026-12-22T15:40:52 [ERROR] FAILED VSME Basis for Conclusions.pdf: ollama backend HTTP 500 (wikipedia-section 102/125, model=qwen3:8b): {"error":"prediction aborted, token repeat limit reached"}
+2026-12-22T17:01:56 [INFO] FINALIZE_RECONCILE 1 external links recorded
+2026-12-22T17:02:21 [ERROR] FINALIZE_ABORT lint hard-failed
+2026-12-23T10:21:47 [INFO] START VSME Basis for Conclusions.pdf
+2026-12-23T11:05:14 [INFO] EXTRACTED 1230K chars from VSME Basis for Conclusions.pdf
+2026-12-23T16:40:36 [INFO] FIGURES 20 saved for VSME Basis for Conclusions.pdf
+2026-12-23T16:40:36 [INFO] WRITTEN docs\reports\2024\vsme-basis-for-conclusions.md
+2026-12-23T16:54:10 [INFO] DONE VSME Basis for Conclusions.pdf → vsme-basis-for-conclusions.md
+2026-12-23T19:21:08 [INFO] FINALIZE_RECONCILE 17 external links recorded
+2026-12-23T19:21:27 [ERROR] FINALIZE_ABORT strict build failed

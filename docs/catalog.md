@@ -2,7 +2,7 @@
 title: Catalog
 content_type: model
 generated: true
-date_updated: 2026-10-23
+date_updated: 2026-12-23
 ---
 
 # Catalog
@@ -18,8 +18,8 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 ## model
 
 - [Cross-Reference Matrix](cross-reference-matrix.md) *(generated)*
-- [Concept Map](models/concept-map.md) - Mermaid diagram mapping the key sustainability-reporting concepts and how they relate across standards and frameworks. *(generated)*
-- [Ontology](models/ontology.md) - Hierarchical ontology of sustainability-reporting concepts, grouping terms by parent/child relationships extracted from the corpus. *(generated)*
+- [Concept Map](models/concept-map.md) *(generated)*
+- [Ontology](models/ontology.md) *(generated)*
 - [Semantic Model](models/semantic-model.md) - Tabular semantic model listing concept-to-concept relationships (type, related concept, relationship, source article) distilled from the KB. *(generated)*
 - [SDG Summary](sdg-summary.md) *(generated)*
 
@@ -28,11 +28,15 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 - [Glossary](glossary.md) - Alphabetical glossary of sustainability-reporting terms and abbreviations used across the knowledge base.
 - [Home](index.md) - A structured knowledge base on EU sustainability reporting for SMEs.
 - [Insights](insights/index.md) - Cross-domain synthesis pages that combine several standards around a practical question.
+- [Reports — 2024](reports/2024/index.md) - Source documents from 2024 in this knowledge base.
 - [Reports — 2025](reports/2025/index.md) - Placeholder for source documents ingested during 2025.
 - [Reports — 2026](reports/2026/index.md) - Source documents ingested into the knowledge base during 2026.
 
 ## report
 
+- [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) `EFRAG, VSME` - EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted to the European Commission as part of EFRAG's technical advice. The VSME is a voluntary standard for SMEs not subject to the CSRD, and the report highlights the importance of cost-benefit analyses in informing sustainability reporting decisions.
+- [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) `VSME` - The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) provides a simplified and standardized framework for SMEs to report on environmental, social, and governance (ESG) issues. Developed through public consultation and field testing, the standard aims to reduce reporting burdens and enhance SMEs' access to green financing. It aligns with the European Sustainability Reporting Standards (ESRS) and includes two modules to address varying levels of reporting complexity.
+- [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) `VSME` - EFRAG conducted a public consultation on a voluntary sustainability reporting standard for non-listed SMEs, gathering stakeholder input to inform the development of the final standard. Key themes included the need for online tools, simplifications, and adjustments to the reporting framework. The consultation received 311 online responses and 22 comment letters, highlighting concerns about complexity and the need for guidance.
 - [Sustainability and ESG Reporting Frameworks](reports/2026/6-esg-reporting-frameworks.md) `ESRS, GRI, TCFD` - A survey of the six major ESG and sustainability reporting frameworks organisations use to disclose environmental, social, and governance performance.
 - [Sustainability Management: A Systems Approach](reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md) `Sustainability Management` - An academic overview of sustainability management as a systems-based, multidisciplinary field integrating ESG considerations into organisational strategy.
 - [Climate Change Resilience Terminology](reports/2026/a_handbook_on_terminology_for_climate_ch.md) `Climate` - Climate change resilience terminology refers to the evolving lexicon used to describe concepts, strategies, and practices aimed at enhancing the ability of systems—social, ecological, and economic—to withstand, adapt to, and recover from the impacts of climate change.
@@ -44,9 +48,11 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 - [Carbon Sequestration](reports/2026/carbon_sequestration_methodology_benefit.md) `Climate` - Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (COâ‚‚), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.
 - [Collaborative Networks in Industry 4.0 and Industry 5.0](reports/2026/collaborative_networks_in_industry_4_0_a.md) `Circular-Economy` - Collaborative networks (CNs) are evolving as key enablers of industrial transformation, particularly in the context of Industry 4.0 and the emerging paradigm of Industry 5.0.
 - [Corporate Sustainability Strategies](reports/2026/corp.sust.strategies-specialissuesd_original.md) `SDG, Sustainability-Management` - Corporate sustainability strategies are essential for organizations aiming to integrate sustainability into their operations effectively. This paper explores the development of specific sustainability profiles and maturity levels to guide companies in implementing sustainable practices.
+- [Corporate Value Chain (Scope 3) Accounting and Reporting Standard](reports/2026/corporate-value-chain-accounting-reporing-standard_041613_2.md) `GHG, SDG` - The Corporate Value Chain (Scope 3) Accounting and Reporting Standard provides a framework for companies to quantify and report greenhouse gas emissions from activities along their value chains. It is part of the GHG Protocol suite, offering methodologies to assess and manage indirect emissions, which are critical for comprehensive climate action. The standard supports businesses in aligning with sustainability goals and regulatory requirements by enhancing transparency and data quality.
 - [Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement](reports/2026/corporate_social_responsibility_applying_sustainab.md)
 - [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md)
 - [Corporate Sustainability Strategy Implementation](reports/2026/corporate_sustainability_strategy_bridgi.md) `Climate` - Corporate sustainability strategy implementation refers to the process of translating a formulated sustainability strategy into actionable initiatives within an organization.
+- [Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri](reports/2026/corporate_sustainability_strategy_deploy.md) `ESRS, CSRD, CSDDD` - This article explores the challenges and methods of implementing corporate sustainability strategies through the Hoshin Kanri (HoK) framework, using a case study of a medium-sized company. It highlights the integration of stakeholder, systems, and dynamic capabilities perspectives in aligning sustainability goals with operational activities.
 - [Crafting Corporate Sustainability Strategy](reports/2026/crafting_corporate_sustainability_strate.md)
 - [Determinants of Reducing Greenhouse Gas Emissions in European Union Countries](reports/2026/determinants_of_reducing_greenhouse_gas.md) `GHG, Climate` - Greenhouse gas (GHG) emissions reduction is a critical goal for the European Union (EU) and globally, as it is essential for balancing economic development, environmental protection, and societal expectations.
 - [Determining Undergraduate Students’ Environmental Awareness and Environmental Sensitivity](reports/2026/determining_undergraduate_students_envir.md) `Adjacent` - Undergraduate students’ environmental awareness and sensitivity were assessed in a study conducted at Hacettepe University, Turkey, involving 224 students from the Department of Family and Consumer Sciences.
@@ -68,9 +74,11 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 - [International Law and Climate-Induced Migration: Protection Without Status](reports/2026/international_law_and_climate_induced_mi.md) `Climate` - Climate-induced migration presents one of the most pressing humanitarian challenges of the twenty-first century, driven by rising sea levels, desertification, extreme weather events, and resource scarcity.
 - [Management Accounting as a Strategic Decision-Making Tool](reports/2026/management_accounting_as_a_strategic_dec.md) `Adjacent` - Management accounting plays a critical role in strategic decision-making, particularly in project-oriented family companies, where economic information, field experience, project risk, and family values must be integrated.
 - [Modeling corporate sustainability strategy](reports/2026/modeling_corporate_sustainability_strate.md)
+- [ISO Standards for ESG Implementation](reports/2026/most-professionals-know-esg-matters.md) - ISO standards offer structured frameworks for managing environmental, social, and governance (ESG) impacts, enabling organizations to transform sustainability commitments into measurable practices. These standards support accountability, consistency, and continual improvement across environmental management, social responsibility, and corporate governance. While not a substitute for ESG strategy or regulatory reporting, they provide valuable guidance for implementation and demonstration of commitments.
 - [OECD Guidelines for Multinational Enterprises on Responsible Business Conduct](reports/2026/oeso-richtlijnen+nederlandse+vertaling.md) `CSRD` - The OECD Guidelines for Multinational Enterprises on Responsible Business Conduct — government-backed recommendations on due diligence and responsible business.
 - [EU Sustainability Legislation: An Integrated Compliance Framework](reports/2026/online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md) `CSRD` - An integrated view of EU sustainability legislation — the due-diligence, reporting, and product obligations imposed on companies in the EU market.
 - [Voluntary Sustainability Reporting for SMEs: VSME Standard Implementation Guidance](reports/2026/q&a-nav-webinair-vsme_marlou-en-esther.md) `VSME` - Q&A implementation guidance on applying EFRAG's Voluntary SME (VSME) sustainability reporting standard.
+- [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md) `GHG, EFRAG` - This document provides practical methods for calculating Scope 3 emissions across 15 categories, complementing the GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard. It offers data sources, calculation methods, and examples to help companies measure and manage indirect greenhouse gas emissions throughout their value chain. The guidance ensures accurate and consistent reporting of emissions outside direct operations.
 - [SDG–CSRD–ESRS Alignment Matrix](reports/2026/sdg-csrd-esrs-matrix.md) `SDG, CSRD, ESRS` - EFRAG's alignment matrix cross-referencing the 17 UN SDGs with CSRD and ESRS reporting requirements.
 - [Smart Port: Real-Time Greenhouse Gas Measurement & AI-Controlled Decarbonization System](reports/2026/smart_port_real_time_greenhouse_gas_meas.md) `CSRD, GHG, Climate` - The global maritime transport sector is at a critical juncture where logistical expansion and environmental preservation must align. As the infrastructure driving over three-quarters of global commerce, international shipping accounts for a significant and expanding anthropogenic footprint.
 - [Solar Powered Net Zero Energy Houses for Southern Europe](reports/2026/solar_powered_net_zero_energy_houses_for.md) `Adjacent` - Solar powered net zero energy houses (NZEH) for southern Europe represent a promising approach to achieving energy sustainability in residential buildings.
@@ -89,6 +97,7 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 - [Transition to a Sustainable Circular Society: More than Just Resource Efficiency](reports/2026/transition_to_a_sustainable_circular_soc.md) `Circular-Economy, Climate` - The concept of a circular economy (CE) has emerged as a central theme in contemporary sustainability discourse, offering a framework for rethinking economic systems to align with ecological and social well-being.
 - [VSME Digital Template and XBRL Taxonomy](reports/2026/vsme-digital-template-and-xbrl-taxonomy-explanatory-note-june-2026.md) `VSME` - EFRAG's VSME Digital Template and XBRL Taxonomy tools supporting SMEs (<250 employees) in implementing voluntary sustainability reporting.
 - [Voluntary SME Standard (VSME)](reports/2026/vsme-standard-nl-onofficiële-vertaling-met-ai.md) `VSME` - An unofficial, AI-assisted Dutch translation of EFRAG's Voluntary SME (VSME) sustainability reporting standard.
+- [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md) `VSME` - The VSME Standard is a voluntary framework developed by EFRAG to support small businesses in disclosing sustainability information. It is structured into two modules, the Basic and Comprehensive Module, offering varying levels of disclosure requirements. The standard is designed to align with the ESRS for large undertakings while being proportionate to the needs of SMEs.
 - [Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value](reports/2026/webinar-vsme---marlou-duchateau-en-esther-roelofsen.md) `VSME` - A webinar on EFRAG's 2024 Voluntary SME (VSME) reporting standard — its framework, application, and value for SMEs.
 
 ## standard
@@ -104,6 +113,6 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 
 ## synthesis
 
-- [Climate Disclosure Across Frameworks](insights/climate-disclosure-across-frameworks.md) - Cross-framework synthesis of how ESRS, TCFD, GHG Protocol, and EU Taxonomy each structure climate-related disclosures. *(generated)*
-- [Double Materiality Across Regimes](insights/double-materiality-across-regimes.md) - Comparative synthesis of how double materiality is defined and operationalised across CSRD/ESRS and GRI. *(generated)*
+- [Climate Disclosure Across Frameworks](insights/climate-disclosure-across-frameworks.md) *(generated)*
+- [Double Materiality Across Regimes](insights/double-materiality-across-regimes.md) *(generated)*
 - [The SME Reporting Pathway](insights/the-sme-reporting-pathway.md) *(generated)*

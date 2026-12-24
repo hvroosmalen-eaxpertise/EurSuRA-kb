@@ -9,6 +9,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### 'If applicable' principle
+
+**Definition:** A simplified disclosure approach used in the VSME, allowing SMEs to disclose information only if it is relevant to their operations, replacing the materiality concept.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Materiality (ESRS), European Financial Reporting Advisory Group
+**Source:** EFRAG Cover Letter for the VSME.pdf
+
+---
+
 ### 2030 Agenda for Sustainable Development
 
 **Definition:** A United Nations plan of action for people, planet, and prosperity, adopted in 2015, which includes 17 Sustainable Development Goals (SDGs) to be achieved by 2030.
@@ -37,6 +48,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** EU Sustainability Legislation: An Integrated Compliance Framework, Regulatory Landscape, 2026
 
 ---
+
+---
+
+### Accountability
+
+**Definition:** The obligation of an undertaking to be answerable for its actions, decisions, and impacts, particularly in relation to sustainability performance.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -91,6 +118,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** A Handbook on Terminology for Climate Change Resilience. (2025). Ali Douabul.
 
 ---
+
+---
+
+### Additional Financial Institutions (AFI) Module
+
+**Definition:** A proposed module within the VSME standard that was intended to include additional datapoints requested by financial institutions, but was ultimately deleted after a workshop with banking associations.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** AFI
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -341,19 +384,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Basic Module (VSME)
 
-**Definition:** The foundational reporting tier of the VSME standard, covering core sustainability disclosure requirements applicable to all SMEs adopting the framework, mapped to general and thematic ESRS chapters.
+**Definition:** A simplified reporting module within the VSME standard that is expected to be reported on by micro undertakings.
 
-**Domain:** ESRS
+**Domain:** General
 
-**Synonyms:** none
+**Synonyms:** Basic Module
 
 **Abbreviation:** none
 
-**Related terms:** [[VSME]], [[Extended Module (VSME)]], [[ESRS]]
+**Related terms:** Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Comprehensive Module, Materiality
 
-**Source:** Webinar VSME – Marlou Duchateau en Esther Roelofsen, EFRAG, 2026-06-15
-
----
+**Source:** EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf, Section 4, 2026
 
 ---
 
@@ -403,19 +444,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Biodiversity
 
-**Definition:** The variety of life on Earth, including the number of different species of plants, animals, fungi, and microorganisms.
+**Definition:** Biodiversity refers to the variety and variability of life on Earth, which is a key focus area in the VSME's Basic Module, requiring SMEs to report on their impacts on biodiversity.
 
 **Domain:** General
 
-**Synonyms:** Biological diversity, species diversity
+**Synonyms:** none
 
 **Abbreviation:** none
 
-**Related terms:** Ecosystems, Conservation Biology, Resilience Metrics
+**Related terms:** VSME, EFRAG, ESRS, CSRD
 
-**Source:** A Handbook on Terminology for Climate Change Resilience. (2025). Ali Douabul.
-
----
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
 
 ---
 
@@ -554,6 +593,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** None
 **Related terms:** Resource-based view, Corporate sustainability strategy, Sustainable development
 **Source:** Modeling corporate sustainability strategy, section "Resource-based view", 2015
+
+---
+
+### Business Partners Module
+
+**Definition:** A module within the VSME standard that was renamed to the Comprehensive module to indicate that business partners may request more comprehensive information beyond the Basic module.
+
+**Domain:** General
+
+**Synonyms:** Business Partners Module (VSME)
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -1015,12 +1070,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Carbon Footprint
 
-**Definition:** The total amount of greenhouse gas emissions associated with a product, service, or organization, calculated across all stages of its life cycle.
+**Definition:** The total amount of greenhouse gas emissions produced by an undertaking, measured in tonnes of carbon dioxide equivalent.
+
 **Domain:** General
-**Synonyms:** Product carbon footprint
-**Abbreviation:** CF
-**Related terms:** ISO 14067, Life Cycle Assessment, Greenhouse Gas Accounting
-**Source:** Most professionals know ESG matters.pdf
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -1231,6 +1291,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### CEN CENELEC Standards
+
+**Definition:** A set of standards developed by the European Committee for Standardization (CEN) and the European Committee for Electrotechnical Standardization (CENELEC), which EFRAG suggested should be linked to the VSME standard.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
 ### Chain Partners
 
 **Definition:** Supply chain partners of an SME that may request sustainability disclosures, including detailed CO₂ data, thereby driving the adoption of extended VSME reporting modules or supplementary ESRS-aligned disclosures.
@@ -1300,12 +1376,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Circular Economy
 
-**Definition:** A model that emphasizes product reuse, recycling, and resource efficiency to mitigate the problem of electronic waste and promote sustainable consumption and production.
+**Definition:** An economic system that aims to minimize waste and maximize the reuse and recycling of resources, promoting sustainable consumption and production.
+
 **Domain:** General
-**Synonyms:** Circular Business Model
+
+**Synonyms:** none
+
 **Abbreviation:** none
-**Related terms:** Corporate Sustainability, Green IT, Supply Chain Management
-**Source:** Sustainability and Business, Challenges and Opportunities section, 2025
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -1379,6 +1460,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Classified Information
+
+**Definition:** Information that is restricted or sensitive due to national security, legal, or commercial reasons, and may not be disclosed in a sustainability report.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Sensitive Information
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 19, 2026
+
+---
+
 ### climate adaptation
 
 **Definition:** A set of measures and plans adopted by a reporting entity to adjust its operations and strategies in response to current or anticipated climate change impacts, identified as the anticipated corporate action under ESRS E1 for SDG 13 (Climate Action) in the EFRAG alignment matrix.
@@ -1417,14 +1514,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Climate Change
 
-**Definition:** A long-term change in the Earth's climate, including shifts in temperature, precipitation, and weather patterns, often attributed to human activities such as greenhouse gas emissions.
-**Domain:** General
-**Synonyms:** None
-**Abbreviation:** None
-**Related terms:** Global Warming, Greenhouse Effect, Greenhouse Gas
-**Source:** Greenhouse Effects on the Global Warming, section 1, 2026
+**Definition:** Long-term changes in temperature, precipitation, and other weather patterns, primarily caused by human activities such as the burning of fossil fuels.
 
----
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -1456,6 +1556,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** A Handbook on Terminology for Climate Change Resilience. (2025). Ali Douabul.
 
 ---
+
+---
+
+### Climate Change Transition Plans
+
+**Definition:** Examples of plans that SMEs may develop to transition towards a low-carbon economy, included in the implementation guidance for the VSME standard.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -1563,21 +1679,19 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Climate risks
+### Climate Risks
 
-**Definition:** Physical and transition risks arising from climate change that may affect an enterprise's financial position, performance and cash flows, disclosed under VSME Extended Module disclosure C4 as part of climate-related financial information.
+**Definition:** Climate Risks refer to the potential negative impacts of climate change on an organization's operations, financial performance, and reputation, which is a key focus area in the VSME's Comprehensive Module, requiring SMEs to report on their exposure to climate risks.
 
-**Domain:** TCFD
+**Domain:** General
 
-**Synonyms:** Climate-related risks
+**Synonyms:** none
 
 **Abbreviation:** none
 
-**Related terms:** [[Greenhouse Gas (GHG) Emissions]], [[Extended Module (VSME)]], [[Sustainability-related information]]
+**Related terms:** VSME, EFRAG, ESRS, CSRD
 
-**Source:** Voluntary SME Standard (VSME), Structure of the standard – Extended Module (C4), 2026
-
----
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
 
 ---
 
@@ -1653,6 +1767,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Coherence
+
+**Definition:** The consistency and alignment of an undertaking's sustainability disclosures with its financial statements and other relevant information.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Cross-References
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 20, 2026
+
+---
+
 ### Collective bargaining
 
 **Definition:** A process of negotiation between employers and a group of employees aimed at agreements that regulate working conditions, reported under VSME Basic Module disclosure B10 as part of workforce remuneration and labour relations metrics.
@@ -1671,6 +1801,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Comment Letters
+
+**Definition:** Written feedback submitted by stakeholders outside the online survey during the public consultation on the VSME standard, summarized in an executive summary and a detailed report.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 1, 2024
+
+---
+
 ### Community Engagement
 
 **Definition:** The process of involving community members in decision-making and policy development to ensure that their perspectives and needs are considered.
@@ -1681,6 +1827,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Bold_leadership_radical_action_What_Bris.pdf, section "Impact of Covid-19 on Research Responses", 2020
 
 ---
+
+---
+
+### Comparability
+
+**Definition:** The ability to compare an undertaking's sustainability disclosures with those of other undertakings, to assess performance and trends over time.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -1803,6 +1965,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Comprehensive Module
+
+**Definition:** The Comprehensive Module is an extension of the VSME that expands on the topics covered in the Basic Module, including additional information on climate risks, human rights, and gender diversity, offering a more detailed approach to sustainability reporting for SMEs.
+
+**Domain:** General
+
+**Synonyms:** Comprehensive Module (VSME)
+
+**Abbreviation:** none
+
+**Related terms:** VSME, Basic Module, EFRAG, ESRS
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
+
+---
+
 ### Confidentiality
 
 **Definition:** The assurance that information provided by SMEs is protected and not disclosed without consent.
@@ -1914,6 +2092,38 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Corporate Ethics
+
+**Definition:** The principles and values that guide an undertaking's behavior and decision-making, including integrity, transparency, and accountability.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Governance Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
+### Corporate Governance
+
+**Definition:** The system by which an undertaking is directed and controlled, including the roles and responsibilities of the board of directors, management, and shareholders.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Governance Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Corporate Reporting (SVA)
 
 **Definition:** Balanced sustainability disclosure built around standardised core content that enables consistent reporting of organisational externalities and signals value creation or destruction across multiple capitals.
@@ -1952,12 +2162,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Corporate Social Responsibility (CSR)
 
-**Definition:** A self-regulating business model that helps a company be socially accountable to itself, its stakeholders, and the public, often involving ethical practices and contributions to sustainable development.
+**Definition:** The responsibility of an undertaking to manage its business in a way that is socially, environmentally, and economically sustainable, considering the needs of stakeholders.
+
 **Domain:** General
-**Synonyms:** None
+
+**Synonyms:** Sustainability Reporting, Corporate Responsibility
+
 **Abbreviation:** CSR
-**Related terms:** Sustainable development, Shared value
-**Source:** Strategies and Practices for Sustainability: Experiences from Firm Level, section on corporate social responsibility, 2004
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 1, 2026
 
 ---
 
@@ -2087,6 +2302,38 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Cost Benefit Analysis
+
+**Definition:** A Cost Benefit Analysis is a method used to evaluate the financial implications of implementing a sustainability reporting standard, such as the VSME, by comparing the costs of compliance with the potential benefits, including access to green financing and improved stakeholder engagement.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
+
+---
+
+### Cost-Benefit Analysis (CBA)
+
+**Definition:** A method used to assess the potential financial and non-financial impacts of a proposed standard, such as the VSME, on various stakeholders.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** CBA
+
+**Related terms:** VSME, EFRAG, Corporate Sustainability Reporting Directive (CSRD), Sustainability Reporting
+
+**Source:** EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf, Section 2, 2026
+
+---
+
 ### Council Decision on the Guidelines for Multinational Enterprises on Responsible Business Conduct
 
 **Definition:** A formal OECD legal instrument (OECD/LEGAL/0307) adopted at ministerial level that sets out the binding procedural obligations governing the implementation of the OECD Guidelines, including the roles of the Investment Committee and National Contact Points.
@@ -2120,6 +2367,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** INTERNATIONAL_LAW_AND_CLIMATE_INDUCED_MI.pdf, Section 2, 2026
 
 ---
+
+---
+
+### Cross-References
+
+**Definition:** Links or references within a sustainability report that connect information to other documents or sections, facilitating the understanding of relationships between disclosures.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Coherence
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 20, 2026
 
 ---
 
@@ -2474,6 +2737,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Disclosure
+
+**Definition:** Disclosure refers to the process of making information publicly available about an organization's environmental, social, and governance (ESG) impacts, performance, and strategies, as required by sustainability reporting frameworks like the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
+
+---
+
 ### Discretionary Humanitarian Assistance
 
 **Definition:** Aid provided by states or organizations based on their own discretion rather than legal obligation, often in the context of climate-induced displacement.
@@ -2543,6 +2822,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Webinar VSME – Marlou Duchateau en Esther Roelofsen, EFRAG, 2026-06-15
 
 ---
+
+---
+
+### Double Reporting
+
+**Definition:** Double Reporting refers to the practice of reporting the same information in multiple sustainability reporting frameworks, which was identified as a concern in the context of the VSME, with recommendations to integrate VSME information into other reports like EMAS or GRI.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
 
 ---
 
@@ -2779,7 +3074,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** General
 
-**Synonyms:** Ecological systems, natural systems
+**Synonyms:** Ecological systems, natural systems, Ecosystem
 
 **Abbreviation:** none
 
@@ -2795,7 +3090,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** ESRS
 
-**Synonyms:** European Financial Reporting Advisory Group
+**Synonyms:** European Financial Reporting Advisory Group, EFRAG
 
 **Abbreviation:** EFRAG
 
@@ -2804,6 +3099,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** VSME Digital Template and XBRL Taxonomy – Explanatory Note, Section 2, 2026 · EFRAG, *Sustainability & ESG Reporting Frameworks You Should Know: Top 6*, 2026-06-15
 
 ---
+
+---
+
+### EMAS
+
+**Definition:** EMAS stands for Eco-Management and Audit Scheme, a voluntary EU initiative that helps organizations improve their environmental performance through management systems and reporting, which was suggested as a potential integration point for VSME information.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** EMAS
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
 
 ---
 
@@ -3045,6 +3356,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Energy Use
+
+**Definition:** The consumption of energy by an undertaking, including the type of energy used, efficiency, and sources of energy.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Enhanced Transparency Framework (ETF)
 
 **Definition:** A framework under the Paris Agreement that promotes transparency and accountability in climate actions through standardized Measurement, Reporting, and Verification (MRV) systems.
@@ -3142,7 +3469,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Definition:** The wide-ranging effects of global warming on ecosystems, human societies, and the global climate system, including rising temperatures, sea level rise, and extreme weather events.
 **Domain:** General
-**Synonyms:** Climate impacts, ecological effects
+**Synonyms:** Climate impacts, ecological effects, Environmental Impact
 **Abbreviation:** none
 **Related terms:** Global Warming, Climate Change, Ocean Acidification
 **Source:** Global Warming and Its Consequences, Section Effects of Global Warming, 2026
@@ -3162,6 +3489,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Environmental Metrics
+
+**Definition:** Quantitative and qualitative information about an undertaking's environmental performance, including greenhouse gas emissions, resource use, and waste management.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Basic Module, Comprehensive Module
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Environmental policy
 
 **Definition:** A set of regulations and initiatives aimed at protecting the environment and promoting sustainable development.
@@ -3172,6 +3515,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Determinants of Reducing Greenhouse Gas Emissions in European Union Countries, Section 2, 2022
 
 ---
+
+---
+
+### Environmental Requirements
+
+**Definition:** Environmental Requirements refer to the specific standards, regulations, or guidelines that organizations must adhere to in order to manage their environmental impacts, which were identified as complex for SMEs in the context of the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), EFRAG SRB approval section, 2024
 
 ---
 
@@ -3363,7 +3722,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** ESRS
 
-**Synonyms:** environmental, social and governance, Environmental, Social and Governance, Social, and Governance
+**Synonyms:** environmental, social and governance, Environmental, Social and Governance, Social, and Governance, ESG
 
 **Abbreviation:** ESG
 
@@ -3732,19 +4091,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### EU Taxonomy
 
-**Definition:** An EU regulatory classification system establishing science-based criteria for determining whether an economic activity qualifies as environmentally sustainable, forming part of the EU's sustainable finance framework.
+**Definition:** A classification system for economic activities that determines whether they meet certain sustainability criteria, which was requested to be included in the VSME standard but was ultimately removed due to uncertainty about its content.
 
-**Domain:** EU-Taxonomy
+**Domain:** General
 
-**Synonyms:** EU Taxonomy Regulation, Taxonomy for Sustainable Activities
+**Synonyms:** none
 
 **Abbreviation:** none
 
-**Related terms:** [[Sustainable Finance Disclosure Regulation]], [[Sustainable Finance]], [[Corporate Sustainability Reporting Directive (CSRD)]], [[Carbon Leakage]]
+**Related terms:** VSME, EFRAG, Platform on Sustainable Finance
 
-**Source:** ESG Business Handbook, Section: EU Regulatory Framework, EFRAG, 2026-06-15
-
----
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -3772,7 +4129,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** ESRS
 
-**Synonyms:** none
+**Synonyms:** European Financial Reporting Advisory Group (EFRAG)
 
 **Abbreviation:** EFRAG
 
@@ -3820,21 +4177,36 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### European Sustainability Reporting Standards (ESRS)
+### European Sustainability Reporting Board (EFRAG SRB)
 
-**Definition:** A set of EU-level standards, developed by EFRAG, that prescribe the content and structure of sustainability information companies must disclose under the Corporate Sustainability Reporting Directive (CSRD).
-
-**Domain:** ESRS
-
+**Definition:** A body within EFRAG responsible for overseeing the development and implementation of sustainability reporting standards, including the VSME.
+**Domain:** General
 **Synonyms:** none
-
-**Abbreviation:** ESRS
-
-**Related terms:** [[Corporate Sustainability Reporting Directive (CSRD)]], [[EU Taxonomy Regulation]], [[Materiality (sustainability reporting)]]
-
-**Source:** Webinar VSME – Marlou Duchateau en Esther Roelofsen, EFRAG, 2026-06-15 · EU Sustainability Legislation: An Integrated Compliance Framework, Regulatory Landscape, 2026
+**Abbreviation:** EFRAG SRB
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
 
 ---
+
+### European Sustainability Reporting Standards (ESRS)
+
+**Definition:** A set of sustainability reporting standards developed by the European Union to ensure consistent and comprehensive disclosure of ESG information by companies.
+**Domain:** ESRS
+**Synonyms:** none
+**Abbreviation:** ESRS
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Materiality (ESRS), European Financial Reporting Advisory Group
+**Source:** EFRAG Cover Letter for the VSME.pdf
+
+---
+
+### European Sustainability Reporting Technical Expert Group (EFRAG SR TEG)
+
+**Definition:** A group within EFRAG responsible for providing technical expertise on sustainability reporting standards, including the development of the VSME.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** EFRAG SR TEG
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
 
 ---
 
@@ -4069,6 +4441,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Faithfulness
+
+**Definition:** The accuracy and truthfulness of an undertaking's sustainability disclosures, reflecting its actual performance and impacts.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Family Business
 
 **Definition:** A business owned and controlled by a family, where decisions are influenced by both financial goals and non-financial factors such as owner authority, reputation, long-term relationships, and business sustainability.
@@ -4123,6 +4511,38 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** An Architecture for Sustainable Value Transition within Social and Planetary Boundaries, Component 3 – Corporate Law, 2026
 
 ---
+
+---
+
+### Field Test
+
+**Definition:** A Field Test is a process used to evaluate the practicality and effectiveness of a sustainability reporting standard, such as the VSME, by testing it in real-world scenarios with SMEs and stakeholders to gather feedback and identify areas for improvement.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key Considerations section, 2024
+
+---
+
+### Field Testing
+
+**Definition:** Field Testing is a process used to evaluate the practicality and effectiveness of a sustainability reporting standard, such as the VSME, by testing it in real-world scenarios with SMEs and stakeholders to gather feedback and identify areas for improvement.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key Considerations section, 2024
 
 ---
 
@@ -4462,6 +4882,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Gender Diversity
+
+**Definition:** Gender Diversity refers to the representation and inclusion of individuals of different genders within an organization, which is a key focus area in the VSME's Comprehensive Module, requiring SMEs to report on their gender diversity initiatives and outcomes.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
+
+---
+
 ### Gender diversity ratio
 
 **Definition:** The proportional representation of each gender within the governing body of an enterprise, reported under VSME Extended Module disclosure C9 as a governance metric reflecting board-level gender balance.
@@ -4495,6 +4931,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** SDG-CSRD-ESRS matrix.pdf, EFRAG, 2026-06-15
 
 ---
+
+---
+
+### Geolocalisation
+
+**Definition:** Geolocalisation refers to the process of identifying and reporting the geographical location of an organization's activities, which was noted as a complex requirement in the VSME due to its impact on SMEs.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), EFRAG SRB approval section, 2024
 
 ---
 
@@ -4544,6 +4996,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Nationaal Contactpunt OESO-Richtlijnen voor Multinationale Ondernemingen, *Due Diligence in 6 stappen*, September 2021
 
 ---
+
+---
+
+### GHG
+
+**Definition:** GHG stands for Greenhouse Gas, a type of pollutant that contributes to global warming, which is a key focus area in the VSME's Basic Module, requiring SMEs to report on their greenhouse gas emissions.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** GHG
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
 
 ---
 
@@ -4739,6 +5207,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Governance Metrics
+
+**Definition:** Quantitative and qualitative information about an undertaking's governance performance, including corporate ethics, compliance, and board structure.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Basic Module, Comprehensive Module
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Governance of Organizations
 
 **Definition:** A framework for guiding the structure, operations, and accountability of an organization to ensure ethical behavior, transparency, and effective decision-making.
@@ -4812,6 +5296,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Green Financing
+
+**Definition:** Green Financing refers to financial resources directed towards projects, initiatives, or investments that have positive environmental or social impacts, which SMEs may seek to access through sustainability reporting frameworks like the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Introduction section, 2024
+
+---
+
 ### Green IT
 
 **Definition:** The application of environmental strategies to information technology, including energy-efficient technologies and renewable energy integration to reduce operational costs and environmental impact.
@@ -4873,7 +5373,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** GHG
 
-**Synonyms:** GHG emissions, carbon emissions
+**Synonyms:** GHG emissions, carbon emissions, Greenhouse Gas Emissions
 
 **Abbreviation:** GHG
 
@@ -4962,7 +5462,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Domain:** GRI
 
-**Synonyms:** Global Reporting Initiative
+**Synonyms:** Global Reporting Initiative, GRI
 
 **Abbreviation:** GRI
 
@@ -5130,6 +5630,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Human Rights
+
+**Definition:** Human Rights refer to the fundamental rights and freedoms that all individuals are entitled to, which is a key focus area in the VSME's Comprehensive Module, requiring SMEs to report on their human rights impacts and policies.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
+
+---
+
 ### Human Rights Due Diligence
 
 **Definition:** A structured organisational process for identifying, preventing, mitigating, and accounting for adverse human rights impacts across supply chains and business relationships.
@@ -5283,6 +5799,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Impact on Workers and Communities
+
+**Definition:** A topic included in the implementation guidance for the VSME standard, providing examples of how SMEs should report on the impact of their activities on workers and communities.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
 ### Implementation
 
 **Definition:** The process of putting a strategy into action through the allocation of resources, organizational changes, and the execution of specific plans.
@@ -5296,6 +5828,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** Environmental Scanning, Strategy Formulation, Evaluation of Performance, Sustainability Strategy
 
 **Source:** Crafting Corporate Sustainability Strategy, section "Strategy Development and Sustainability: Past and Present", 2026
+
+---
+
+### Implementation Guidance Documents
+
+**Definition:** A set of documents defined by EFRAG's Sustainability Reporting Board (SRB) to be delivered following EFRAG's technical advice to the European Commission, including templates, guidelines, and examples for the VSME standard.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -6219,16 +6767,30 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Materiality (ESRS)
+### Materiality
 
-**Definition:** The significance of an environmental, social, or governance issue to an organization's ability to operate in a given context, as defined by the European Sustainability Reporting Standards.
-**Domain:** ESRS
-**Synonyms:** Material issue, significance
+**Definition:** Materiality refers to the significance of an issue in the context of an organization's sustainability performance, which is a key consideration in determining what information should be disclosed in sustainability reporting frameworks like the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
 **Abbreviation:** none
-**Related terms:** Sustainability, Environmental sustainability
-**Source:** European Sustainability Reporting Standards (ESRS)
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key Considerations section, 2024
 
 ---
+
+### Materiality (ESRS)
+
+**Definition:** A concept used in sustainability reporting to identify and disclose the most significant environmental, social, and governance issues for an organization, as outlined in the European Sustainability Reporting Standards.
+**Domain:** ESRS
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Cost-Benefit Analysis, European Sustainability Reporting Standards
+**Source:** EFR,AG Cover Letter for the VSME.pdf
 
 ---
 
@@ -6250,6 +6812,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Materiality (VSME)
+
+**Definition:** The concept of materiality has been removed entirely from the VSME, as it is no longer required for SMEs to perform materiality analysis.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Corporate Sustainability Reporting Directive (CSRD), European Sustainability Reporting Standards (ESRS)
+
+**Source:** EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf, Section 4, 2026
+
+---
+
 ### Materiality Assessment
 
 **Definition:** A process by which a business identifies and prioritises the environmental, social, and governance topics that are most significant with respect to its impacts on society and the environment and to its own financial performance, informing ESG strategy and reporting.
@@ -6265,6 +6843,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** ESG Business Handbook, Section: ESG Standards in Bosnia and Herzegovina, EFRAG, 2026-06-15
 
 ---
+
+---
+
+### Materiality Principle
+
+**Definition:** A concept in sustainability reporting that identifies the economic, environmental, and social impacts that are most relevant to an organization's stakeholders and should be disclosed.
+
+**Domain:** General
+
+**Synonyms:** Materiality
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -6419,6 +7013,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Modularity
+
+**Definition:** A design principle in the VSME that allows SMEs to choose between different levels of disclosure, including a Basic Module and a Comprehensive Module.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Sustainability Reporting Standards, European Financial Reporting Advisory Group
+**Source:** EFRAG Cover Letter for the VSME.pdf
+
+---
+
 ### Molecular Archipelago
 
 **Definition:** A conceptual model describing the atmosphere as a sparse, discontinuous medium composed of isolated molecules surrounded by vast intermolecular voids, rather than a continuous medium.
@@ -6465,6 +7070,49 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** An Architecture for Sustainable Value Transition within Social and Planetary Boundaries, Background, 2026
 
 ---
+
+---
+
+### Narrative Module on Policies, Actions, and Targets (Narrative-PAT Module)
+
+**Definition:** A previously included module in the VSME that was removed due to its complexity, replaced by a semi-narrative approach such as a checklist of YES/NO questions.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
+
+---
+
+### Narrative-PAT Module
+
+**Definition:** A module within the VSME standard that required narrative disclosures on sustainability topics, which stakeholders requested to be deleted due to its complexity and concerns about the reliability of specific disclosures.
+
+**Domain:** General
+
+**Synonyms:** Narrative-PAT Module (VSME)
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
+### Narrative-Policies, Actions and Targets (PAT) Module
+
+**Definition:** The Narrative-Policies, Actions and Targets (PAT) Module is a component of sustainability reporting frameworks that requires organizations to disclose their materiality assessments, policies, actions, and targets related to sustainability issues, which was considered complex and over-demanding by SMEs in the context of the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
 
 ---
 
@@ -6937,6 +7585,54 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Online Platform
+
+**Definition:** An Online Platform is a digital space that provides tools, templates, and data repositories to support the preparation and sharing of sustainability reports, such as the VSME, to reduce the complexity and administrative burden for SMEs.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VS, 2024)
+
+---
+
+### Online Survey Responses
+
+**Definition:** Feedback collected from the online questionnaire distributed during the public consultation on the VSME standard, summarized in an executive summary and a detailed report.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 1, 2024
+
+---
+
+### Online Tool
+
+**Definition:** An Online Tool is a digital platform or application designed to simplify and support the preparation of sustainability reports, such as the VSME, by providing templates, calculators, and data repositories to reduce the complexity and administrative burden for SMEs.
+
+**Domain:** General
+
+**Synonyms:** Online Tool (VSME)
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
+
+---
+
 ### Organizational Culture
 
 **Definition:** The shared values, beliefs, and behaviors that characterize an organization.
@@ -7191,6 +7887,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Platform on Sustainable Finance
+
+**Definition:** A body that requested a placeholder for the upcoming streamlined EU taxonomy for non-listed SMEs, which was removed from the final VSME standard due to uncertainty about the taxonomy's content.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
 ### Policy Recommendations
 
 **Definition:** Suggested actions or strategies to improve the implementation and effectiveness of Measurement, Reporting, and Verification (MRV) systems in alignment with national and international climate commitments.
@@ -7253,6 +7965,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Global Warming and the Management of Zombies, Technological and Policy Solutions section, 2018
 
 ---
+
+---
+
+### Pollution
+
+**Definition:** The introduction of harmful substances or energy into the environment, which can have negative effects on human health and ecosystems.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -7321,6 +8049,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Synthesis and Characterization of Adsorbents for Post-Combustion CO₂ Capture, section 2, 2020
 
 ---
+
+---
+
+### Preparers and Users
+
+**Definition:** Entities that prepare or use sustainability reports, which were self-classified under the "Other" category in the online survey, despite specific questions in the survey about this group.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 1, 2024
 
 ---
 
@@ -7443,6 +8187,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** *Carbon Sequestration: Methodology, Benefits and Risks* by Satyesh Bhandari
 
 ---
+
+---
+
+### Public Consultation
+
+**Definition:** Public Consultation is a process used to gather feedback from stakeholders on proposed sustainability reporting standards, such as the VSME, to ensure they meet the needs of all relevant parties and are practical for implementation.
+
+**Domain:** General
+
+**Synonyms:** Public Consultation (VSME)
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
 
 ---
 
@@ -7763,6 +8523,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Relevance
+
+**Definition:** The extent to which an undertaking's sustainability disclosures are pertinent to the needs and interests of its stakeholders.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Remediation
 
 **Definition:** The process by which a company provides for or cooperates in addressing adverse impacts it has caused or contributed to, as required under the OECD Six-Step Framework and EU due diligence legislation.
@@ -7896,6 +8672,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** none
 **Related terms:** Circular economy, Biogeochemical cycles of the Earth, Ecosystem cycles
 **Source:** Transition to a Sustainable Circular Society: More than Just Resource Efficiency, Section 3.3, 2026
+
+---
+
+### Resource Use
+
+**Definition:** Resource Use refers to the consumption and management of natural resources, which is a key focus area in the VSME's Basic Module, requiring SMEs to report on their resource usage and efficiency.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
 
 ---
 
@@ -8182,6 +8974,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Sector-Specific Pre-Defined Materiality
+
+**Definition:** A suggestion by stakeholders to use pre-defined materiality criteria tailored to specific sectors, to simplify the application of the materiality principle for SMEs.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, Materiality Principle
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
 ### Segmental Discourse
 
 **Definition:** A circular economy discourse that focuses exclusively on the technical, industrial, and business components of circularity, aiming to improve resource efficiency without addressing socio-political implications.
@@ -8205,6 +9013,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Development_of_a_Course_module_for_Clima.pdf, Section 2, 2026-08-31
 
 ---
+
+---
+
+### Sensitive Information
+
+**Definition:** Information that may be confidential, proprietary, or personal, and may not be disclosed in a sustainability report without consent or legal justification.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Classified Information
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VS, 2026)
 
 ---
 
@@ -8273,6 +9097,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Simplifications
+
+**Definition:** Changes requested by stakeholders to simplify the structure and disclosures of the VSME standard, including the deletion of complex modules and the removal of certain disclosure requirements.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
 ### Single Market Programme
 
 **Definition:** An EU funding programme supporting the functioning of the internal market, under which EFRAG receives financial support from the European Union, with participation also from EEA–EFTA countries and Kosovo.
@@ -8309,21 +9149,14 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Small and Medium-Sized Enterprises (SMEs)
+### Small and medium-sized enterprises (SMEs)
 
-**Definition:** An enterprise classified as micro, small or medium-sized on the basis of balance sheet total, net turnover and average number of employees, as defined in Article 3 of Directive 2013/34/EU, qualifying for a category by not exceeding two of the three applicable thresholds.
-
-**Domain:** CSRD
-
-**Synonyms:** SMEs, Small and Medium Enterprises, Small and medium-sized enterprise
-
+**Definition:** Businesses that are not listed on a stock exchange and are typically smaller in size and resources, with the VSME designed to support their sustainability reporting.
+**Domain:** General
+**Synonyms:** none
 **Abbreviation:** SMEs
-
-**Related terms:** Voluntary Template (SMEs), European Single Access Point
-
-**Source:** EFR. Final Assessment Report, 2026-07-29 · EFRAG Final Assessment Report, 2026-07-29 · Voluntary SME Standard (VSME), Background – Size thresholds, 2026 · VSME Digital Template and XBRL Taxonomy – Explanatory Note, Section 2, 2026
-
----
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
 
 ---
 
@@ -8342,6 +9175,33 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Smart Port: Real-Time Greenhouse Gas Measurement & AI-Controlled Decarbonization System, Section 2, 2026
 
 ---
+
+---
+
+### SME
+
+**Definition:** SME stands for Small and Medium-sized Enterprises, which are businesses that are typically characterized by their size, often measured by the number of employees or annual turnover, and are subject to specific reporting frameworks like the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** SME
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Introduction section, 2024
+
+---
+
+### SME Forum
+
+**Definition:** A proposed initiative under the VSME Ecosystem to promote and ensure market acceptance of the VSME standard by fostering dialogue and collaboration among stakeholders.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
 
 ---
 
@@ -8386,6 +9246,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Corp.Sust.Strategies-specialissueSD_Original.pdf, Section 3, 2026
 
 ---
+
+---
+
+### Social Metrics
+
+**Definition:** Quantitative and qualitative information about an undertaking's social performance, including workforce characteristics, health and safety, and labor practices.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Basic Module, Comprehensive Module
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -8573,21 +9449,51 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### SR TEG
+
+**Definition:** SR TEG stands for Sustainability Reporting Technical Expert Group, a body within EFRAG that provides technical expertise and guidance on the development and approval of sustainability reporting standards, including the VSME.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** SR TEG
+
+**Related terms:** VSME, EFRAG, SRB, ESRS
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), EFRAG SR TEG approval section, 2024
+
+---
+
+### SRB
+
+**Definition:** SRB stands for Sustainability Reporting Board, a body within EFRAG responsible for approving sustainability reporting standards, including the VSME, to ensure they meet the needs of stakeholders and align with broader reporting frameworks.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** SRB
+
+**Related terms:** VSME, EFRAG, SR TEG, ESRS
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), EFRAG SRB approval section, 2024
+
+---
+
 ### Stakeholder
 
-**Definition:** An individual or organization with an interest in or affected by a particular issue, such as SME financing and reporting.
+**Definition:** Individuals or groups that are affected by or can affect an undertaking's operations, including investors, employees, customers, and the community.
 
-**Domain:** ESRS
+**Domain:** General
 
-**Synonyms:** Interested Party, Participant
+**Synonyms:** Stakeholders
 
 **Abbreviation:** none
 
-**Related terms:** Voluntary Template (SMEs), European Single Access Point
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
 
-**Source:** EFRAG Final Assessment Report, 2026-07-29
-
----
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -8611,12 +9517,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Stakeholder Engagement
 
-**Definition:** The process of involving and communicating with stakeholders, including investors, customers, and regulatory bodies, to align corporate strategies with sustainability expectations.
+**Definition:** The process of involving stakeholders in an undertaking's decision-making and communication, to ensure their needs and concerns are considered.
+
 **Domain:** General
-**Synonyms:** Stakeholder Interaction
+
+**Synonyms:** none
+
 **Abbreviation:** none
-**Related terms:** Corporate Sustainability, Digital Transformation, Supply Chain Management
-**Source:** Sustainability and Business, Corporate Sustainability and the Technology Sector section, 2025
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -9027,6 +9938,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Sustainability Data Requests
+
+**Definition:** Requests made by business counterparties for sustainability-related information from SMEs, which motivated the development of the VSME standard.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 1, 2024
+
+---
+
 ### Sustainability Driver
 
 **Definition:** A factor, either internal or external, that influences a company's decision to integrate sustainability into its strategy, including push/pull factors, market/nonmarket forces, or supportive/hindering factors.
@@ -9058,6 +9985,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** SDG-CSRD-ESRS matrix.pdf, EFRAG, 2026-06-15
 
 ---
+
+---
+
+### Sustainability Issues
+
+**Definition:** Environmental, social, and governance topics that an undertaking may disclose in its sustainability report, including topics such as climate change, human rights, and labor practices.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Basic Module, Comprehensive Module
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -9097,19 +10040,33 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Sustainability Reporting
 
-**Definition:** The disclosure of information related to an organization's environmental, social, and governance (ESG) performance.
+**Definition:** Sustainability Reporting is the process by which organizations disclose information about their environmental, social, and governance (ESG) impacts, performance, and strategies to stakeholders, as part of their corporate reporting.
 
-**Domain:** ESRS
+**Domain:** General
 
-**Synonyms:** none
+**Synonyms:** Corporate Sustainability Reporting
 
 **Abbreviation:** none
 
-**Related terms:** [[Financial Reporting]], [[European Single Access Point (ESAP)]]
+**Related terms:** VSME, ESRS, CSRD, EFRAG, SRB
 
-**Source:** EFRAG Final Assessment Report, 2026-07-29
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Introduction section, 2024
 
 ---
+
+### Sustainability Reporting Board (SRB)
+
+**Definition:** A body within EFRAG responsible for defining implementation guidance documents and technical advice for the VSME standard.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** SRB
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
 
 ---
 
@@ -9220,14 +10177,12 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Sustainable finance
 
-**Definition:** A financial system that integrates environmental, social, and governance (ESG) factors into investment and banking practices to promote long-term sustainability and responsible economic growth.
+**Definition:** A field of finance focused on directing capital towards investments that contribute to sustainable development, including initiatives like the VSME to support SMEs in accessing green financing.
 **Domain:** General
-**Synonyms:** Responsible finance
+**Synonyms:** none
 **Abbreviation:** none
-**Related terms:** Green banking, Climate risk governance
-**Source:** The Evolution of Sustainable Finance Paradigms in Banking: Transitioning from Green Banking to Climate Risk Governance, section "Theoretical Foundations: Sustainable Banking Typologies and the Triple Bottom Line"
-
----
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
 
 ---
 
@@ -9667,6 +10622,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Transparency
+
+**Definition:** The openness and clarity with which an undertaking discloses information about its sustainability performance and impacts.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Transport-Related Changes
 
 **Definition:** Modifications to transportation systems and practices aimed at reducing carbon emissions and promoting sustainable mobility.
@@ -9779,6 +10750,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** ESG Business Handbook, Section: International Frameworks, EFRAG, 2026-06-15
 
 ---
+
+---
+
+### Understandability
+
+**Definition:** The clarity and simplicity with which an undertaking's sustainability disclosures are presented, enabling stakeholders to comprehend the information.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -9954,6 +10941,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Verifiability
+
+**Definition:** The ability to verify the accuracy and reliability of an undertaking's sustainability disclosures through evidence and documentation.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Sustainability Reporting, Materiality
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
 ### Visionary – Holistic Sustainability Strategy
 
 **Definition:** A corporate sustainability strategy that encompasses sustainability issues across all business activities, deriving competitive advantages through innovation and differentiation.
@@ -10047,21 +11050,19 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
-### Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)
+### Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)
 
-**Definition:** A standard developed by EFRAG to address the market's need for a common reference point for SMEs to respond to sustainability data requests from business partners.
+**Definition:** A voluntary reporting standard designed for non-listed small and medium-sized enterprises (SMEs) not subject to the mandatory requirements of the Corporate Sustainability Reporting Directive (CSRD).
 
-**Domain:** ESRS
+**Domain:** General
 
 **Synonyms:** none
 
 **Abbreviation:** VSME
 
-**Related terms:** EFRAG, CSRD, SME, VSME Digital Template, VSME XBRL Taxonomy
+**Related terms:** Corporate Sustainability Reporting Directive (CSRD), Cost-Benefit Analysis (CBA), EFRAG, Sustainability Reporting
 
-**Source:** VSME Digital Template and XBRL Taxonomy – Explanatory Note, Section 2, 2026
-
----
+**Source:** EFRAG's Cover Letter and Cost Benefit Analysis on VSME.pdf, Section 1, 2026
 
 ---
 
@@ -10117,6 +11118,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### VSME
+
+**Definition:** VSME stands for the Voluntary Sustainability Reporting Standard for non-listed micro-, small- and medium-sized undertakings, a framework designed to support SMEs in reporting on environmental, social, and governance (ESG) issues through a simplified and standardized approach.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** VSME
+
+**Related terms:** EFRAG, ESRS, CSRD, SRB, SR T
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Introduction section, 2024
+
+---
+
 ### VSME Digital Template
 
 **Definition:** A tool developed by the EFRAG Secretariat to enable user-friendly data entry for SMEs, including auto-calculation of totals, validations, and consistency checks.
@@ -10132,6 +11149,49 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** VSME Digital Template and XBRL Taxonomy – Explanatory Note, Section 2, 2026
 
 ---
+
+---
+
+### VSME Ecosystem
+
+**Definition:** A set of complementary initiatives envisioned by EFRAG to support the adoption and implementation of the VSME, including the SME Forum, outreach events, and the development of a supporting guide.
+**Domain:** General
+**Synonyms:** none
+**Abbreviation:** none
+**Related terms:** Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), European Financial Reporting Advisory Group, European Sustainability Reporting Standards
+**Source:** EFRAG Cover Letter for the VSME.pdf
+
+---
+
+### VSME Pollution Guidance
+
+**Definition:** A guidance document included in the implementation guidance for the VSME standard, aimed at helping SMEs report on pollution-related sustainability issues.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG
+
+**Source:** VSME Feedback Statement from the Public Consultation.pdf, section 4, 2024
+
+---
+
+### VSME Standard
+
+**Definition:** A voluntary sustainability reporting framework for non-listed micro-, small- and medium-sized undertakings (SMEs) developed by EFRAG to support sustainability disclosure.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** EFRAG, ESRS, SME, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 1, 2026
 
 ---
 
@@ -10187,6 +11247,38 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Waste Management
+
+**Definition:** The processes and systems used by an undertaking to manage waste, including reduction, reuse, recycling, and disposal.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
+### Water
+
+**Definition:** Water refers to the availability, use, and management of water resources, which is a key focus area in the VSME's Basic Module, requiring SMEs to report on their water usage and management practices.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
+
+---
+
 ### Water Footprint Assessment
 
 **Definition:** A method for assessing the water usage and impact associated with products and services throughout their life cycle.
@@ -10195,6 +11287,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** WF
 **Related terms:** ISO 14046, Life Cycle Assessment, Environmental Management Systems
 **Source:** Most professionals know ESG matters.pdf
+
+---
+
+### Water Use
+
+**Definition:** The consumption of water by an undertaking, including the quantity used, sources, and efficiency of water use.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME Standard, Environmental Metrics, Sustainability Reporting
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
 
 ---
 
@@ -10273,6 +11381,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** none
 **Related terms:** ISO 37002, Corporate Governance, Risk Management
 **Source:** Most professionals know ESG matters.pdf
+
+---
+
+### Workforce Characteristics
+
+**Definition:** Workforce Characteristics refer to the demographic and employment-related attributes of an organization's workforce, which is a key focus area in the VSME's Basic Module, requiring SMEs to report on their workforce composition and diversity.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** VSME, EFRAG, ESRS, CSRD
+
+**Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Structure and Content section, 2024
 
 ---
 
