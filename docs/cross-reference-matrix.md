@@ -2,7 +2,7 @@
 title: Cross-Reference Matrix
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 # Cross-Reference Matrix
@@ -29,10 +29,11 @@ date_updated: 2026-12-23
 | [ISSB](standards/issb/index.md) | ISSB |  |  |
 | [SFDR](standards/sfdr/index.md) | SFDR |  |  |
 | [VSME](standards/vsme/index.md) | VSME |  | sustainability-reporting, small-medium-enterprises, efg, eurpean-commission |
-| [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
+| [EFRAG Cover Letter and Cost Benefit Analysis on the VSME](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
 | [Reports — 2024](reports/2024/index.md) |  |  |  |
-| [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |
-| [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) | VSME |  | sustainability-reporting, stakeholder-input, public-consultation, reporting-framework |
+| [VSME Basis for Conclusions](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |
+| [VSME Feedback Statement from the Public Consultation](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) | VSME |  | sustainability-reporting, stakeholder-input, public-consultation, reporting-framework |
+| [VSME Standard](reports/2024/vsme-standard.md) | VSME |  | sustainability-reporting, small-business, environmental-metrics, social-metrics |
 | [Reports — 2025](reports/2025/index.md) |  |  |  |
 | [Sustainability and ESG Reporting Frameworks](reports/2026/6-esg-reporting-frameworks.md) | ESRS, GRI, TCFD | SDG-15 |  |
 | [An Architecture for Sustainable Value Transition within Social and Planetary Boundaries](reports/2026/an-architecture-for-sustainable-value-transition-within-social-and-planetary-boundaries-.md) | ESRS | SDG-13, SDG-12, SDG-4 |  |
@@ -94,7 +95,6 @@ date_updated: 2026-12-23
 | [Transition to a Sustainable Circular Society: More than Just Resource Efficiency](reports/2026/transition_to_a_sustainable_circular_soc.md) | Circular-Economy, Climate | SDG-12, SDG-9, SDG-15 |  |
 | [VSME Digital Template and XBRL Taxonomy](reports/2026/vsme-digital-template-and-xbrl-taxonomy-explanatory-note-june-2026.md) | VSME | SDG-15 |  |
 | [Voluntary SME Standard (VSME)](reports/2026/vsme-standard-nl-onofficiële-vertaling-met-ai.md) | VSME | SDG-13, SDG-12, SDG-4 |  |
-| [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md) | VSME |  | sustainability-reporting, small-business, environmental-metrics, social-metrics |
 | [Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value](reports/2026/webinar-vsme---marlou-duchateau-en-esther-roelofsen.md) | VSME | SDG-12, SDG-7, SDG-8 |  |
 | [Sustainability Management: A Systems Approach](reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md) | Sustainability Management | SDG-12, SDG-9, SDG-15 |  |
 | [GRI](frameworks/gri/index.md) | GRI |  |  |

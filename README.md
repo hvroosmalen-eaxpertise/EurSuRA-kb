@@ -16,7 +16,7 @@ It is built with [MkDocs](https://www.mkdocs.org/) and the [Material theme](http
 | **Frameworks** | UN SDGs, GRI, TCFD |
 | **Models** | Semantic model, concept map, ontology, cross-reference matrix, **SDG summary** |
 | **Glossary** | Definitions of all key terms |
-| **Reports** | Ingested source documents, summarised into draft pages (under [2026](docs/reports/2026/index.md)) |
+| **Reports** | Ingested source documents, summarised into draft pages (by year: [2024](docs/reports/2024/index.md), [2025](docs/reports/2025/index.md), [2026](docs/reports/2026/index.md)) |
 
 ## Running the Wiki
 

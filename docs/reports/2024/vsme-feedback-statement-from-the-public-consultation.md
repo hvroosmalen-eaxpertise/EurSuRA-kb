@@ -1,5 +1,5 @@
 ---
-title: VSME Feedback Statement
+title: VSME Feedback Statement from the Public Consultation
 summary: EFRAG conducted a public consultation on a voluntary sustainability reporting
   standard for non-listed SMEs, gathering stakeholder input to inform the development
   of the final standard. Key themes included the need for online tools, simplifications,

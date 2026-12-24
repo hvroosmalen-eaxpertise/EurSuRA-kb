@@ -1,5 +1,5 @@
 ---
-title: EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)
+title: VSME Basis for Conclusions
 summary: The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs
   (VSME) provides a simplified and standardized framework for SMEs to report on environmental,
   social, and governance (ESG) issues. Developed through public consultation and field

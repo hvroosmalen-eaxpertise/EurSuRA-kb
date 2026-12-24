@@ -2,7 +2,7 @@
 title: SDG Summary
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 # SDG Summary
@@ -154,8 +154,7 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md)
 - [Corporate Sustainability Strategy Deployment: A Case Study Using Hoshin Kanri](reports/2026/corporate_sustainability_strategy_deploy.md)
 - [Crafting Corporate Sustainability Strategy](reports/2026/crafting_corporate_sustainability_strate.md)
-- [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md)
-- [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md)
+- [EFRAG Cover Letter and Cost Benefit Analysis on the VSME](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md)
 - [Firm Strategy for Sustainability](reports/2026/firm_strategy_for_sustainability.md)
 - [ISO Standards for ESG Implementation](reports/2026/most-professionals-know-esg-matters.md)
 - [Modeling corporate sustainability strategy](reports/2026/modeling_corporate_sustainability_strate.md)
@@ -165,5 +164,6 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [Sustainability and Business](reports/2026/sustainability_and_business.md)
 - [Sustainability Balanced Scorecard](reports/2026/the_sustainability_balanced_scorecard_li.md)
 - [The Evolution of Sustainable Finance Paradigms in Banking: Transitioning from Green Banking to Climate Risk Governance](reports/2026/the_evolution_of_sustainable_finance_par.md)
-- [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md)
-- [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md)
+- [VSME Basis for Conclusions](reports/2024/vsme-basis-for-conclusions.md)
+- [VSME Feedback Statement from the Public Consultation](reports/2024/vsme-feedback-statement-from-the-public-consultation.md)
+- [VSME Standard](reports/2024/vsme-standard.md)

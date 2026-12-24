@@ -1,5 +1,5 @@
 ---
-title: EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)
+title: VSME Standard
 summary: The VSME Standard is a voluntary framework developed by EFRAG to support
   small businesses in disclosing sustainability information. It is structured into
   two modules, the Basic and Comprehensive Module, offering varying levels of disclosure
@@ -7,6 +7,7 @@ summary: The VSME Standard is a voluntary framework developed by EFRAG to suppor
   while being proportionate to the needs of SMEs.
 date_added: 2026-12-22
 date_updated: '2026-12-22'
+source_year: 2024
 content_type: report
 domain:
 - VSME

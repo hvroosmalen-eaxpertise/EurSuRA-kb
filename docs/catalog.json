@@ -377,7 +377,7 @@
     "wikilinks": []
   },
   {
-    "title": "Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)",
+    "title": "EFRAG Cover Letter and Cost Benefit Analysis on the VSME",
     "summary": "EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted to the European Commission as part of EFRAG's technical advice. The VSME is a voluntary standard for SMEs not subject to the CSRD, and the report highlights the importance of cost-benefit analyses in informing sustainability reporting decisions.",
     "content_type": "report",
     "domain": [
@@ -394,7 +394,7 @@
     ]
   },
   {
-    "title": "EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)",
+    "title": "VSME Basis for Conclusions",
     "summary": "The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) provides a simplified and standardized framework for SMEs to report on environmental, social, and governance (ESG) issues. Developed through public consultation and field testing, the standard aims to reduce reporting burdens and enhance SMEs' access to green financing. It aligns with the European Sustainability Reporting Standards (ESRS) and includes two modules to address varying levels of reporting complexity.",
     "content_type": "report",
     "domain": [
@@ -424,7 +424,7 @@
     ]
   },
   {
-    "title": "VSME Feedback Statement",
+    "title": "VSME Feedback Statement from the Public Consultation",
     "summary": "EFRAG conducted a public consultation on a voluntary sustainability reporting standard for non-listed SMEs, gathering stakeholder input to inform the development of the final standard. Key themes included the need for online tools, simplifications, and adjustments to the reporting framework. The consultation received 311 online responses and 22 comment letters, highlighting concerns about complexity and the need for guidance.",
     "content_type": "report",
     "domain": [
@@ -439,6 +439,39 @@
       "Human Rights Due Diligence",
       "Sustainability Reporting",
       "workshops"
+    ]
+  },
+  {
+    "title": "VSME Standard",
+    "summary": "The VSME Standard is a voluntary framework developed by EFRAG to support small businesses in disclosing sustainability information. It is structured into two modules, the Basic and Comprehensive Module, offering varying levels of disclosure requirements. The standard is designed to align with the ESRS for large undertakings while being proportionate to the needs of SMEs.",
+    "content_type": "report",
+    "domain": [
+      "VSME"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/vsme-standard/",
+    "wikilinks": [
+      "6",
+      "Benchmark 39",
+      "Benchmark 41",
+      "Benchmark 44",
+      "Benchmark 48",
+      "Benchmark 51",
+      "Benchmark 54",
+      "Benchmark 55",
+      "Benchmark 57",
+      "EBA Pillar 3 40",
+      "EBA Pillar 3 47",
+      "EBA Pillar 3 50",
+      "EBA Pillar 3 53",
+      "EBA Pillar 3 55",
+      "SFDR 42",
+      "SFDR 43",
+      "SFDR 45",
+      "SFDR 49",
+      "SFDR 52",
+      "SFDR 56"
     ]
   },
   {
@@ -596,7 +629,7 @@
   },
   {
     "title": "Carbon Sequestration",
-    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (COâ‚‚), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
+    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (CO2), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
     "content_type": "report",
     "domain": [
       "Climate"
@@ -729,14 +762,7 @@
     "url": "reports/2026/corporate_sustainability_strategy_deploy/",
     "wikilinks": [
       "Corporate sustainability",
-      "Dynamic capabilities",
-      "Fatima & Elbanna, 2023",
-      "Hoshin kanri",
-      "Kiesnere & Baumgartner, 2019",
-      "Löfving et al., 2021",
-      "Stakeholder theory",
-      "Strategy deployment",
-      "Teece, 2018"
+      "Stakeholder theory"
     ]
   },
   {
@@ -1488,39 +1514,6 @@
       "Greenhouse gas emissions reporting",
       "Small and medium-sized enterprises",
       "Sustainable finance"
-    ]
-  },
-  {
-    "title": "EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)",
-    "summary": "The VSME Standard is a voluntary framework developed by EFRAG to support small businesses in disclosing sustainability information. It is structured into two modules, the Basic and Comprehensive Module, offering varying levels of disclosure requirements. The standard is designed to align with the ESRS for large undertakings while being proportionate to the needs of SMEs.",
-    "content_type": "report",
-    "domain": [
-      "VSME"
-    ],
-    "status": "draft",
-    "generated": false,
-    "url": "reports/2026/vsme-standard/",
-    "wikilinks": [
-      "6",
-      "Benchmark 39",
-      "Benchmark 41",
-      "Benchmark 44",
-      "Benchmark 48",
-      "Benchmark 51",
-      "Benchmark 54",
-      "Benchmark 55",
-      "Benchmark 57",
-      "EBA Pillar 3 40",
-      "EBA Pillar 3 47",
-      "EBA Pillar 3 50",
-      "EBA Pillar 3 53",
-      "EBA Pillar 3 55",
-      "SFDR 42",
-      "SFDR 43",
-      "SFDR 45",
-      "SFDR 49",
-      "SFDR 52",
-      "SFDR 56"
     ]
   },
   {

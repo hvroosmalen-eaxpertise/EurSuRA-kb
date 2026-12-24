@@ -5,7 +5,7 @@ domain:
 - VSME
 status: published
 reviewed_by: hvroosmalen-eaxpertise
-reviewed_on: '2026-10-23'
+reviewed_on: '2026-12-24'
 date_added: '2026-06-08'
 date_updated: '2026-12-21'
 source_file: Webinar VSME - Marlou Duchateau en Esther Roelofsen.pdf

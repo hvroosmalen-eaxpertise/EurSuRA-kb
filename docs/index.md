@@ -25,7 +25,7 @@ models, and a generated catalog.
 | **Frameworks** | [UN SDGs](frameworks/un-sdgs/index.md), [GRI](frameworks/gri/index.md), [TCFD](frameworks/tcfd/index.md) |
 | **Models** | [Semantic model](models/semantic-model.md), [Concept map](models/concept-map.md), [Ontology](models/ontology.md), [Cross-reference matrix](cross-reference-matrix.md) |
 | **Insights** | [Cross-domain synthesis pages](insights/index.md) on practical reporting questions |
-| **Reports** | [Ingested source documents](reports/2026/index.md) summarised into draft pages |
+| **Reports** | Ingested source documents summarised into draft pages, by year: [2024](reports/2024/index.md), [2025](reports/2025/index.md), [2026](reports/2026/index.md) |
 | **Glossary** | [Definitions of all key terms](glossary.md), kept consistent across domains |
 | **Catalog** | [Every page, grouped by type](catalog.md) — also served as [`catalog.json`](catalog.json) |
 

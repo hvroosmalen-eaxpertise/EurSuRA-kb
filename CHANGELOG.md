@@ -13,7 +13,7 @@
 ### Added (ingested)
 - **VSME Feedback Statement from the Public Consultation.pdf** → `reports\2024\vsme-feedback-statement-from-the-public-consultation.md` — VSME Feedback Statement (domain: VSME)
 
-- **VSME Standard.pdf** → `reports\2026\vsme-standard.md` — EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME) (domain: VSME)
+- **VSME Standard.pdf** → `reports\2024\vsme-standard.md` — EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME) (domain: VSME)
 
 ---
 

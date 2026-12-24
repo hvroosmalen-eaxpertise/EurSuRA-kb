@@ -1,5 +1,5 @@
 ---
-title: Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)
+title: EFRAG Cover Letter and Cost Benefit Analysis on the VSME
 summary: EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability
   Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial
   impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted
