@@ -57,7 +57,7 @@ This KB uses these local ports:
 |---|---|
 | 8000 | The wiki (the MkDocs default, `mkdocs.yml` sets no `dev_addr`) |
 | 8004 | The "Ask the KB" chat server (`chat.port` in `config/kb.yaml`) |
-| 8006 | Reserved for the helper server of the "Add a source" page |
+| 8006 | The helper server of the "Add a source" page (`upload.port` in `config/kb.yaml`) |
 
 The other KBs use other ports, see the [port overview in kb-framework](../kb-framework/README.md#local-ports).
 
