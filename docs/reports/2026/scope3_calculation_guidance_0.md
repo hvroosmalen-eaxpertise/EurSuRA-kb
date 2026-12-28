@@ -3152,7 +3152,7 @@ To calculate total projected lifetime emissions from project finance and debt in
 - [[Scope 2]]
 - [[Scope 3]]
 - [[Greenhouse Gas Emissions]]
-- [[Corporate Value Chain]]
+- [[Corporate Value Chain (Scope 3) Accounting and Reporting Standard]]
 
 ## References
 
