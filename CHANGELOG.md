@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-28
+
+### Added (ingested)
+- **determining-your-ghg-inventory-boundaries.html** → `standards\ghg-protocol\index.md` — Determining Your GHG Inventory Boundaries (domain: GHG)
+
+- **ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf** → `reports\2024\iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md` — ISCC EU 205 Greenhouse Gas Emissions (domain: ISCC, EU-TAXONOMY, GHG)
+
+- **Scope3_Calculation_Guidance_0.pdf** → `reports\2026\scope3_calculation_guidance_0.md` — Scope 3 Emissions Calculation Guidance (domain: GHG)
+
+- **what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html** → `reports\2026\what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md` — What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately? (domain: GHG)
+
+- **ghg-scopes-1-2-and-3-explained.html** → `standards\ghg-protocol\index.md` — GHG Scopes 1, 2 and 3 Explained (domain: GHG)
+
+- **how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html** → `reports\2004\how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md` — How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026) (domain: GHG)
+
+---
+
+
 ## 2026-12-24
 
 ### Added
