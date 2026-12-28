@@ -2108,6 +2108,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Control Approach
+
+**Definition:** The control approach accounts for 100% of GHG emissions from operations over which a company has financial or operational control, regardless of equity ownership.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Equity Share Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
 ### Corporate Ethics
 
 **Definition:** The principles and values that guide an undertaking's behavior and decision-making, including integrity, transparency, and accountability.
@@ -3540,19 +3556,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Enterprise Resource Planning
 
-**Definition:** An integrated organisational management system that may serve as a data source for VSME sustainability reporting, with some providers developing dedicated CSRD or VSME extension modules.
+**Definition:** Enterprise resource planning (ERP) is a system used to manage and streamline an organisation's business processes, including the collection and management of greenhouse gas emissions data.
 
-**Domain:** VSME
+**Domain:** General
 
 **Synonyms:** none
 
 **Abbreviation:** ERP
 
-**Related terms:** [[VSME Standard]], [[Data Collection Plan]], [[Key Performance Indicators]]
+**Related terms:** GHG Inventory, Operational Boundary
 
-**Source:** Q&A Navigation Webinar VSME, CSRD Collectief / EFRAG, 2026
-
----
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
 
 ---
 
@@ -3866,6 +3880,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Bold_leadership_radical_action_What_Bris.pdf, section "Taking Action: Who’s Responsible?", 2020
 
 ---
+
+---
+
+### Equity Share Approach
+
+**Definition:** The equity share approach accounts for GHG emissions from operations according to a company's share of equity in the operation, reflecting its economic interest rather than legal ownership.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Control Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
 
 ---
 
@@ -4725,6 +4755,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Financial Control
+
+**Definition:** Financial control refers to having a significant financial influence or ownership over an entity, such as a subsidiary or investment, allowing the company to make financial decisions that can affect its activities and emissions.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Control Approach, Organisational Boundary, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
 ### Financial Materiality
 
 **Definition:** The dimension of double materiality that assesses whether sustainability-related risks and opportunities are significant to the financial position, performance, or cash flows of the reporting organisation.
@@ -5212,6 +5258,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** GHG_Accounting_and_Reporting_Multi_Scope.pdf, Section 1, 2026
 
 ---
+
+---
+
+### GHG Inventory
+
+**Definition:** A GHG inventory is a systematic approach to quantifying and reporting greenhouse gas emissions, which includes defining organisational and operational boundaries to ensure transparency and consistency in emissions reporting.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Operational Boundary, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Background, 2026
 
 ---
 
@@ -7867,6 +7929,54 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Operational Boundary
+
+**Definition:** The operational boundary involves identifying, classifying, and categorising emissions sources within a company's value chain to determine which emissions are included in the GHG inventory.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** GHG Inventory, Scope 1, Scope 2, Scope 3, Enterprise Resource Planning
+
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
+
+---
+
+### Operational Control
+
+**Definition:** Operational control refers to having direct influence and decision-making power over the day-to-day activities of an entity, even if the entity does not have majority equity in the company.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Control Approach, Organisational Boundary, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
+### Organisational Boundary
+
+**Definition:** The organisational boundary delineates the extent of a company's responsibility for measuring and reporting GHG emissions, distinguishing between equity and control in complex corporate structures.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Equity Share Approach, Control Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
 ### Organizational Culture
 
 **Definition:** The shared values, beliefs, and behaviors that characterize an organization.
@@ -9097,6 +9207,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Scope 1 Emission
+
+**Definition:** Scope 1 emissions are direct greenhouse gas emissions that arise from the company's own activities, such as fuel combustion and process emissions.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** GHG Inventory, Operational Boundary, Scope 2 Emission, Scope 3 Emission
+
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
+
+---
+
 ### Scope 1 Emissions
 
 **Definition:** Direct greenhouse gas emissions from sources owned or controlled by the company, such as fuel combustion and refrigerant leaks.
@@ -9113,6 +9239,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Scope 2 Emission
+
+**Definition:** Scope 2 emissions are indirect greenhouse gas emissions from the consumption of purchased energy, such as electricity, heating, and cooling, which are generated by external entities.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** GHG Inventory, Operational Boundary, Scope 1 Emission, Scope 3 Emission
+
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
+
+---
+
 ### Scope 2 Emissions
 
 **Definition:** Indirect greenhouse gas emissions from the production of electricity, heat, steam, and cooling that a company purchases and uses.
@@ -9126,6 +9268,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** GHG Scopes, Scope 1, Scope 3
 
 **Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+
+---
+
+### Scope 3 Emission
+
+**Definition:** Scope 3 emissions are all other indirect greenhouse gas emissions that occur in the value chain of the company, including upstream and downstream emissions from suppliers, transportation, and product use.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** GHG Inventory, Operational Boundary, Scope 1 Emission, Scope 2 Emission
+
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
 
 ---
 

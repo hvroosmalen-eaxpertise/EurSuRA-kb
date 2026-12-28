@@ -157,3 +157,13 @@ If you need a defensible Scope 3 baseline for a target or a disclosure deadline,
 [^3]: CDP and BCG. (2024). [Scope 3 Upstream: Big Challenges, Simple Remedies](https://www.cdp.net/press-releases/corporates-supply-chain-scope-3-emissions-are-26-times-higher-than-their-operational-emissions). Retrieved from [https://www.cdp.net](https://www.cdp.net)
 
 [^4]: BCG and CO2 AI. (2024). [Boosting bottom line: Reducing carbon emissions](https://www.bcg.com/publications/2024/boosting-bottom-line-reducing-carbon-emissions). Retrieved from [https://www.bcg.com](https://www.bcg.com)
+
+<!-- figures:begin what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel -->
+
+## Figures
+
+![Diagram of Scope 1, 2 and 3 emissions across a company's upstream activities, own operations and downstream activities](../../assets/figures/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel/fig-01.jpg)
+
+*Figure 1: Diagram of Scope 1, 2 and 3 emissions across a company's upstream activities, own operations and downstream activities*
+
+<!-- figures:end what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel -->

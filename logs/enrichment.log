@@ -272,3 +272,7 @@
 2026-12-28T20:15:12 [INFO] TAGGED ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf → domain=['ISCC', 'EU-TAXONOMY', 'GHG']
 2026-12-28T20:15:12 [INFO] OWN_PAGE ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf: framework → report (article longer than the merge limit)
 2026-12-28T20:20:47 [INFO] GLOSSARY_UPSERT 17 entries
+2026-12-28T21:09:02 [INFO] STYLE_APPLIED determining-your-ghg-inventory-boundaries.html
+2026-12-28T21:09:02 [INFO] TAGGED determining-your-ghg-inventory-boundaries.html → domain=GHG
+2026-12-28T21:23:13 [INFO] MERGED determining-your-ghg-inventory-boundaries.html → index.md
+2026-12-28T21:27:25 [INFO] GLOSSARY_UPSERT 11 entries
