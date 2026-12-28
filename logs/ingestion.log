@@ -416,3 +416,8 @@
 2026-12-28T18:41:41 [INFO] FIGURES 17 saved for Scope3_Calculation_Guidance_0.pdf
 2026-12-28T18:41:41 [INFO] WRITTEN docs\reports\2026\scope3_calculation_guidance_0.md
 2026-12-28T18:46:30 [INFO] DONE Scope3_Calculation_Guidance_0.pdf → scope3_calculation_guidance_0.md
+2026-12-28T19:10:02 [INFO] START ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T19:13:46 [INFO] EXTRACTED 192K chars from ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:18 [INFO] FIGURES 8 saved for ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:18 [INFO] WRITTEN docs\reports\2024\iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md
+2026-12-28T20:20:47 [INFO] DONE ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf → iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md

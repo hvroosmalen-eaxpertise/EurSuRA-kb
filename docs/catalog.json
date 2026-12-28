@@ -426,6 +426,20 @@
     ]
   },
   {
+    "title": "ISCC EU 205 Greenhouse Gas Emissions",
+    "summary": "The ISCC EU 205 document outlines requirements for calculating, documenting, and verifying greenhouse gas emissions for biofuels, bioliquids, and biomass fuels in the EU. It aligns with EU regulations and provides guidance on emission factors, calculation methodologies, and verification processes. The document is valid from 01 January 2024 and includes updates based on the Implementing Regulation (EU) 2022/996.",
+    "content_type": "report",
+    "domain": [
+      "ISCC",
+      "EU-TAXONOMY",
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024/",
+    "wikilinks": []
+  },
+  {
     "title": "EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)",
     "summary": "The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) provides a simplified and standardized framework for SMEs to report on environmental, social, and governance (ESG) issues. Developed through public consultation and field testing, the standard aims to reduce reporting burdens and enhance SMEs' access to green financing. It aligns with the European Sustainability Reporting Standards (ESRS) and includes two modules to address varying levels of reporting complexity.",
     "content_type": "report",
@@ -1801,7 +1815,7 @@
       "Corporate Sustainability Reporting Directive (CSRD)",
       "EU Taxonomy",
       "European Sustainability Reporting Standards (ESRS)",
-      "Greenhouse Gas Protocol (GHG Protocol)",
+      "Greenhouse Gas Protocol",
       "Sustainable Finance Disclosure Regulation (SFDR)",
       "Task Force on Climate-related Financial Disclosures (TCFD)",
       "Voluntary Sustainability Reporting Standard for SMEs (VSME)"
@@ -1816,21 +1830,18 @@
     "generated": true,
     "url": "insights/double-materiality-across-regimes/",
     "wikilinks": [
-      "Corporate Social Responsibility (CSR)",
       "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality",
       "Double Materiality Assessment",
-      "ESG (Environmental, Social, and Governance)",
-      "European Green Deal",
       "European Sustainability Reporting Standards (ESRS)",
       "Financial Materiality",
       "Global Reporting Initiative (GRI)",
       "Impact Materiality",
-      "Materiality",
-      "Paris Agreement",
+      "OECD Guidelines for Multinational Enterprises",
       "Stakeholder Engagement",
       "Sustainability Reporting",
-      "Sustainable Finance Disclosure Regulation (SFDR)",
+      "UN Global Compact",
+      "UN Guiding Principles on Business and Human Rights",
       "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   },
@@ -1843,24 +1854,14 @@
     "generated": true,
     "url": "insights/the-sme-reporting-pathway/",
     "wikilinks": [
-      "2030 Agenda for Sustainable Development",
-      "3TG Minerals",
-      "Accountability",
-      "Action (SCI context)",
-      "Adaptation Funds",
-      "Adaptation Strategies",
-      "Additional Financial Institutions (AFI) Module",
-      "Adsorbent",
-      "Adsorption",
-      "Adverse Impacts",
-      "Affected Stakeholders",
-      "Corporate Sustainability Reporting Directive",
+      "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality Assessment",
+      "ESG (Environmental, Social, and Governance)",
       "European Financial Reporting Advisory Group",
       "European Sustainability Reporting Standards",
+      "Non-Financial Reporting Directive",
       "Small and medium-sized enterprises",
-      "Voluntary Sustainability Reporting Standard for SMEs",
-      "vsme"
+      "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   }
 ]

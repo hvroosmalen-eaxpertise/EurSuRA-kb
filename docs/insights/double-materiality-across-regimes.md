@@ -8,25 +8,21 @@ date_updated: 2026-12-28
 
 # Double Materiality Across Regimes
 
-Double materiality is a core concept in sustainability reporting, requiring organisations to disclose both the financial effects of sustainability factors on their business (financial materiality) and the impacts of their activities on people and the environment (impact materiality). The **Corporate Sustainability Reporting Directive (CSRD)** and the **European Sustainability Reporting Standards (ESRS)** mandate double materiality as a central requirement, while the **Global Reporting Initiative (GRI)** adopts a similar but distinct approach, focusing on impact materiality as its primary lens. This article explores how double materiality is defined and operationalised across these regimes, highlighting their similarities, differences, and interrelations.
+Double materiality is a core concept in sustainability reporting, requiring organisations to disclose both the financial effects of sustainability factors on their business (financial materiality) and the impacts of their activities on people and the environment (impact materiality). The **Corporate Sustainability Reporting Directive (CSRD)** and the **European Sustainability Reporting Standards (ESRS)** mandate double materiality reporting, while the **Global Reporting Initiative (GRI)** focuses on impact materiality through its "inside-out" lens. This article explores how double materiality is defined and operationalised across these frameworks, highlighting their similarities, differences, and interdependencies.
 
-| **Concept**               | **CSRD/ESRS**                                                                 | **GRI**                                                                 |
-|---------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| **Definition**            | Financial materiality (impact on business) and impact materiality (effects on society/environment) | Impact materiality: focus on an organisation's actual and potential impacts on the economy, environment, and people |
-| **Operationalisation**    | Full Double Materiality Assessment (DMA) required for all ESRS-compliant entities | Bottom-up process using GRI 3 to identify and prioritise material topics |
-| **Scope**                 | Applies to large and listed companies in the EU under CSRD                    | Voluntary for all organisations globally, with over 75% of the world's largest 250 companies using GRI |
-| **Stakeholder Engagement**| Stakeholder input is part of the DMA process but not central to the assessment | Central to the GRI 3 process, with stakeholder engagement informing the identification of material topics |
-| **Interoperability**      | ESRS-GRI interoperability index maps ESRS datapoints to GRI disclosures       | GRI and ISSB signed a MoU to coordinate impact and financial materiality lenses |
+| **Concept** | **CSRD/ESRS** | **GRI** |
+|-------------|----------------|----------|
+| **Definition** | Requires disclosure of both financial and impact materiality. | Focuses on impact materiality, defined as the organisation's effect on the economy, environment, and people. |
+| **Approach** | "Outside-in" financial materiality and "inside-out" impact materiality. | "Inside-out" impact materiality, with a bottom-up approach to identifying material topics. |
+| **Operationalisation** | Full Double Materiality Assessment (DMA) is required. | GRI 3 process involves stakeholder engagement, impact assessment, and prioritisation of material topics. |
+| **Regulatory Context** | Mandatory under the CSRD for large and listed companies in the EU. | Voluntary globally, but widely adopted as a de-facto standard. |
+| **Interoperability** | ESRS-GRI interoperability index maps ESRS datapoints to GRI disclosures. | GRI and ISSB have signed a MoU to coordinate impact and financial materiality lenses. |
 
-The CSRD and ESRS require organisations to conduct a **Double Materiality Assessment (DMA)**, which evaluates both the financial effects of sustainability matters on the enterprise and the enterprise's effects on society and the environment. This dual lens is central to the ESRS framework and distinguishes it from single-materiality standards. In contrast, the GRI focuses on **impact materiality**, which is an "inside-out" lens, requiring organisations to report on topics that reflect their most significant actual and potential impacts on the economy, environment, and people. This approach is distinct from the "outside-in" financial materiality used by the International Sustainability Standards Board (ISSB) and is one half of the double materiality used by the ESRS.
+The CSRD and ESRS framework, developed under the EU's regulatory architecture, mandates double materiality as a central requirement for large and listed companies. This includes a comprehensive **Double Materiality Assessment (DMA)**, which evaluates both the financial effects of sustainability matters and the organisation's effects on society and the environment. The ESRS also includes a detailed thematic coverage, addressing a wide range of sustainability topics, including climate change, pollution, biodiversity, and human rights. The **Voluntary Sustainability Reporting Standard for SMEs (VSME)** serves as a proportionate counterpart to the ESRS, ensuring that SMEs can provide relevant and intelligible information to large companies in their value chains.
 
-The GRI's materiality concept is **impact materiality**, which is a bottom-up process. Organisations must understand their context, identify actual and potential impacts across activities and business relationships, assess their significance (severity × likelihood for negative impacts; scale × scope for positive impacts), and prioritise. Stakeholder engagement is integral to this process, informing each step without replacing the organisation's own assessment. This approach aligns with the CSRD's requirement for double materiality, although the GRI does not mandate the financial materiality component.
+In contrast, the GRI framework, while not mandating double materiality, incorporates impact materiality as its primary lens. The GRI 3 process is a bottom-up approach, where organisations identify and prioritise material topics based on their actual and potential impacts on the economy, environment, and people. This process involves stakeholder engagement and is guided by the **Universal Standards**, which include principles such as accuracy, balance, and transparency. The GRI also includes **Sector Standards** and **Topic Standards** to address specific sustainability topics relevant to different industries.
 
-The CSRD and ESRS also have extraterritorial effects, influencing companies outside the EU through supply chain relationships. While the CSRD applies directly to companies operating within the EU, its influence extends to businesses in countries such as Bosnia and Herzegovina, which face indirect pressure from CSRD requirements. The GRI, on the other hand, is a voluntary framework that has become the de-facto baseline for sustainability reporting globally, with over 75% of the world's largest 250 companies applying the GRI Standards.
-
-The **Voluntary Sustainability Reporting Standard for SMEs (VSME)** was developed as a proportionate counterpart to the ESRS, with its basic and extended module chapters mapped directly to corresponding ESRS topic areas. This structural alignment ensures that SMEs reporting under the VSME produce information that is intelligible and useful to large CSRD-obligated undertakings in their value chains. The VSME uses the "if applicable" principle, allowing SMEs to disclose information only if it is relevant to their operations, replacing the materiality concept used in the ESRS.
-
-The GRI and the International Sustainability Standards Board (ISSB) signed a Memorandum of Understanding (MoU) in 2022 to coordinate work on the two materiality lenses — impact (GRI) and financial (ISSB) — and seeks to let an organisation produce one dataset that can be reported under either regime where appropriate. GRI has also published an **ESRS-GRI interoperability index**, co-signed with EFRAG, mapping every ESRS datapoint to the GRI disclosure it corresponds to. In practice, a company reporting under ESRS satisfies most GRI "in accordance with" disclosure obligations, provided it addresses the GRI-specific stakeholder-engagement and management-approach requirements explicitly.
+Both the CSRD/ESRS and GRI frameworks aim to enhance transparency and accountability in sustainability reporting. However, the CSRD/ESRS is more prescriptive and regulatory, while the GRI is more flexible and voluntary. The CSRD/ESRS framework is part of a broader EU regulatory landscape, including the **European Green Deal** and the **Sustainable Finance Disclosure Regulation (SFDR)**, whereas the GRI is an international standard developed by an independent organisation.
 
 ## See Also
 
@@ -35,20 +31,16 @@ The GRI and the International Sustainability Standards Board (ISSB) signed a Mem
 - [[Global Reporting Initiative (GRI)]]
 - [[Double Materiality]]
 - [[Voluntary Sustainability Reporting Standard for SMEs]]
+- Universal Standards
+- Sector Standards
+- Topic Standards
 - [[Impact Materiality]]
 - [[Financial Materiality]]
 - [[Double Materiality Assessment]]
-- GRI 3: Material Topics 2021
+- [[Stakeholder Engagement]]
+- [[Sustainability Reporting]]
 - ESRS-GRI interoperability index
 - International Sustainability Standards Board (ISSB)
-- Memorandum of Understanding (MoU)
-- [[Stakeholder Engagement]]
-- [[Materiality]]
-- [[Sustainability Reporting]]
-- [[Corporate Social Responsibility (CSR)]]
-- Non-Financial Reporting Directive (NFRD)
-- [[ESG (Environmental, Social, and Governance)]]
-- [[European Green Deal]]
-- [[Sustainable Finance Disclosure Regulation (SFDR)]]
-- [[Paris Agreement]]
-- United Nations Sustainable Development Goals (SDGs)
+- [[OECD Guidelines for Multinational Enterprises]]
+- [[UN Guiding Principles on Business and Human Rights]]
+- [[UN Global Compact]]

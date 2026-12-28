@@ -34,6 +34,7 @@ date_updated: 2026-12-28
 | [Reports — 2004](reports/2004/index.md) |  |  |  |
 | [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
 | [Reports — 2024](reports/2024/index.md) |  |  |  |
+| [ISCC EU 205 Greenhouse Gas Emissions](reports/2024/iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md) | ISCC, EU-TAXONOMY, GHG |  | greenhouse-gas-emissions, sustainability-standards, carbon-capture, emission-factors |
 | [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |
 | [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) | VSME |  | sustainability-reporting, stakeholder-input, public-consultation, reporting-framework |
 | [Reports — 2025](reports/2025/index.md) |  |  |  |

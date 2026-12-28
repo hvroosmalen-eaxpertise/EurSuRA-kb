@@ -2599,6 +2599,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Default Values (ISCC EU 205)
+
+**Definition:** Pre-determined emission factors used when specific data is not available for calculating greenhouse gas emissions.
+**Domain:** ISCC EU 205
+**Synonyms:** Standard emission factors
+**Abbreviation:** TDV, DDV
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
+
+---
+
 ### Deforestation
 
 **Definition:** The clearing of forests for agriculture, urban development, and logging, which reduces the planet's capacity to absorb carbon dioxide and contributes to global warming.
@@ -3134,6 +3145,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Electricity Emission Factors (ISCC EU 205)
+
+**Definition:** Values representing the greenhouse gas emissions associated with the use of grid electricity, sourced from national regulations.
+**Domain:** ISCC EU 205
+**Synonyms:** EFelectricity
+**Abbreviation:** EFelectricity
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.5, January 2024
+
+---
+
 ### EMAS
 
 **Definition:** EMAS stands for Eco-Management and Audit Scheme, a voluntary EU initiative that helps organizations improve their environmental performance through management systems and reporting, which was suggested as a potential integration point for VSME information.
@@ -3197,6 +3219,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Emission Factors (ISCC EU 205)
+
+**Definition:** Standardized values used to estimate greenhouse gas emissions based on the type and quantity of fuel or activity.
+**Domain:** ISCC EU 205
+**Synonyms:** Default Values
+**Abbreviation:** EF
+**Related terms:** GHG Emissions, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
+
+---
+
 ### Emission Factors Database
 
 **Definition:** A comprehensive database containing standardized emission factors used to calculate greenhouse gas emissions for various activities and sectors.
@@ -3212,6 +3245,94 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** GHG_Accounting_and_Reporting_Multi_Sector.pdf, Section 2, 2026
 
 ---
+
+---
+
+### Emission Savings from CO2 Capture and Geological Storage (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through the capture and geological storage of CO2.
+**Domain:** ISCC EU 205
+**Synonyms:** eccs
+**Abbreviation:** eccs
+**Related terms:** GHG Emissions, Carbon Capture and Storage
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emission Savings from CO2 Capture and Replacement (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through the capture and utilization of CO2 in place of other emissions.
+**Domain:** ISCC EU 205
+**Synonyms:** eccr
+**Abbreviation:** eccr
+**Related terms:** GHG Emissions, Carbon Capture and Utilisation
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emission Savings from Soil Carbon Accumulation (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through improved agricultural management practices that enhance soil carbon storage.
+**Domain:** ISCC EU 205
+**Synonyms:** esca
+**Abbreviation:** esca
+**Related terms:** GHG Emissions, Carbon Capture and Storage
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Carbon Stock Changes Caused by Land-Use Change (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions resulting from changes in carbon stock due to land-use changes, such as deforestation or afforestation.
+**Domain:** ISCC EU 205
+**Synonyms:** el
+**Abbreviation:** el
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Processing (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the processing of raw materials into biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** ep
+**Abbreviation:** ep
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from the Extraction or Cultivation of Raw Materials (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the extraction or cultivation of raw materials used in the production of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** eec
+**Abbreviation:** eec
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from the Fuel in Use (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions resulting from the combustion or use of the fuel in end applications.
+**Domain:** ISCC EU 205
+**Synonyms:** eu
+**Abbreviation:** eu
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Transport and Distribution (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the transportation and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** etd
+**Abbreviation:** etd
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
 
 ---
 
@@ -5476,6 +5597,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Greenhouse Gas Emissions (ISCC EU 205)
+
+**Definition:** Total emissions of greenhouse gases associated with the production, use, and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** GHG Emissions
+**Abbreviation:** none
+**Related terms:** Emission Factors, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
 ### Greenhouse Gas Inventory
 
 **Definition:** A comprehensive record of a company's greenhouse gas emissions, including direct and indirect emissions across all scopes.
@@ -6559,6 +6691,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Land-Use Change (ISCC EU 205)
+
+**Definition:** Changes in the use of land, such as deforestation or afforestation, which can impact carbon stock and greenhouse gas emissions.
+**Domain:** ISCC EU 2025
+**Synonyms:** Land-Use Change
+**Abbreviation:** none
+**Related terms:** Emissions from Carbon Stock Changes, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
 ### Leakage
 
 **Definition:** The unintended release of stored CO₂ from geological formations back into the atmosphere, potentially negating the benefits of sequestration.
@@ -7242,6 +7385,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** OECD Guidelines for Multinational Enterprises on Responsible Business Conduct, Implementation Mechanism, 2023
 
 ---
+
+---
+
+### National Electricity Emission Factor (ISCC EU 205)
+
+**Definition:** The greenhouse gas emission factor specific to a country's electricity mix, used to calculate emissions from grid electricity consumption.
+**Domain:** ISCC EU 205
+**Synonyms:** National EF
+**Abbreviation:** EF
+**Related terms:** Electricity Emission Factors, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.5, January 2024
 
 ---
 
@@ -8658,6 +8812,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** none
 **Related terms:** Corporate Sustainability, Green IT, Impact Framework
 **Source:** Sustainability and Business, Corporate Sustainability and the Technology Sector section, 2025
+
+---
+
+### Renewable Energy Directive (RED II) (ISCC EU 205)
+
+**Definition:** A European Union regulation that sets out rules for the production and use of renewable energy, including biofuels and bioliquids.
+**Domain:** ISCC EU 205
+**Synonyms:** RED II
+**Abbreviation:** RED II
+**Related terms:** Emission Factors, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
 
 ---
 
@@ -10623,6 +10788,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Total Emissions (ISCC EU 205)
+
+**Definition:** The sum of all greenhouse gas emissions associated with the production, use, and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** E
+**Abbreviation:** E
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
 ### Transformation Rules
 
 **Definition:** Guidelines or algorithms used to clean, parametrize, and standardize data during the GHG accounting process.
@@ -11040,6 +11216,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** VSME Standard, Sustainability Reporting, Materiality
 
 **Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
+### Verification (ISCC EU 205)
+
+**Definition:** The process of checking the accuracy and completeness of greenhouse gas emissions data through third-party audits and documentation.
+**Domain:** ISCC EU 205
+**Synonyms:** Verification
+**Abbreviation:** none
+**Related terms:** Documentation, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 6, January 2024
 
 ---
 

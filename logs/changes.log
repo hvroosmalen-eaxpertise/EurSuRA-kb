@@ -42,3 +42,7 @@
 2026-12-28T15:13:26 NOT_PUSHED — committed locally; review the diff then `git push`
 2026-12-28T19:07:49 BUILD_START
 2026-12-28T19:08:58 BUILD_OK
+2026-12-28T19:09:00 COMMITTED: ingest: wiki rebuild 2026-12-28 19:08
+2026-12-28T19:09:00 NOT_PUSHED — committed locally; review the diff then `git push`
+2026-12-28T20:40:13 BUILD_START
+2026-12-28T20:41:25 BUILD_OK

@@ -268,3 +268,7 @@
 2026-12-28T18:41:34 [INFO] TAGGED Scope3_Calculation_Guidance_0.pdf → domain=['GHG']
 2026-12-28T18:41:34 [INFO] OWN_PAGE Scope3_Calculation_Guidance_0.pdf: unknown type 'guidance' → report
 2026-12-28T18:46:30 [INFO] GLOSSARY_UPSERT 19 entries
+2026-12-28T20:15:12 [INFO] STYLE_APPLIED ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:12 [INFO] TAGGED ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf → domain=['ISCC', 'EU-TAXONOMY', 'GHG']
+2026-12-28T20:15:12 [INFO] OWN_PAGE ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf: framework → report (article longer than the merge limit)
+2026-12-28T20:20:47 [INFO] GLOSSARY_UPSERT 17 entries
