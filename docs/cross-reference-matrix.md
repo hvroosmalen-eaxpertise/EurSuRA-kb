@@ -2,13 +2,14 @@
 title: Cross-Reference Matrix
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-28
 ---
 
 # Cross-Reference Matrix
 
 | Article | Domain | SDG | Topics |
 |---|---|---|---|
+| [Add a source](add-source.md) |  |  |  |
 | [Catalog](catalog.md) |  |  |  |
 | [Cross-Reference Matrix](cross-reference-matrix.md) |  |  |  |
 | [Glossary](glossary.md) |  |  |  |
@@ -25,12 +26,15 @@ date_updated: 2026-12-23
 | [CSRD](standards/csrd/index.md) | CSRD |  |  |
 | [ESRS](standards/esrs/index.md) | ESRS |  |  |
 | [EU Taxonomy](standards/eu-taxonomy/index.md) | EU-TAXONOMY |  |  |
-| [GHG Protocol](standards/ghg-protocol/index.md) | GHG |  |  |
+| [GHG Protocol](standards/ghg-protocol/index.md) | GHG |  | greenhouse-gas-emissions, carbon-footprint, emissions-reporting, sustainability-standards |
 | [ISSB](standards/issb/index.md) | ISSB |  |  |
 | [SFDR](standards/sfdr/index.md) | SFDR |  |  |
 | [VSME](standards/vsme/index.md) | VSME |  | sustainability-reporting, small-medium-enterprises, efg, eurpean-commission |
+| [How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)](reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md) | GHG |  | greenhouse-gas-emissions scopes emission-factors calculation-methodology ghg-protocol data-sources |
+| [Reports — 2004](reports/2004/index.md) |  |  |  |
 | [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
 | [Reports — 2024](reports/2024/index.md) |  |  |  |
+| [ISCC EU 205 Greenhouse Gas Emissions](reports/2024/iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md) | ISCC, EU-TAXONOMY, GHG |  | greenhouse-gas-emissions, sustainability-standards, carbon-capture, emission-factors |
 | [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |
 | [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) | VSME |  | sustainability-reporting, stakeholder-input, public-consultation, reporting-framework |
 | [Reports — 2025](reports/2025/index.md) |  |  |  |
@@ -75,6 +79,7 @@ date_updated: 2026-12-23
 | [OECD Guidelines for Multinational Enterprises on Responsible Business Conduct](reports/2026/oeso-richtlijnen+nederlandse+vertaling.md) | CSRD | SDG-9, SDG-8, SDG-15 |  |
 | [EU Sustainability Legislation: An Integrated Compliance Framework](reports/2026/online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md) | CSRD | SDG-12, SDG-9, SDG-8 |  |
 | [Voluntary Sustainability Reporting for SMEs: VSME Standard Implementation Guidance](reports/2026/q&a-nav-webinair-vsme_marlou-en-esther.md) | VSME | SDG-12, SDG-7, SDG-9 |  |
+| [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0.md) | GHG |  | scope3emissions, greenhousegasemissions, emissionscalculation, valuechain |
 | [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md) | GHG, EFRAG |  | scope-3-emissions, greenhouse-gas-emissions, carbon-accounting, emissions-reporting |
 | [SDG–CSRD–ESRS Alignment Matrix](reports/2026/sdg-csrd-esrs-matrix.md) | SDG, CSRD, ESRS | SDG-13, SDG-12, SDG-7 |  |
 | [Smart Port: Real-Time Greenhouse Gas Measurement & AI-Controlled Decarbonization System](reports/2026/smart_port_real_time_greenhouse_gas_meas.md) | CSRD, GHG, Climate | SDG-13, SDG-12, SDG-9 |  |
@@ -96,6 +101,7 @@ date_updated: 2026-12-23
 | [Voluntary SME Standard (VSME)](reports/2026/vsme-standard-nl-onofficiële-vertaling-met-ai.md) | VSME | SDG-13, SDG-12, SDG-4 |  |
 | [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md) | VSME |  | sustainability-reporting, small-business, environmental-metrics, social-metrics |
 | [Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value](reports/2026/webinar-vsme---marlou-duchateau-en-esther-roelofsen.md) | VSME | SDG-12, SDG-7, SDG-8 |  |
+| [What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?](reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md) | GHG |  | scope-3-emissions greenhouse-gas-protocol carbon-footprint sustainability-reporting emissions-measurement |
 | [Sustainability Management: A Systems Approach](reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md) | Sustainability Management | SDG-12, SDG-9, SDG-15 |  |
 | [GRI](frameworks/gri/index.md) | GRI |  |  |
 | [TCFD](frameworks/tcfd/index.md) | TCFD |  |  |

@@ -393,3 +393,36 @@
 2026-12-23T16:54:10 [INFO] DONE VSME Basis for Conclusions.pdf → vsme-basis-for-conclusions.md
 2026-12-23T19:21:08 [INFO] FINALIZE_RECONCILE 17 external links recorded
 2026-12-23T19:21:27 [ERROR] FINALIZE_ABORT strict build failed
+2026-12-28T11:13:11 [INFO] START how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:13:15 [INFO] EXTRACTED 16K chars from how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:13:19 [ERROR] FAILED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: ollama backend unreachable at http://localhost:11434 (wikipedia-style): [WinError 10061] Kan geen verbinding maken omdat de doelcomputer de verbinding actief heeft geweigerd
+2026-12-28T11:26:16 [INFO] START how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:26:20 [INFO] EXTRACTED 16K chars from how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:47:48 [INFO] WRITTEN docs\reports\2004\how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
+2026-12-28T12:07:50 [INFO] DONE how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html → how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
+2026-12-28T12:45:40 [INFO] START ghg-scopes-1-2-and-3-explained.html
+2026-12-28T12:45:42 [INFO] EXTRACTED 10K chars from ghg-scopes-1-2-and-3-explained.html
+2026-12-28T13:01:06 [INFO] WRITTEN docs\standards\ghg-protocol\index.md
+2026-12-28T13:07:38 [INFO] DONE ghg-scopes-1-2-and-3-explained.html → index.md
+2026-12-28T13:45:42 [INFO] START determining-your-ghg-inventory-boundaries.html
+2026-12-28T13:45:43 [INFO] EXTRACTED 5K chars from determining-your-ghg-inventory-boundaries.html
+2026-12-28T14:17:15 [ERROR] FAILED determining-your-ghg-inventory-boundaries.html: can only concatenate list (not "str") to list
+2026-12-28T14:17:20 [INFO] START what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
+2026-12-28T14:17:21 [INFO] EXTRACTED 12K chars from what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
+2026-12-28T14:28:58 [INFO] WRITTEN docs\reports\2026\what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
+2026-12-28T14:49:00 [INFO] DONE what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html → what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
+2026-12-28T15:14:45 [INFO] START Scope3_Calculation_Guidance_0.pdf
+2026-12-28T15:22:52 [INFO] EXTRACTED 543K chars from Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:41 [INFO] FIGURES 17 saved for Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:41 [INFO] WRITTEN docs\reports\2026\scope3_calculation_guidance_0.md
+2026-12-28T18:46:30 [INFO] DONE Scope3_Calculation_Guidance_0.pdf → scope3_calculation_guidance_0.md
+2026-12-28T19:10:02 [INFO] START ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T19:13:46 [INFO] EXTRACTED 192K chars from ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:18 [INFO] FIGURES 8 saved for ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:18 [INFO] WRITTEN docs\reports\2024\iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md
+2026-12-28T20:20:47 [INFO] DONE ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf → iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md
+2026-12-28T21:03:56 [INFO] START determining-your-ghg-inventory-boundaries.html
+2026-12-28T21:03:57 [INFO] EXTRACTED 5K chars from determining-your-ghg-inventory-boundaries.html
+2026-12-28T21:23:13 [INFO] FIGURES 0 saved, 0 left on the web for determining-your-ghg-inventory-boundaries.html
+2026-12-28T21:23:13 [INFO] WRITTEN docs\standards\ghg-protocol\index.md
+2026-12-28T21:27:25 [INFO] DONE determining-your-ghg-inventory-boundaries.html → index.md

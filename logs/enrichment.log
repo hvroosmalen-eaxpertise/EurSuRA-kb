@@ -249,3 +249,30 @@
 2026-12-23T16:40:34 [INFO] TAGGED VSME Basis for Conclusions.pdf → domain=['VSME']
 2026-12-23T16:40:34 [INFO] OWN_PAGE VSME Basis for Conclusions.pdf: standard → report (article longer than the merge limit)
 2026-12-23T16:54:10 [INFO] GLOSSARY_UPSERT 34 entries
+2026-12-28T11:47:48 [INFO] STYLE_APPLIED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:47:48 [INFO] TAGGED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html → domain=GHG
+2026-12-28T11:47:48 [INFO] OWN_PAGE how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: standard → report (article longer than the merge limit)
+2026-12-28T12:07:50 [WARN] GLOSSARY_SKIP how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: timed out
+2026-12-28T12:53:56 [INFO] STYLE_APPLIED ghg-scopes-1-2-and-3-explained.html
+2026-12-28T12:53:56 [INFO] TAGGED ghg-scopes-1-2-and-3-explained.html → domain=GHG
+2026-12-28T13:01:06 [INFO] MERGED ghg-scopes-1-2-and-3-explained.html → index.md
+2026-12-28T13:07:38 [INFO] GLOSSARY_UPSERT 6 entries
+2026-12-28T13:58:08 [INFO] STYLE_APPLIED determining-your-ghg-inventory-boundaries.html
+2026-12-28T13:58:08 [INFO] TAGGED determining-your-ghg-inventory-boundaries.html → domain=GHG
+2026-12-28T14:28:58 [INFO] STYLE_APPLIED what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
+2026-12-28T14:28:58 [INFO] TAGGED what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html → domain=GHG
+2026-12-28T14:28:58 [INFO] OWN_PAGE what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html: standard → report (article longer than the merge limit)
+2026-12-28T14:49:00 [WARN] GLOSSARY_SKIP what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html: timed out
+2026-12-28T15:22:52 [WARN] LARGE_SOURCE Scope3_Calculation_Guidance_0.pdf: 543K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-28T18:41:34 [INFO] STYLE_APPLIED Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:34 [INFO] TAGGED Scope3_Calculation_Guidance_0.pdf → domain=['GHG']
+2026-12-28T18:41:34 [INFO] OWN_PAGE Scope3_Calculation_Guidance_0.pdf: unknown type 'guidance' → report
+2026-12-28T18:46:30 [INFO] GLOSSARY_UPSERT 19 entries
+2026-12-28T20:15:12 [INFO] STYLE_APPLIED ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf
+2026-12-28T20:15:12 [INFO] TAGGED ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf → domain=['ISCC', 'EU-TAXONOMY', 'GHG']
+2026-12-28T20:15:12 [INFO] OWN_PAGE ISCC_EU_205_Greenhouse-Gas-Emissions_v4.1_January2024.pdf: framework → report (article longer than the merge limit)
+2026-12-28T20:20:47 [INFO] GLOSSARY_UPSERT 17 entries
+2026-12-28T21:09:02 [INFO] STYLE_APPLIED determining-your-ghg-inventory-boundaries.html
+2026-12-28T21:09:02 [INFO] TAGGED determining-your-ghg-inventory-boundaries.html → domain=GHG
+2026-12-28T21:23:13 [INFO] MERGED determining-your-ghg-inventory-boundaries.html → index.md
+2026-12-28T21:27:25 [INFO] GLOSSARY_UPSERT 11 entries

@@ -50,6 +50,8 @@ lint:
     - Circular Economy            # (CE) general vs (VSME) scoped
     - Key Performance Indicators  # (ESG) vs (KPIs) generic
     - Materiality                 # (ESRS) vs (sustainability reporting)
+    - Emission Factors            # general vs (ISCC EU 205)
+    - Greenhouse Gas Emissions    # (GHG) general vs (ISCC EU 205)
 
 # Domain tag -> canonical page. Used by ingest (Layer-1 merge) and bootstrap (splitter
 # routing). Tags are matched case-insensitively against frontmatter `domain` values.

@@ -476,6 +476,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Biogenic CO2 Emissions
+
+**Definition:** Greenhouse gas emissions from the combustion or decomposition of biomass, such as biofuels, wood, or biogas, reported separately from the three scopes due to the recent carbon absorption from the atmosphere.
+
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 1, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+
+---
+
 ### Biogeochemical cycles of the Earth
 
 **Definition:** Fundamental cycles such as the water, carbon, nitrogen, and phosphorus cycles that ensure the circulation and transformation of matter and energy on Earth.
@@ -648,7 +664,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Business Travel
 
-**Definition:** Emissions from business-related travel by employees, including air, road, rail, and sea travel for business purposes.
+**Definition:** Emissions from the transportation of employees for business-related activities.
 
 **Domain:** General
 
@@ -656,7 +672,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.6, 2026
 
@@ -690,7 +706,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Capital Goods
 
-**Definition:** Emissions from the production of capital goods used by the company, including the entire lifecycle of these goods from extraction to disposal.
+**Definition:** Emissions from the extraction, production, and transportation of capital goods purchased by the reporting company.
 
 **Domain:** General
 
@@ -698,7 +714,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.2, 2026
 
@@ -2092,6 +2108,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Control Approach
+
+**Definition:** The control approach accounts for 100% of GHG emissions from operations over which a company has financial or operational control, regardless of equity ownership.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Equity Share Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
 ### Corporate Ethics
 
 **Definition:** The principles and values that guide an undertaking's behavior and decision-making, including integrity, transparency, and accountability.
@@ -2583,6 +2615,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Default Values (ISCC EU 205)
+
+**Definition:** Pre-determined emission factors used when specific data is not available for calculating greenhouse gas emissions.
+**Domain:** ISCC EU 205
+**Synonyms:** Standard emission factors
+**Abbreviation:** TDV, DDV
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
+
+---
+
 ### Deforestation
 
 **Definition:** The clearing of forests for agriculture, urban development, and logging, which reduces the planet's capacity to absorb carbon dioxide and contributes to global warming.
@@ -2843,7 +2886,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Downstream Leased Assets
 
-**Definition:** Emissions from leased assets used by customers or end-users, including the entire lifecycle of these assets from acquisition to disposal.
+**Definition:** Emissions from the operation of assets leased by the reporting company.
 
 **Domain:** General
 
@@ -2851,15 +2894,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.13, 2026
 
 ---
 
-### Downstream Transportation and Distribution
+### Downstream Scope 3 Emissions
 
-**Definition:** Emissions from the transportation and distribution of goods and services by the company, including the movement of goods from the company's facilities to end-users.
+**Definition:** Emissions from activities occurring in the downstream portion of a company's value chain, including downstream transportation and distribution, processing of sold products, use of sold products, end-of-life treatment of sold products, downstream leased assets, franchises, and investments.
 
 **Domain:** General
 
@@ -2867,7 +2910,23 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
+
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3, 2026
+
+---
+
+### Downstream Transportation and Distribution
+
+**Definition:** Emissions from the transportation and distribution of products sold by the reporting company.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.9, 2026
 
@@ -3102,6 +3161,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Electricity Emission Factors (ISCC EU 205)
+
+**Definition:** Values representing the greenhouse gas emissions associated with the use of grid electricity, sourced from national regulations.
+**Domain:** ISCC EU 205
+**Synonyms:** EFelectricity
+**Abbreviation:** EFelectricity
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.5, January 2024
+
+---
+
 ### EMAS
 
 **Definition:** EMAS stands for Eco-Management and Audit Scheme, a voluntary EU initiative that helps organizations improve their environmental performance through management systems and reporting, which was suggested as a potential integration point for VSME information.
@@ -3165,6 +3235,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Emission Factors (ISCC EU 205)
+
+**Definition:** Standardized values used to estimate greenhouse gas emissions based on the type and quantity of fuel or activity.
+**Domain:** ISCC EU 205
+**Synonyms:** Default Values
+**Abbreviation:** EF
+**Related terms:** GHG Emissions, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
+
+---
+
 ### Emission Factors Database
 
 **Definition:** A comprehensive database containing standardized emission factors used to calculate greenhouse gas emissions for various activities and sectors.
@@ -3183,9 +3264,97 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Emission Savings from CO2 Capture and Geological Storage (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through the capture and geological storage of CO2.
+**Domain:** ISCC EU 205
+**Synonyms:** eccs
+**Abbreviation:** eccs
+**Related terms:** GHG Emissions, Carbon Capture and Storage
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emission Savings from CO2 Capture and Replacement (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through the capture and utilization of CO2 in place of other emissions.
+**Domain:** ISCC EU 205
+**Synonyms:** eccr
+**Abbreviation:** eccr
+**Related terms:** GHG Emissions, Carbon Capture and Utilisation
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emission Savings from Soil Carbon Accumulation (ISCC EU 205)
+
+**Definition:** Reduction in greenhouse gas emissions achieved through improved agricultural management practices that enhance soil carbon storage.
+**Domain:** ISCC EU 205
+**Synonyms:** esca
+**Abbreviation:** esca
+**Related terms:** GHG Emissions, Carbon Capture and Storage
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Carbon Stock Changes Caused by Land-Use Change (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions resulting from changes in carbon stock due to land-use changes, such as deforestation or afforestation.
+**Domain:** ISCC EU 205
+**Synonyms:** el
+**Abbreviation:** el
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Processing (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the processing of raw materials into biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** ep
+**Abbreviation:** ep
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from the Extraction or Cultivation of Raw Materials (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the extraction or cultivation of raw materials used in the production of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** eec
+**Abbreviation:** eec
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from the Fuel in Use (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions resulting from the combustion or use of the fuel in end applications.
+**Domain:** ISCC EU 205
+**Synonyms:** eu
+**Abbreviation:** eu
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
+### Emissions from Transport and Distribution (ISCC EU 205)
+
+**Definition:** Greenhouse gas emissions associated with the transportation and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** etd
+**Abbreviation:** etd
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
 ### Employee Commuting
 
-**Definition:** Emissions from employee commuting to and from work, including the transportation modes used by employees for daily commuting.
+**Definition:** Emissions from the transportation of employees between their homes and worksites.
 
 **Domain:** General
 
@@ -3193,7 +3362,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.7, 2026
 
@@ -3219,7 +3388,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### End-of-Life Treatment of Sold Products
 
-**Definition:** Emissions from the end-of-life treatment of products, such as disposal, recycling, or remanufacturing, after they are no longer used by end-users.
+**Definition:** Emissions from the end-of-life treatment of products sold by the reporting company.
 
 **Domain:** General
 
@@ -3227,7 +3396,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.12, 2026
 
@@ -3387,19 +3556,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Enterprise Resource Planning
 
-**Definition:** An integrated organisational management system that may serve as a data source for VSME sustainability reporting, with some providers developing dedicated CSRD or VSME extension modules.
+**Definition:** Enterprise resource planning (ERP) is a system used to manage and streamline an organisation's business processes, including the collection and management of greenhouse gas emissions data.
 
-**Domain:** VSME
+**Domain:** General
 
 **Synonyms:** none
 
 **Abbreviation:** ERP
 
-**Related terms:** [[VSME Standard]], [[Data Collection Plan]], [[Key Performance Indicators]]
+**Related terms:** GHG Inventory, Operational Boundary
 
-**Source:** Q&A Navigation Webinar VSME, CSRD Collectief / EFRAG, 2026
-
----
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
 
 ---
 
@@ -3713,6 +3880,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** Bold_leadership_radical_action_What_Bris.pdf, section "Taking Action: Who’s Responsible?", 2020
 
 ---
+
+---
+
+### Equity Share Approach
+
+**Definition:** The equity share approach accounts for GHG emissions from operations according to a company's share of equity in the operation, reflecting its economic interest rather than legal ownership.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Control Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
 
 ---
 
@@ -4572,6 +4755,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Financial Control
+
+**Definition:** Financial control refers to having a significant financial influence or ownership over an entity, such as a subsidiary or investment, allowing the company to make financial decisions that can affect its activities and emissions.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Control Approach, Organisational Boundary, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
 ### Financial Materiality
 
 **Definition:** The dimension of double materiality that assesses whether sustainability-related risks and opportunities are significant to the financial position, performance, or cash flows of the reporting organisation.
@@ -4702,7 +4901,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Franchises
 
-**Definition:** Emissions from franchise operations, including the operations of franchisees and the associated activities that support these operations.
+**Definition:** Emissions from the operation of franchises.
 
 **Domain:** General
 
@@ -4710,7 +4909,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.14, 2026
 
@@ -4762,6 +4961,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** ILO Declaration on Fundamental Principles and Rights at Work, 1998
 
 ---
+
+---
+
+### Fuel- and Energy-Related Activities (Not Included in Scope 1 or Scope 2)
+
+**Definition:** Emissions from the extraction, production, and transportation of fuels and energy purchased by the reporting company, including upstream emissions of fuels, electricity, and transmission and distribution (T&D) losses.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
+
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3.3, 2026
 
 ---
 
@@ -5046,6 +5261,38 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### GHG Inventory
+
+**Definition:** A GHG inventory is a systematic approach to quantifying and reporting greenhouse gas emissions, which includes defining organisational and operational boundaries to ensure transparency and consistency in emissions reporting.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Organisational Boundary, Operational Boundary, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Background, 2026
+
+---
+
+### GHG Protocol
+
+**Definition:** An internationally accepted framework for accounting and reporting greenhouse gas (GHG) emissions, including the Corporate Value Chain (Scope 3) Accounting and Reporting Standard.
+
+**Domain:** General
+
+**Synonyms:** Greenhouse Gas Protocol
+
+**Abbreviation:** GHG Protocol
+
+**Related terms:** Scope 3 Emissions, Emissions Calculation, Scope 1, Scope 2
+
+**Source:** Scope 3 Emissions Calculation Guidance, Section 1, 2026
+
+---
+
 ### GHG Protocol Corporate Standard
 
 **Definition:** A standard for developing and reporting a company-wide greenhouse gas inventory, classifying emissions into three scopes.
@@ -5059,6 +5306,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.3, 2004
+
+---
+
+### GHG Scopes
+
+**Definition:** A framework categorizing greenhouse gas emissions into three scopes based on the degree of control a company has over the sources of emissions.
+
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** Scope 1, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
@@ -5393,6 +5656,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Abbreviation:** GHG
 **Related terms:** ISO 14064, Carbon Footprint, Environmental Management Systems
 **Source:** Most professionals know ESG matters.pdf
+
+---
+
+### Greenhouse Gas Emissions (ISCC EU 205)
+
+**Definition:** Total emissions of greenhouse gases associated with the production, use, and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** GHG Emissions
+**Abbreviation:** none
+**Related terms:** Emission Factors, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
 
 ---
 
@@ -6255,7 +6529,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Investments
 
-**Definition:** Emissions from the operations of investments made by the company, including the emissions generated by the companies or assets in which the company has invested.
+**Definition:** Emissions from the operation of investments.
 
 **Domain:** General
 
@@ -6263,7 +6537,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.15, 2026
 
@@ -6476,6 +6750,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** *Carbon Sequestration: Methodology, Benefits and Risks* by Satyesh Bhandari
 
 ---
+
+---
+
+### Land-Use Change (ISCC EU 205)
+
+**Definition:** Changes in the use of land, such as deforestation or afforestation, which can impact carbon stock and greenhouse gas emissions.
+**Domain:** ISCC EU 2025
+**Synonyms:** Land-Use Change
+**Abbreviation:** none
+**Related terms:** Emissions from Carbon Stock Changes, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
 
 ---
 
@@ -7165,6 +7450,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### National Electricity Emission Factor (ISCC EU 205)
+
+**Definition:** The greenhouse gas emission factor specific to a country's electricity mix, used to calculate emissions from grid electricity consumption.
+**Domain:** ISCC EU 205
+**Synonyms:** National EF
+**Abbreviation:** EF
+**Related terms:** Electricity Emission Factors, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.5, January 2024
+
+---
+
 ### National Oceanic and Atmospheric Administration (NOAA)
 
 **Definition:** A U.S. government agency focused on the condition of the oceans and the atmosphere, providing data and research on climate change and global warming.
@@ -7630,6 +7926,54 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** VSME, EFRAG, ESRS, CSRD
 
 **Source:** EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), Key messages from the public consultation and how they have been addressed section, 2024
+
+---
+
+### Operational Boundary
+
+**Definition:** The operational boundary involves identifying, classifying, and categorising emissions sources within a company's value chain to determine which emissions are included in the GHG inventory.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** GHG Inventory, Scope 1, Scope 2, Scope 3, Enterprise Resource Planning
+
+**Source:** Determining Your GHG Inventory Boundaries, section Operational Boundary, 2026
+
+---
+
+### Operational Control
+
+**Definition:** Operational control refers to having direct influence and decision-making power over the day-to-day activities of an entity, even if the entity does not have majority equity in the company.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Control Approach, Organisational Boundary, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
+
+---
+
+### Organisational Boundary
+
+**Definition:** The organisational boundary delineates the extent of a company's responsibility for measuring and reporting GHG emissions, distinguishing between equity and control in complex corporate structures.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Equity Share Approach, Control Approach, GHG Inventory, Scope 1, Scope 2, Scope 3
+
+**Source:** Determining Your GHG Inventory Boundaries, section Organisational Boundary, 2026
 
 ---
 
@@ -8114,7 +8458,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Processing of Sold Products
 
-**Definition:** Emissions from the processing of products after they are sold, including the transformation, use, and disposal of these products by end-users.
+**Definition:** Emissions from the processing of products sold by the reporting company.
 
 **Domain:** General
 
@@ -8122,7 +8466,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.10, 2026
 
@@ -8237,7 +8581,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Purchased Goods and Services
 
-**Definition:** Emissions associated with the procurement of goods and services from external suppliers, including extraction, production, and transportation of these goods and services.
+**Definition:** Emissions from the extraction, production, and transportation of goods and services purchased by the reporting company, excluding those included in other categories.
 
 **Domain:** General
 
@@ -8245,7 +8589,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.1, 2026
 
@@ -8581,6 +8925,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Renewable Energy Directive (RED II) (ISCC EU 205)
+
+**Definition:** A European Union regulation that sets out rules for the production and use of renewable energy, including biofuels and bioliquids.
+**Domain:** ISCC EU 205
+**Synonyms:** RED II
+**Abbreviation:** RED II
+**Related terms:** Emission Factors, Default Values
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 3.1, January 2024
+
+---
+
 ### Renewable Energy Systems
 
 **Definition:** Systems that generate energy from renewable sources such as solar, wind, or geothermal, used to meet energy demands sustainably.
@@ -8854,37 +9209,43 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Scope 1 Emissions
 
-**Definition:** Direct greenhouse gas emissions from sources owned or controlled by an organization, such as on-campus fossil fuel combustion.
-**Domain:** GHG
-**Synonyms:** none
-**Abbreviation:** none
-**Related terms:** Scope 2 Emissions, Scope 3 Emissions, Greenhouse Gas Protocol
-**Source:** The State of Sustainability in Higher Education 2015: Emissions Metrics, Consumption Trends & Strategies for Success, University of New Hampshire Scholars' Repository, 2015
+**Definition:** Direct greenhouse gas emissions from sources owned or controlled by the company, such as fuel combustion and refrigerant leaks.
 
----
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
 ### Scope 2 Emissions
 
-**Definition:** Indirect greenhouse gas emissions from the consumption of purchased energy, such as electricity, gas, and steam, by an organization.
-**Domain:** GHG
-**Synonyms:** none
-**Abbreviation:** none
-**Related terms:** Scope 1 Emissions, Scope 3 Emissions, Greenhouse Gas Protocol
-**Source:** The State of Sustainability in Higher Education 2015: Emissions Metrics, Consumption Trends & Strategies for Success, University of New Hampshire Scholars' Repository, 2015
+**Definition:** Indirect greenhouse gas emissions from the production of electricity, heat, steam, and cooling that a company purchases and uses.
 
----
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 1, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
 ### Scope 3 Emissions
 
-**Definition:** Indirect greenhouse gas (GHG) emissions that occur in a company's value chain, excluding those covered by Scope 1 (direct emissions from owned or controlled sources) and Scope 2 (indirect emissions from the generation of purchased electricity, steam, heating, and cooling).
+**Definition:** Indirect greenhouse gas (GHG) emissions that occur in a company's value chain, excluding those covered by Scope 1 and Scope 2.
 
 **Domain:** General
 
-**Synonyms:** Upstream and downstream emissions, value chain emissions
+**Synonyms:** Value chain emissions, indirect emissions (value chain)
 
 **Abbreviation:** Scope 3
 
@@ -10537,6 +10898,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Total Emissions (ISCC EU 205)
+
+**Definition:** The sum of all greenhouse gas emissions associated with the production, use, and distribution of biofuels, bioliquids, and biomass fuels.
+**Domain:** ISCC EU 205
+**Synonyms:** E
+**Abbreviation:** E
+**Related terms:** GHG Emissions, Emission Factors
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 4.3.1, January 2024
+
+---
+
 ### Transformation Rules
 
 **Definition:** Guidelines or algorithms used to clean, parametrize, and standardize data during the GHG accounting process.
@@ -10825,7 +11197,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Leased Assets
 
-**Definition:** Emissions from leased assets used by the company, including the entire lifecycle of these assets from acquisition to disposal.
+**Definition:** Emissions from the operation of assets leased by the reporting company.
 
 **Domain:** General
 
@@ -10833,7 +11205,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.8, 2026
 
@@ -10841,7 +11213,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Scope 3 Emissions
 
-**Definition:** Emissions that occur in the upstream part of a company's value chain, including emissions from the extraction, production, and transportation of goods and services, and from the operations of leased assets and business travel.
+**Definition:** Emissions from activities occurring in the upstream portion of a company's value chain, including purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, and upstream leased assets.
 
 **Domain:** General
 
@@ -10849,9 +11221,9 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
-**Source:** Scope 3 Emissions Calculation Guidance, Section 4, 2026
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3, 2026
 
 ---
 
@@ -10875,7 +11247,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Transportation and Distribution
 
-**Definition:** Emissions from the transportation and distribution of goods and services to the company, including the movement of goods from suppliers to the company's facilities.
+**Definition:** Emissions from the transportation and distribution of products purchased by the reporting company between its tier 1 suppliers and its own operations.
 
 **Domain:** General
 
@@ -10883,7 +11255,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.4, 2026
 
@@ -10891,7 +11263,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Use of Sold Products
 
-**Definition:** Emissions from the use of products by end-users, including the operational use and maintenance of these products.
+**Definition:** Emissions from the use of products sold by the reporting company.
 
 **Domain:** General
 
@@ -10899,7 +11271,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.11, 2026
 
@@ -10954,6 +11326,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** VSME Standard, Sustainability Reporting, Materiality
 
 **Source:** EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME), Section 4, 2026
+
+---
+
+### Verification (ISCC EU 205)
+
+**Definition:** The process of checking the accuracy and completeness of greenhouse gas emissions data through third-party audits and documentation.
+**Domain:** ISCC EU 205
+**Synonyms:** Verification
+**Abbreviation:** none
+**Related terms:** Documentation, GHG Emissions
+**Source:** ISCC EU 205 Greenhouse Gas Emissions, Section 6, January 2024
 
 ---
 
@@ -11233,7 +11616,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Waste Generated in Operations
 
-**Definition:** Emissions from the generation of waste in the company's operations, including the processing and disposal of waste.
+**Definition:** Emissions from the disposal and treatment of waste generated in the reporting company's operations.
 
 **Domain:** General
 
@@ -11241,7 +11624,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.5, 2026
 

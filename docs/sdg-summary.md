@@ -2,7 +2,7 @@
 title: SDG Summary
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-28
 ---
 
 # SDG Summary
@@ -148,7 +148,7 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [Determining Undergraduate Students’ Environmental Awareness and Environmental Sensitivity](reports/2026/determining_undergraduate_students_envir.md)
 - [International Law and Climate-Induced Migration: Protection Without Status](reports/2026/international_law_and_climate_induced_mi.md)
 
-## Generic (17)
+## Generic (21)
 
 - [Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement](reports/2026/corporate_social_responsibility_applying_sustainab.md)
 - [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md)
@@ -157,8 +157,11 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md)
 - [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md)
 - [Firm Strategy for Sustainability](reports/2026/firm_strategy_for_sustainability.md)
+- [How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)](reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md)
+- [ISCC EU 205 Greenhouse Gas Emissions](reports/2024/iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024.md)
 - [ISO Standards for ESG Implementation](reports/2026/most-professionals-know-esg-matters.md)
 - [Modeling corporate sustainability strategy](reports/2026/modeling_corporate_sustainability_strate.md)
+- [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0.md)
 - [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md)
 - [Strategic Sustainability Communication](reports/2026/strategic-sustainability-communication.md)
 - [Strategies and Practices for Sustainability: Experiences from Firm Level](reports/2026/strategies-and-practices-for-sustainability-experiences-from-firm-level.md)
@@ -167,3 +170,4 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [The Evolution of Sustainable Finance Paradigms in Banking: Transitioning from Green Banking to Climate Risk Governance](reports/2026/the_evolution_of_sustainable_finance_par.md)
 - [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md)
 - [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md)
+- [What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?](reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md)

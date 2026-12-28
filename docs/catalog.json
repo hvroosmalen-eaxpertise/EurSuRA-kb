@@ -1,5 +1,15 @@
 [
   {
+    "title": "Add a source",
+    "summary": "",
+    "content_type": "",
+    "domain": [],
+    "status": "",
+    "generated": false,
+    "url": "add-source/",
+    "wikilinks": []
+  },
+  {
     "title": "Glossary",
     "summary": "Alphabetical glossary of sustainability-reporting terms and abbreviations used across the knowledge base.",
     "content_type": "",
@@ -234,6 +244,16 @@
     "wikilinks": []
   },
   {
+    "title": "Reports — 2004",
+    "summary": "Source documents from 2004 in this knowledge base.",
+    "content_type": "",
+    "domain": [],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2004/",
+    "wikilinks": []
+  },
+  {
     "title": "Reports — 2024",
     "summary": "Source documents from 2024 in this knowledge base.",
     "content_type": "",
@@ -377,6 +397,18 @@
     "wikilinks": []
   },
   {
+    "title": "How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)",
+    "summary": "This article explains the methodologies for calculating greenhouse gas (GHG) emissions across three scopes, based on the GHG Protocol Corporate Standard. It provides formulas and data sources for Scope 1 (direct emissions), Scope 2 (indirect emissions from purchased energy), and Scope 3 (all other indirect emissions). The content aligns with recognized standards and includes emission factors from various institutions.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026/",
+    "wikilinks": []
+  },
+  {
     "title": "Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)",
     "summary": "EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted to the European Commission as part of EFRAG's technical advice. The VSME is a voluntary standard for SMEs not subject to the CSRD, and the report highlights the importance of cost-benefit analyses in informing sustainability reporting decisions.",
     "content_type": "report",
@@ -392,6 +424,20 @@
       "European Financial Reporting Advisory Group (EFRAG)",
       "Voluntary Sustainability Reporting Standard (VSME)"
     ]
+  },
+  {
+    "title": "ISCC EU 205 Greenhouse Gas Emissions",
+    "summary": "The ISCC EU 205 document outlines requirements for calculating, documenting, and verifying greenhouse gas emissions for biofuels, bioliquids, and biomass fuels in the EU. It aligns with EU regulations and provides guidance on emission factors, calculation methodologies, and verification processes. The document is valid from 01 January 2024 and includes updates based on the Implementing Regulation (EU) 2022/996.",
+    "content_type": "report",
+    "domain": [
+      "ISCC",
+      "EU-TAXONOMY",
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2024/iscc_eu_205_greenhouse-gas-emissions_v4.1_january2024/",
+    "wikilinks": []
   },
   {
     "title": "EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)",
@@ -596,7 +642,7 @@
   },
   {
     "title": "Carbon Sequestration",
-    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (COâ‚‚), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
+    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (CO2), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
     "content_type": "report",
     "domain": [
       "Climate"
@@ -729,14 +775,7 @@
     "url": "reports/2026/corporate_sustainability_strategy_deploy/",
     "wikilinks": [
       "Corporate sustainability",
-      "Dynamic capabilities",
-      "Fatima & Elbanna, 2023",
-      "Hoshin kanri",
-      "Kiesnere & Baumgartner, 2019",
-      "Löfving et al., 2021",
-      "Stakeholder theory",
-      "Strategy deployment",
-      "Teece, 2018"
+      "Stakeholder theory"
     ]
   },
   {
@@ -1159,6 +1198,25 @@
   },
   {
     "title": "Scope 3 Emissions Calculation Guidance",
+    "summary": "This document provides practical guidance on calculating Scope 3 emissions, which encompass all indirect greenhouse gas emissions in a company's value chain, excluding direct emissions (Scope 1) and emissions from purchased energy (Scope 2). It outlines 15 categories for systematically measuring and managing these emissions, along with methods, data sources, and examples.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/scope3_calculation_guidance_0/",
+    "wikilinks": [
+      "Corporate Value Chain",
+      "GHG Protocol",
+      "Greenhouse Gas Emissions",
+      "Scope 1",
+      "Scope 2",
+      "Scope 3"
+    ]
+  },
+  {
+    "title": "Scope 3 Emissions Calculation Guidance",
     "summary": "This document provides practical methods for calculating Scope 3 emissions across 15 categories, complementing the GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard. It offers data sources, calculation methods, and examples to help companies measure and manage indirect greenhouse gas emissions throughout their value chain. The guidance ensures accurate and consistent reporting of emissions outside direct operations.",
     "content_type": "report",
     "domain": [
@@ -1551,6 +1609,18 @@
     ]
   },
   {
+    "title": "What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?",
+    "summary": "Scope 3 emissions are indirect greenhouse gas emissions occurring in a company's value chain, encompassing purchased goods, product use, and disposal. These emissions make up the majority of most large enterprises' carbon footprints, necessitating accurate measurement for credible climate targets and reduction strategies. The GHG Protocol categorizes these emissions into 15 categories, with ongoing revisions to the standard. Regulatory frameworks increasingly require disclosure of Scope 3 emissions, highlighting their significance in sustainability reporting.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel/",
+    "wikilinks": []
+  },
+  {
     "title": "CSDDD",
     "summary": "The EU directive (2024/1760) obliging large companies to identify, prevent and mitigate adverse human-rights and environmental impacts across their chain of activities.",
     "content_type": "standard",
@@ -1656,9 +1726,14 @@
       "Carbon Border Adjustment Mechanism (CBAM)",
       "Corporate Sustainability Reporting Directive (CSRD)",
       "ESG (Environmental, Social, and Governance)",
+      "Enterprise resource planning",
       "European Sustainability Reporting Standards (ESRS)",
+      "Greenhouse gas inventory",
       "Key Performance Indicators (ESG)",
       "SMEs",
+      "Scope 1 emission",
+      "Scope 2 emission",
+      "Scope 3 emission",
       "Scope 3 emissions",
       "VSME (Voluntary Sustainability Reporting Standard for SMEs)",
       "Voluntary Sustainability Reporting Standard for SMEs",
@@ -1745,7 +1820,7 @@
       "Corporate Sustainability Reporting Directive (CSRD)",
       "EU Taxonomy",
       "European Sustainability Reporting Standards (ESRS)",
-      "Greenhouse Gas Protocol (GHG Protocol)",
+      "Greenhouse Gas Protocol",
       "Sustainable Finance Disclosure Regulation (SFDR)",
       "Task Force on Climate-related Financial Disclosures (TCFD)",
       "Voluntary Sustainability Reporting Standard for SMEs (VSME)"
@@ -1760,17 +1835,31 @@
     "generated": true,
     "url": "insights/double-materiality-across-regimes/",
     "wikilinks": [
+      "3TG Minerals",
+      "Accountability",
+      "Action (SCI context)",
+      "Adaptation Funds",
+      "Adaptation Strategies",
+      "Additional Financial Institutions (AFI) Module",
+      "Adsorbent",
+      "Adsorption",
+      "Adverse Impacts",
+      "Affected Stakeholders",
       "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality",
       "Double Materiality Assessment",
+      "Due Diligence",
+      "ESG (Environmental, Social, and Governance)",
       "European Sustainability Reporting Standards (ESRS)",
       "Financial Materiality",
       "Global Reporting Initiative (GRI)",
       "Impact Materiality",
       "International Sustainability Standards Board",
+      "Non-Financial Reporting Directive",
       "OECD Guidelines for Multinational Enterprises",
       "UN Global Compact",
       "UN Guiding Principles on Business and Human Rights",
+      "Value Chain",
       "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   },
@@ -1783,12 +1872,14 @@
     "generated": true,
     "url": "insights/the-sme-reporting-pathway/",
     "wikilinks": [
-      "Corporate Sustainability Reporting Directive",
+      "Corporate Social Responsibility",
+      "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality Assessment",
       "ESG (Environmental, Social, and Governance)",
       "European Financial Reporting Advisory Group",
       "European Sustainability Reporting Standards",
       "Small and medium-sized enterprises",
+      "Supply Chain Transparency",
       "Sustainability Reporting",
       "Voluntary Sustainability Reporting Standard for SMEs"
     ]
