@@ -148,7 +148,7 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [Determining Undergraduate Students’ Environmental Awareness and Environmental Sensitivity](reports/2026/determining_undergraduate_students_envir.md)
 - [International Law and Climate-Induced Migration: Protection Without Status](reports/2026/international_law_and_climate_induced_mi.md)
 
-## Generic (19)
+## Generic (20)
 
 - [Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement](reports/2026/corporate_social_responsibility_applying_sustainab.md)
 - [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md)
@@ -160,6 +160,7 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)](reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md)
 - [ISO Standards for ESG Implementation](reports/2026/most-professionals-know-esg-matters.md)
 - [Modeling corporate sustainability strategy](reports/2026/modeling_corporate_sustainability_strate.md)
+- [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0.md)
 - [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md)
 - [Strategic Sustainability Communication](reports/2026/strategic-sustainability-communication.md)
 - [Strategies and Practices for Sustainability: Experiences from Firm Level](reports/2026/strategies-and-practices-for-sustainability-experiences-from-firm-level.md)

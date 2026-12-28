@@ -1184,6 +1184,25 @@
   },
   {
     "title": "Scope 3 Emissions Calculation Guidance",
+    "summary": "This document provides practical guidance on calculating Scope 3 emissions, which encompass all indirect greenhouse gas emissions in a company's value chain, excluding direct emissions (Scope 1) and emissions from purchased energy (Scope 2). It outlines 15 categories for systematically measuring and managing these emissions, along with methods, data sources, and examples.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/scope3_calculation_guidance_0/",
+    "wikilinks": [
+      "Corporate Value Chain",
+      "GHG Protocol",
+      "Greenhouse Gas Emissions",
+      "Scope 1",
+      "Scope 2",
+      "Scope 3"
+    ]
+  },
+  {
+    "title": "Scope 3 Emissions Calculation Guidance",
     "summary": "This document provides practical methods for calculating Scope 3 emissions across 15 categories, complementing the GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard. It offers data sources, calculation methods, and examples to help companies measure and manage indirect greenhouse gas emissions throughout their value chain. The guidance ensures accurate and consistent reporting of emissions outside direct operations.",
     "content_type": "report",
     "domain": [
@@ -1778,11 +1797,14 @@
     "generated": true,
     "url": "insights/climate-disclosure-across-frameworks/",
     "wikilinks": [
+      "Corporate Sustainability Due Diligence Directive (CSDDD)",
+      "Corporate Sustainability Reporting Directive (CSRD)",
       "EU Taxonomy",
       "European Sustainability Reporting Standards (ESRS)",
-      "Greenhouse Gas Protocol",
+      "Greenhouse Gas Protocol (GHG Protocol)",
+      "Sustainable Finance Disclosure Regulation (SFDR)",
       "Task Force on Climate-related Financial Disclosures (TCFD)",
-      "Voluntary Sustainability Reporting Standard for SMEs"
+      "Voluntary Sustainability Reporting Standard for SMEs (VSME)"
     ]
   },
   {
@@ -1794,21 +1816,22 @@
     "generated": true,
     "url": "insights/double-materiality-across-regimes/",
     "wikilinks": [
+      "Corporate Social Responsibility (CSR)",
       "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality",
       "Double Materiality Assessment",
+      "ESG (Environmental, Social, and Governance)",
+      "European Green Deal",
       "European Sustainability Reporting Standards (ESRS)",
       "Financial Materiality",
       "Global Reporting Initiative (GRI)",
       "Impact Materiality",
-      "International Sustainability Standards Board",
-      "OECD Guidelines for Multinational Enterprises",
-      "UN Global Compact",
-      "UN Guiding Principles on Business and Human Rights",
-      "Voluntary Sustainability Reporting Standard for SMEs",
-      "csrd",
-      "esrs",
-      "gri"
+      "Materiality",
+      "Paris Agreement",
+      "Stakeholder Engagement",
+      "Sustainability Reporting",
+      "Sustainable Finance Disclosure Regulation (SFDR)",
+      "Voluntary Sustainability Reporting Standard for SMEs"
     ]
   },
   {
@@ -1820,17 +1843,23 @@
     "generated": true,
     "url": "insights/the-sme-reporting-pathway/",
     "wikilinks": [
+      "2030 Agenda for Sustainable Development",
+      "3TG Minerals",
+      "Accountability",
+      "Action (SCI context)",
+      "Adaptation Funds",
+      "Adaptation Strategies",
+      "Additional Financial Institutions (AFI) Module",
+      "Adsorbent",
+      "Adsorption",
+      "Adverse Impacts",
+      "Affected Stakeholders",
       "Corporate Sustainability Reporting Directive",
       "Double Materiality Assessment",
-      "ESG (Environmental, Social, and Governance)",
       "European Financial Reporting Advisory Group",
       "European Sustainability Reporting Standards",
-      "Non-Financial Reporting Directive",
       "Small and medium-sized enterprises",
-      "Sustainability Reporting",
       "Voluntary Sustainability Reporting Standard for SMEs",
-      "csrd",
-      "esrs",
       "vsme"
     ]
   }

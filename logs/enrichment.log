@@ -263,3 +263,8 @@
 2026-12-28T14:28:58 [INFO] TAGGED what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html → domain=GHG
 2026-12-28T14:28:58 [INFO] OWN_PAGE what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html: standard → report (article longer than the merge limit)
 2026-12-28T14:49:00 [WARN] GLOSSARY_SKIP what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html: timed out
+2026-12-28T15:22:52 [WARN] LARGE_SOURCE Scope3_Calculation_Guidance_0.pdf: 543K chars — enrichment may be slow; consider splitting the source or raising enrich.backends.ollama.timeout
+2026-12-28T18:41:34 [INFO] STYLE_APPLIED Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:34 [INFO] TAGGED Scope3_Calculation_Guidance_0.pdf → domain=['GHG']
+2026-12-28T18:41:34 [INFO] OWN_PAGE Scope3_Calculation_Guidance_0.pdf: unknown type 'guidance' → report
+2026-12-28T18:46:30 [INFO] GLOSSARY_UPSERT 19 entries

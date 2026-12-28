@@ -78,6 +78,7 @@ date_updated: 2026-12-28
 | [OECD Guidelines for Multinational Enterprises on Responsible Business Conduct](reports/2026/oeso-richtlijnen+nederlandse+vertaling.md) | CSRD | SDG-9, SDG-8, SDG-15 |  |
 | [EU Sustainability Legislation: An Integrated Compliance Framework](reports/2026/online-bijeenkomst-grip-op-eu-duurzaamheidswetgeving-deelversie.md) | CSRD | SDG-12, SDG-9, SDG-8 |  |
 | [Voluntary Sustainability Reporting for SMEs: VSME Standard Implementation Guidance](reports/2026/q&a-nav-webinair-vsme_marlou-en-esther.md) | VSME | SDG-12, SDG-7, SDG-9 |  |
+| [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0.md) | GHG |  | scope3emissions, greenhousegasemissions, emissionscalculation, valuechain |
 | [Scope 3 Emissions Calculation Guidance](reports/2026/scope3_calculation_guidance_0[1].md) | GHG, EFRAG |  | scope-3-emissions, greenhouse-gas-emissions, carbon-accounting, emissions-reporting |
 | [SDG–CSRD–ESRS Alignment Matrix](reports/2026/sdg-csrd-esrs-matrix.md) | SDG, CSRD, ESRS | SDG-13, SDG-12, SDG-7 |  |
 | [Smart Port: Real-Time Greenhouse Gas Measurement & AI-Controlled Decarbonization System](reports/2026/smart_port_real_time_greenhouse_gas_meas.md) | CSRD, GHG, Climate | SDG-13, SDG-12, SDG-9 |  |

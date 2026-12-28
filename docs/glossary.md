@@ -664,7 +664,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Business Travel
 
-**Definition:** Emissions from business-related travel by employees, including air, road, rail, and sea travel for business purposes.
+**Definition:** Emissions from the transportation of employees for business-related activities.
 
 **Domain:** General
 
@@ -672,7 +672,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.6, 2026
 
@@ -706,7 +706,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Capital Goods
 
-**Definition:** Emissions from the production of capital goods used by the company, including the entire lifecycle of these goods from extraction to disposal.
+**Definition:** Emissions from the extraction, production, and transportation of capital goods purchased by the reporting company.
 
 **Domain:** General
 
@@ -714,7 +714,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.2, 2026
 
@@ -2859,7 +2859,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Downstream Leased Assets
 
-**Definition:** Emissions from leased assets used by customers or end-users, including the entire lifecycle of these assets from acquisition to disposal.
+**Definition:** Emissions from the operation of assets leased by the reporting company.
 
 **Domain:** General
 
@@ -2867,15 +2867,15 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.13, 2026
 
 ---
 
-### Downstream Transportation and Distribution
+### Downstream Scope 3 Emissions
 
-**Definition:** Emissions from the transportation and distribution of goods and services by the company, including the movement of goods from the company's facilities to end-users.
+**Definition:** Emissions from activities occurring in the downstream portion of a company's value chain, including downstream transportation and distribution, processing of sold products, use of sold products, end-of-life treatment of sold products, downstream leased assets, franchises, and investments.
 
 **Domain:** General
 
@@ -2883,7 +2883,23 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
+
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3, 2026
+
+---
+
+### Downstream Transportation and Distribution
+
+**Definition:** Emissions from the transportation and distribution of products sold by the reporting company.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.9, 2026
 
@@ -3201,7 +3217,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Employee Commuting
 
-**Definition:** Emissions from employee commuting to and from work, including the transportation modes used by employees for daily commuting.
+**Definition:** Emissions from the transportation of employees between their homes and worksites.
 
 **Domain:** General
 
@@ -3209,7 +3225,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.7, 2026
 
@@ -3235,7 +3251,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### End-of-Life Treatment of Sold Products
 
-**Definition:** Emissions from the end-of-life treatment of products, such as disposal, recycling, or remanufacturing, after they are no longer used by end-users.
+**Definition:** Emissions from the end-of-life treatment of products sold by the reporting company.
 
 **Domain:** General
 
@@ -3243,7 +3259,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.12, 2026
 
@@ -4718,7 +4734,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Franchises
 
-**Definition:** Emissions from franchise operations, including the operations of franchisees and the associated activities that support these operations.
+**Definition:** Emissions from the operation of franchises.
 
 **Domain:** General
 
@@ -4726,7 +4742,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.14, 2026
 
@@ -4778,6 +4794,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Source:** ILO Declaration on Fundamental Principles and Rights at Work, 1998
 
 ---
+
+---
+
+### Fuel- and Energy-Related Activities (Not Included in Scope 1 or Scope 2)
+
+**Definition:** Emissions from the extraction, production, and transportation of fuels and energy purchased by the reporting company, including upstream emissions of fuels, electricity, and transmission and distribution (T&D) losses.
+
+**Domain:** General
+
+**Synonyms:** none
+
+**Abbreviation:** none
+
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
+
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3.3, 2026
 
 ---
 
@@ -5064,17 +5096,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### GHG Protocol
 
-**Definition:** A standardized framework for measuring and reporting greenhouse gas emissions, developed by the World Resources Institute (WRI) and the World Business Council for Sustainable Development (WBCSD).
+**Definition:** An internationally accepted framework for accounting and reporting greenhouse gas (GHG) emissions, including the Corporate Value Chain (Scope 3) Accounting and Reporting Standard.
 
 **Domain:** General
 
-**Synonyms:** None
+**Synonyms:** Greenhouse Gas Protocol
 
-**Abbreviation:** None
+**Abbreviation:** GHG Protocol
 
-**Related terms:** GHG Scopes, Scope 1, Scope 2, Scope 3
+**Related terms:** Scope 3 Emissions, Emissions Calculation, Scope 1, Scope 2
 
-**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+**Source:** Scope 3 Emissions Calculation Guidance, Section 1, 2026
 
 ---
 
@@ -6303,7 +6335,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Investments
 
-**Definition:** Emissions from the operations of investments made by the company, including the emissions generated by the companies or assets in which the company has invested.
+**Definition:** Emissions from the operation of investments.
 
 **Domain:** General
 
@@ -6311,7 +6343,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.15, 2026
 
@@ -8162,7 +8194,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Processing of Sold Products
 
-**Definition:** Emissions from the processing of products after they are sold, including the transformation, use, and disposal of these products by end-users.
+**Definition:** Emissions from the processing of products sold by the reporting company.
 
 **Domain:** General
 
@@ -8170,7 +8202,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.10, 2026
 
@@ -8285,7 +8317,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Purchased Goods and Services
 
-**Definition:** Emissions associated with the procurement of goods and services from external suppliers, including extraction, production, and transportation of these goods and services.
+**Definition:** Emissions from the extraction, production, and transportation of goods and services purchased by the reporting company, excluding those included in other categories.
 
 **Domain:** General
 
@@ -8293,7 +8325,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.1, 2026
 
@@ -8934,17 +8966,17 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Scope 3 Emissions
 
-**Definition:** All other indirect greenhouse gas emissions in a company's value chain, including upstream and downstream activities, and is typically the largest portion of a company's total emissions.
+**Definition:** Indirect greenhouse gas (GHG) emissions that occur in a company's value chain, excluding those covered by Scope 1 and Scope 2.
 
 **Domain:** General
 
-**Synonyms:** None
+**Synonyms:** Value chain emissions, indirect emissions (value chain)
 
-**Abbreviation:** None
+**Abbreviation:** Scope 3
 
-**Related terms:** GHG Scopes, Scope 1, Scope 2
+**Related terms:** Scope 1, Scope 2, GHG Protocol, Emissions Calculation
 
-**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+**Source:** Scope 3 Emissions Calculation Guidance, Section 1, 2026
 
 ---
 
@@ -10879,7 +10911,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Leased Assets
 
-**Definition:** Emissions from leased assets used by the company, including the entire lifecycle of these assets from acquisition to disposal.
+**Definition:** Emissions from the operation of assets leased by the reporting company.
 
 **Domain:** General
 
@@ -10887,7 +10919,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.8, 2026
 
@@ -10895,7 +10927,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Scope 3 Emissions
 
-**Definition:** Emissions that occur in the upstream part of a company's value chain, including emissions from the extraction, production, and transportation of goods and services, and from the operations of leased assets and business travel.
+**Definition:** Emissions from activities occurring in the upstream portion of a company's value chain, including purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, and upstream leased assets.
 
 **Domain:** General
 
@@ -10903,9 +10935,9 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
-**Source:** Scope 3 Emissions Calculation Guidance, Section 4, 2026
+**Source:** Scope 3 Emissions Calculation Guidance, Section 3, 2026
 
 ---
 
@@ -10929,7 +10961,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Upstream Transportation and Distribution
 
-**Definition:** Emissions from the transportation and distribution of goods and services to the company, including the movement of goods from suppliers to the company's facilities.
+**Definition:** Emissions from the transportation and distribution of products purchased by the reporting company between its tier 1 suppliers and its own operations.
 
 **Domain:** General
 
@@ -10937,7 +10969,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.4, 2026
 
@@ -10945,7 +10977,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Use of Sold Products
 
-**Definition:** Emissions from the use of products by end-users, including the operational use and maintenance of these products.
+**Definition:** Emissions from the use of products sold by the reporting company.
 
 **Domain:** General
 
@@ -10953,7 +10985,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Downstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.11, 2026
 
@@ -11287,7 +11319,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Waste Generated in Operations
 
-**Definition:** Emissions from the generation of waste in the company's operations, including the processing and disposal of waste.
+**Definition:** Emissions from the disposal and treatment of waste generated in the reporting company's operations.
 
 **Domain:** General
 
@@ -11295,7 +11327,7 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 **Abbreviation:** none
 
-**Related terms:** Scope 3 Emissions, GHG Protocol, Emissions Calculation
+**Related terms:** Scope 3 Emissions, Upstream Scope 3 Emissions
 
 **Source:** Scope 3 Emissions Calculation Guidance, Section 3.5, 2026
 

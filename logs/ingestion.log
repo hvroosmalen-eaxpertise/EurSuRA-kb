@@ -411,3 +411,8 @@
 2026-12-28T14:17:21 [INFO] EXTRACTED 12K chars from what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
 2026-12-28T14:28:58 [INFO] WRITTEN docs\reports\2026\what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
 2026-12-28T14:49:00 [INFO] DONE what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html → what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
+2026-12-28T15:14:45 [INFO] START Scope3_Calculation_Guidance_0.pdf
+2026-12-28T15:22:52 [INFO] EXTRACTED 543K chars from Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:41 [INFO] FIGURES 17 saved for Scope3_Calculation_Guidance_0.pdf
+2026-12-28T18:41:41 [INFO] WRITTEN docs\reports\2026\scope3_calculation_guidance_0.md
+2026-12-28T18:46:30 [INFO] DONE Scope3_Calculation_Guidance_0.pdf → scope3_calculation_guidance_0.md
