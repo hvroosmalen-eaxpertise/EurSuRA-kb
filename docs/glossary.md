@@ -476,6 +476,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### Biogenic CO2 Emissions
+
+**Definition:** Greenhouse gas emissions from the combustion or decomposition of biomass, such as biofuels, wood, or biogas, reported separately from the three scopes due to the recent carbon absorption from the atmosphere.
+
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 1, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+
+---
+
 ### Biogeochemical cycles of the Earth
 
 **Definition:** Fundamental cycles such as the water, carbon, nitrogen, and phosphorus cycles that ensure the circulation and transformation of matter and energy on Earth.
@@ -5046,6 +5062,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ---
 
+### GHG Protocol
+
+**Definition:** A standardized framework for measuring and reporting greenhouse gas emissions, developed by the World Resources Institute (WRI) and the World Business Council for Sustainable Development (WBCSD).
+
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 1, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
+
+---
+
 ### GHG Protocol Corporate Standard
 
 **Definition:** A standard for developing and reporting a company-wide greenhouse gas inventory, classifying emissions into three scopes.
@@ -5059,6 +5091,22 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 **Related terms:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Scope 3 emissions, GHG Protocol
 
 **Source:** Corporate Value Chain (Scope 3) Accounting and Reporting Standard, Section 1.3, 2004
+
+---
+
+### GHG Scopes
+
+**Definition:** A framework categorizing greenhouse gas emissions into three scopes based on the degree of control a company has over the sources of emissions.
+
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** Scope 1, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
@@ -8854,43 +8902,49 @@ summary: "Alphabetical glossary of sustainability-reporting terms and abbreviati
 
 ### Scope 1 Emissions
 
-**Definition:** Direct greenhouse gas emissions from sources owned or controlled by an organization, such as on-campus fossil fuel combustion.
-**Domain:** GHG
-**Synonyms:** none
-**Abbreviation:** none
-**Related terms:** Scope 2 Emissions, Scope 3 Emissions, Greenhouse Gas Protocol
-**Source:** The State of Sustainability in Higher Education 2015: Emissions Metrics, Consumption Trends & Strategies for Success, University of New Hampshire Scholars' Repository, 2015
+**Definition:** Direct greenhouse gas emissions from sources owned or controlled by the company, such as fuel combustion and refrigerant leaks.
 
----
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 2, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
 ### Scope 2 Emissions
 
-**Definition:** Indirect greenhouse gas emissions from the consumption of purchased energy, such as electricity, gas, and steam, by an organization.
-**Domain:** GHG
-**Synonyms:** none
-**Abbreviation:** none
-**Related terms:** Scope 1 Emissions, Scope 3 Emissions, Greenhouse Gas Protocol
-**Source:** The State of Sustainability in Higher Education 2015: Emissions Metrics, Consumption Trends & Strategies for Success, University of New Hampshire Scholars' Repository, 2015
+**Definition:** Indirect greenhouse gas emissions from the production of electricity, heat, steam, and cooling that a company purchases and uses.
 
----
+**Domain:** General
+
+**Synonyms:** None
+
+**Abbreviation:** None
+
+**Related terms:** GHG Scopes, Scope 1, Scope 3
+
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 
 ### Scope 3 Emissions
 
-**Definition:** Indirect greenhouse gas (GHG) emissions that occur in a company's value chain, excluding those covered by Scope 1 (direct emissions from owned or controlled sources) and Scope 2 (indirect emissions from the generation of purchased electricity, steam, heating, and cooling).
+**Definition:** All other indirect greenhouse gas emissions in a company's value chain, including upstream and downstream activities, and is typically the largest portion of a company's total emissions.
 
 **Domain:** General
 
-**Synonyms:** Upstream and downstream emissions, value chain emissions
+**Synonyms:** None
 
-**Abbreviation:** Scope 3
+**Abbreviation:** None
 
-**Related terms:** Scope 1, Scope 2, GHG Protocol, Emissions Calculation
+**Related terms:** GHG Scopes, Scope 1, Scope 2
 
-**Source:** Scope 3 Emissions Calculation Guidance, Section 1, 2026
+**Source:** GHG Scopes 1, 2 and 3 Explained, section, 2026
 
 ---
 

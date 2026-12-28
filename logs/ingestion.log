@@ -400,3 +400,7 @@
 2026-12-28T11:26:20 [INFO] EXTRACTED 16K chars from how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
 2026-12-28T11:47:48 [INFO] WRITTEN docs\reports\2004\how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
 2026-12-28T12:07:50 [INFO] DONE how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html → how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
+2026-12-28T12:45:40 [INFO] START ghg-scopes-1-2-and-3-explained.html
+2026-12-28T12:45:42 [INFO] EXTRACTED 10K chars from ghg-scopes-1-2-and-3-explained.html
+2026-12-28T13:01:06 [INFO] WRITTEN docs\standards\ghg-protocol\index.md
+2026-12-28T13:07:38 [INFO] DONE ghg-scopes-1-2-and-3-explained.html → index.md

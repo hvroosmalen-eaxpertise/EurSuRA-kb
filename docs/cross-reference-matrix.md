@@ -26,7 +26,7 @@ date_updated: 2026-12-28
 | [CSRD](standards/csrd/index.md) | CSRD |  |  |
 | [ESRS](standards/esrs/index.md) | ESRS |  |  |
 | [EU Taxonomy](standards/eu-taxonomy/index.md) | EU-TAXONOMY |  |  |
-| [GHG Protocol](standards/ghg-protocol/index.md) | GHG |  |  |
+| [GHG Protocol](standards/ghg-protocol/index.md) | GHG |  | greenhouse-gas-emissions, carbon-footprint, emissions-reporting, sustainability-standards |
 | [ISSB](standards/issb/index.md) | ISSB |  |  |
 | [SFDR](standards/sfdr/index.md) | SFDR |  |  |
 | [VSME](standards/vsme/index.md) | VSME |  | sustainability-reporting, small-medium-enterprises, efg, eurpean-commission |
