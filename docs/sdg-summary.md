@@ -148,7 +148,7 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [Determining Undergraduate Students’ Environmental Awareness and Environmental Sensitivity](reports/2026/determining_undergraduate_students_envir.md)
 - [International Law and Climate-Induced Migration: Protection Without Status](reports/2026/international_law_and_climate_induced_mi.md)
 
-## Generic (18)
+## Generic (19)
 
 - [Corporate Social Responsibility: Applying Sustainability Principles in Stakeholder Engagement](reports/2026/corporate_social_responsibility_applying_sustainab.md)
 - [Corporate Sustainability Strategies Are Often Easier Said Than Done](reports/2026/corporate_sustainability_strategies_are.md)
@@ -168,3 +168,4 @@ Report pages grouped by the UN Sustainable Development Goals they touch on. Repo
 - [The Evolution of Sustainable Finance Paradigms in Banking: Transitioning from Green Banking to Climate Risk Governance](reports/2026/the_evolution_of_sustainable_finance_par.md)
 - [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md)
 - [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md)
+- [What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?](reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md)

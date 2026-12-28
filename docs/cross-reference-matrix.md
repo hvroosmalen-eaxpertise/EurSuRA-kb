@@ -99,6 +99,7 @@ date_updated: 2026-12-28
 | [Voluntary SME Standard (VSME)](reports/2026/vsme-standard-nl-onofficiële-vertaling-met-ai.md) | VSME | SDG-13, SDG-12, SDG-4 |  |
 | [EFRAG Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2026/vsme-standard.md) | VSME |  | sustainability-reporting, small-business, environmental-metrics, social-metrics |
 | [Voluntary Sustainability Reporting Standards for Small and Medium-Sized Enterprises (VSME): Framework, Application, and Value](reports/2026/webinar-vsme---marlou-duchateau-en-esther-roelofsen.md) | VSME | SDG-12, SDG-7, SDG-8 |  |
+| [What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?](reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md) | GHG |  | scope-3-emissions greenhouse-gas-protocol carbon-footprint sustainability-reporting emissions-measurement |
 | [Sustainability Management: A Systems Approach](reports/2026/_oceanofpdf.com_sustainability_management_-_ana_cristina_siqueira.md) | Sustainability Management | SDG-12, SDG-9, SDG-15 |  |
 | [GRI](frameworks/gri/index.md) | GRI |  |  |
 | [TCFD](frameworks/tcfd/index.md) | TCFD |  |  |

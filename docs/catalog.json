@@ -1576,6 +1576,18 @@
     ]
   },
   {
+    "title": "What Are Scope 3 Emissions and Why Must Large Enterprises Measure Them Accurately?",
+    "summary": "Scope 3 emissions are indirect greenhouse gas emissions occurring in a company's value chain, encompassing purchased goods, product use, and disposal. These emissions make up the majority of most large enterprises' carbon footprints, necessitating accurate measurement for credible climate targets and reduction strategies. The GHG Protocol categorizes these emissions into 15 categories, with ongoing revisions to the standard. Regulatory frameworks increasingly require disclosure of Scope 3 emissions, highlighting their significance in sustainability reporting.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2026/what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel/",
+    "wikilinks": []
+  },
+  {
     "title": "CSDDD",
     "summary": "The EU directive (2024/1760) obliging large companies to identify, prevent and mitigate adverse human-rights and environmental impacts across their chain of activities.",
     "content_type": "standard",
@@ -1782,35 +1794,19 @@
     "generated": true,
     "url": "insights/double-materiality-across-regimes/",
     "wikilinks": [
-      "2030 Agenda for Sustainable Development",
-      "3TG Minerals",
-      "Accountability",
-      "Action (SCI context)",
-      "Adaptation Funds",
-      "Adaptation Strategies",
-      "Additional Financial Institutions (AFI) Module",
-      "Adsorbent",
-      "Adsorption",
-      "Adverse Impacts",
       "Corporate Sustainability Reporting Directive (CSRD)",
       "Double Materiality",
-      "Due Diligence",
-      "ESG (Environmental, Social, and Governance)",
+      "Double Materiality Assessment",
       "European Sustainability Reporting Standards (ESRS)",
       "Financial Materiality",
       "Global Reporting Initiative (GRI)",
       "Impact Materiality",
       "International Sustainability Standards Board",
-      "Materiality",
-      "Non-Financial Reporting Directive",
       "OECD Guidelines for Multinational Enterprises",
-      "OECD Six-Step Framework",
-      "Stakeholder Engagement",
-      "Sustainability Reporting",
       "UN Global Compact",
       "UN Guiding Principles on Business and Human Rights",
-      "Value Chain",
       "Voluntary Sustainability Reporting Standard for SMEs",
+      "csrd",
       "esrs",
       "gri"
     ]
@@ -1832,7 +1828,10 @@
       "Non-Financial Reporting Directive",
       "Small and medium-sized enterprises",
       "Sustainability Reporting",
-      "Voluntary Sustainability Reporting Standard for SMEs"
+      "Voluntary Sustainability Reporting Standard for SMEs",
+      "csrd",
+      "esrs",
+      "vsme"
     ]
   }
 ]

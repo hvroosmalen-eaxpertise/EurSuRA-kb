@@ -13,5 +13,4 @@ model, so check them against the original afterwards.
 <div id="kb-upload"></div>
 
 Adding a source takes minutes, and a long report can take much longer. Sources are
-processed one at a time, and you can close this page while they run. Nothing is
-pushed to GitHub.
+processed one at a time, and you can close this page while they run.

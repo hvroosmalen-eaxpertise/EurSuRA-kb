@@ -404,3 +404,10 @@
 2026-12-28T12:45:42 [INFO] EXTRACTED 10K chars from ghg-scopes-1-2-and-3-explained.html
 2026-12-28T13:01:06 [INFO] WRITTEN docs\standards\ghg-protocol\index.md
 2026-12-28T13:07:38 [INFO] DONE ghg-scopes-1-2-and-3-explained.html → index.md
+2026-12-28T13:45:42 [INFO] START determining-your-ghg-inventory-boundaries.html
+2026-12-28T13:45:43 [INFO] EXTRACTED 5K chars from determining-your-ghg-inventory-boundaries.html
+2026-12-28T14:17:15 [ERROR] FAILED determining-your-ghg-inventory-boundaries.html: can only concatenate list (not "str") to list
+2026-12-28T14:17:20 [INFO] START what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
+2026-12-28T14:17:21 [INFO] EXTRACTED 12K chars from what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html
+2026-12-28T14:28:58 [INFO] WRITTEN docs\reports\2026\what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
+2026-12-28T14:49:00 [INFO] DONE what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.html → what-are-scope-3-emissions-and-why-must-large-enterprises-measure-them-accuratel.md
