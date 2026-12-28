@@ -2,13 +2,14 @@
 title: Cross-Reference Matrix
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-28
 ---
 
 # Cross-Reference Matrix
 
 | Article | Domain | SDG | Topics |
 |---|---|---|---|
+| [Add a source](add-source.md) |  |  |  |
 | [Catalog](catalog.md) |  |  |  |
 | [Cross-Reference Matrix](cross-reference-matrix.md) |  |  |  |
 | [Glossary](glossary.md) |  |  |  |
@@ -29,6 +30,8 @@ date_updated: 2026-12-23
 | [ISSB](standards/issb/index.md) | ISSB |  |  |
 | [SFDR](standards/sfdr/index.md) | SFDR |  |  |
 | [VSME](standards/vsme/index.md) | VSME |  | sustainability-reporting, small-medium-enterprises, efg, eurpean-commission |
+| [How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)](reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md) | GHG |  | greenhouse-gas-emissions scopes emission-factors calculation-methodology ghg-protocol data-sources |
+| [Reports — 2004](reports/2004/index.md) |  |  |  |
 | [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) | EFRAG, VSME |  | sustainability-reporting, cost-benefit-analysis, small-medium-enterprises, european-financial-reporting |
 | [Reports — 2024](reports/2024/index.md) |  |  |  |
 | [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) | VSME |  | sustainability-reporting, smes, efsrag, esrs |

@@ -1,5 +1,15 @@
 [
   {
+    "title": "Add a source",
+    "summary": "",
+    "content_type": "",
+    "domain": [],
+    "status": "",
+    "generated": false,
+    "url": "add-source/",
+    "wikilinks": []
+  },
+  {
     "title": "Glossary",
     "summary": "Alphabetical glossary of sustainability-reporting terms and abbreviations used across the knowledge base.",
     "content_type": "",
@@ -234,6 +244,16 @@
     "wikilinks": []
   },
   {
+    "title": "Reports — 2004",
+    "summary": "Source documents from 2004 in this knowledge base.",
+    "content_type": "",
+    "domain": [],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2004/",
+    "wikilinks": []
+  },
+  {
     "title": "Reports — 2024",
     "summary": "Source documents from 2024 in this knowledge base.",
     "content_type": "",
@@ -374,6 +394,18 @@
     "status": "",
     "generated": true,
     "url": "sdg-summary/",
+    "wikilinks": []
+  },
+  {
+    "title": "How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)",
+    "summary": "This article explains the methodologies for calculating greenhouse gas (GHG) emissions across three scopes, based on the GHG Protocol Corporate Standard. It provides formulas and data sources for Scope 1 (direct emissions), Scope 2 (indirect emissions from purchased energy), and Scope 3 (all other indirect emissions). The content aligns with recognized standards and includes emission factors from various institutions.",
+    "content_type": "report",
+    "domain": [
+      "GHG"
+    ],
+    "status": "draft",
+    "generated": false,
+    "url": "reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026/",
     "wikilinks": []
   },
   {
@@ -596,7 +628,7 @@
   },
   {
     "title": "Carbon Sequestration",
-    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (COâ‚‚), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
+    "summary": "Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (CO2), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.",
     "content_type": "report",
     "domain": [
       "Climate"
@@ -729,14 +761,7 @@
     "url": "reports/2026/corporate_sustainability_strategy_deploy/",
     "wikilinks": [
       "Corporate sustainability",
-      "Dynamic capabilities",
-      "Fatima & Elbanna, 2023",
-      "Hoshin kanri",
-      "Kiesnere & Baumgartner, 2019",
-      "Löfving et al., 2021",
-      "Stakeholder theory",
-      "Strategy deployment",
-      "Teece, 2018"
+      "Stakeholder theory"
     ]
   },
   {
@@ -1741,12 +1766,9 @@
     "generated": true,
     "url": "insights/climate-disclosure-across-frameworks/",
     "wikilinks": [
-      "Corporate Sustainability Due Diligence Directive (CSDDD)",
-      "Corporate Sustainability Reporting Directive (CSRD)",
       "EU Taxonomy",
       "European Sustainability Reporting Standards (ESRS)",
       "Greenhouse Gas Protocol (GHG Protocol)",
-      "Sustainable Finance Disclosure Regulation (SFDR)",
       "Task Force on Climate-related Financial Disclosures (TCFD)",
       "Voluntary Sustainability Reporting Standard for SMEs (VSME)"
     ]
@@ -1767,11 +1789,12 @@
       "Financial Materiality",
       "Global Reporting Initiative (GRI)",
       "Impact Materiality",
-      "International Sustainability Standards Board",
       "OECD Guidelines for Multinational Enterprises",
       "UN Global Compact",
       "UN Guiding Principles on Business and Human Rights",
-      "Voluntary Sustainability Reporting Standard for SMEs"
+      "Voluntary Sustainability Reporting Standard for SMEs",
+      "csrd",
+      "gri"
     ]
   },
   {

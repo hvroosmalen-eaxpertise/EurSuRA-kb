@@ -3,27 +3,25 @@ title: Climate Disclosure Across Frameworks
 content_type: synthesis
 generated: true
 sources: [esrs, tcfd, ghg-protocol, eu-taxonomy]
-date_updated: 2026-12-23
+date_updated: 2026-12-28
 ---
 
 # Climate Disclosure Across Frameworks
 
-Climate-related disclosures are increasingly central to corporate sustainability reporting, with the European Sustainability Reporting Standards (ESRS), the Task Force on Climate-related Financial Disclosures (TCFD), the Greenhouse Gas Protocol (GHG Protocol), and the EU Taxonomy forming the core frameworks. These regimes provide SMEs with structured approaches to disclose climate-related information, with varying degrees of complexity and scope. While the ESRS and TCFD focus on materiality and risk, the GHG Protocol provides a standardized method for measuring emissions, and the EU Taxonomy defines what qualifies as environmentally sustainable. These frameworks overlap in their emphasis on transparency, risk management, and alignment with global sustainability goals, yet they differ in their regulatory mandates and the depth of disclosure required.
+Climate-related disclosures are increasingly required across multiple regulatory and reporting frameworks, with the European Sustainability Reporting Standards (ESRS), the Task Force on Climate-related Financial Disclosures (TCFD), the Greenhouse Gas (GHG) Protocol, and the EU Taxonomy each offering distinct yet overlapping approaches. For small and medium-sized enterprises (SMEs), the Voluntary Sustainability Reporting Standard for SMEs (VSME) provides a proportionate counterpart to these more comprehensive frameworks, enabling SMEs to disclose climate-related information in a manner that aligns with the expectations of larger entities in their value chains. This article explores how SMEs can disclose climate-related information across these frameworks and highlights the areas of overlap and divergence.
 
-| Framework | Regulatory Mandate | Scope of Climate Disclosure | Materiality Approach | Emissions Measurement | Alignment with EU Taxonomy |
-|----------|-------------------|-----------------------------|----------------------|-----------------------|----------------------------|
-| **ESRS** | Mandatory for large EU companies | Broad, including climate, energy, and supply chain | Double materiality (financial and impact) | Not directly mandated, but aligned with GHG Protocol | Integrates TCFD and double materiality, supports Taxonomy KPIs |
-| **TCFD** | Voluntary, but mandated in some jurisdictions | Focuses on financial risks and opportunities | Single materiality (financial) | Not directly mandated, but aligned with GHG Protocol | Directly integrated into IFRS S2 and ESRS E1 |
-| **GHG Protocol** | Voluntary | Comprehensive, covering Scope 1, 2, and 3 emissions | Not directly mandated, but supports materiality assessments | Standardized method for measuring and reporting emissions | Supports ESRS and TCFD through emissions data |
-| **EU Taxonomy** | Mandatory for large non-financial undertakings | Focuses on environmentally sustainable activities | Not directly mandated, but supports materiality assessments | Not directly mandated, but aligned with GHG Protocol | Defines what qualifies as sustainable, supports ESRS and TCFD |
+| Framework | Scope | Key Requirements | SME Relevance | Alignment with Other Frameworks |
+|----------|------|------------------|---------------|----------------------------------|
+| **ESRS** | Full ESG scope | Double materiality, climate transition plans, GHG metrics | High (VSME) | Incorporates TCFD architecture and extends with double materiality |
+| **TCFD** | Financial risks and opportunities | Four pillars, scenario analysis, transition plans | Low | Integrated into IFRS S2 and ESRS E1 |
+| **GHG Protocol** | GHG emissions | Scope 1, 2, and 3 emissions, metrics | High (VSME) | Aligned with ESRS and used for GHG measurement in VSME |
+| **EU Taxonomy** | Environmental sustainability | Six objectives, technical screening criteria | Low | Interacts with CSRD and ESRS, defines what is "environmentally sustainable" |
 
-For SMEs, the Voluntary Sustainability Reporting Standard for SMEs (VSME) provides a proportionate counterpart to the ESRS, aligning with its thematic areas and enabling SMEs to report in a way that is useful to larger entities in their value chains. The VSME allows SMEs to disclose climate-related information using the "if applicable" principle, which simplifies disclosure by requiring SMEs to report only if the information is relevant to their operations. This approach is less prescriptive than the ESRS but still supports the broader goals of transparency and sustainability.
+For SMEs, the VSME standard provides a structured approach to climate disclosure, with its basic and extended modules mapped to corresponding ESRS topics. For instance, ESRS chapter E1 on climate change and energy corresponds to VSME chapters B2, C2, B3, C3, and C4. This alignment ensures that SMEs can produce information that is both relevant and useful to larger entities in their value chains.
 
-The TCFD framework, while not directly applicable to SMEs, provides a foundational structure for climate-related financial disclosures. Its four pillars—governance, strategy, risk management, and metrics and targets—offer a comprehensive approach to assessing and disclosing climate-related risks and opportunities. The TCFD's integration into IFRS S2 and ESRS E1 means that SMEs reporting under the VSME can produce data that aligns with these more comprehensive frameworks.
+The TCFD framework, while not directly applicable to SMEs, has become a foundational element of many climate disclosure regimes, including the IFRS S2 standard and ESRS E1. SMEs can still benefit from TCFD's principles, particularly in understanding and disclosing climate-related financial risks and opportunities. The GHG Protocol, on the other hand, is directly applicable to SMEs through the VSME standard, which requires the measurement and disclosure of Scope 1, 2, and 3 emissions. This is particularly relevant for SMEs embedded in supply chains, as their upstream and downstream partners generate emissions data that contribute to the reported impacts of larger entities.
 
-The GHG Protocol is essential for SMEs seeking to measure and report their greenhouse gas emissions. It provides a standardized method for calculating Scope 1, 2, and 3 emissions, which are critical for assessing a company's environmental impact and aligning with the broader goals of the ESRS and TCFD. The GHG Protocol's alignment with the VSME ensures that SMEs can report emissions in a way that is consistent with larger entities in their supply chains.
-
-The EU Taxonomy, while primarily aimed at large enterprises, influences the broader context of climate disclosure by defining what qualifies as environmentally sustainable. It supports the ESRS and TCFD by providing a common language for assessing the sustainability of economic activities. For SMEs, the Taxonomy's influence is indirect, but its integration into the ESRS and IFRS S2 means that SMEs can contribute to the broader goal of transparency and sustainability.
+The EU Taxonomy, while primarily applicable to large entities, influences the broader context of climate disclosure by defining what activities are considered environmentally sustainable. SMEs can align their disclosures with the Taxonomy by ensuring their activities meet the technical screening criteria, which can enhance their credibility and access to green financing.
 
 ## See Also
 
@@ -32,6 +30,3 @@ The EU Taxonomy, while primarily aimed at large enterprises, influences the broa
 - [[Greenhouse Gas Protocol (GHG Protocol)]]
 - [[EU Taxonomy]]
 - [[Voluntary Sustainability Reporting Standard for SMEs (VSME)]]
-- [[Corporate Sustainability Reporting Directive (CSRD)]]
-- [[Sustainable Finance Disclosure Regulation (SFDR)]]
-- [[Corporate Sustainability Due Diligence Directive (CSDDD)]]

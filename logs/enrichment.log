@@ -249,3 +249,7 @@
 2026-12-23T16:40:34 [INFO] TAGGED VSME Basis for Conclusions.pdf → domain=['VSME']
 2026-12-23T16:40:34 [INFO] OWN_PAGE VSME Basis for Conclusions.pdf: standard → report (article longer than the merge limit)
 2026-12-23T16:54:10 [INFO] GLOSSARY_UPSERT 34 entries
+2026-12-28T11:47:48 [INFO] STYLE_APPLIED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:47:48 [INFO] TAGGED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html → domain=GHG
+2026-12-28T11:47:48 [INFO] OWN_PAGE how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: standard → report (article longer than the merge limit)
+2026-12-28T12:07:50 [WARN] GLOSSARY_SKIP how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: timed out

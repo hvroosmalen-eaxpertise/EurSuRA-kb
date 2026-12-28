@@ -2,7 +2,7 @@
 title: Catalog
 content_type: model
 generated: true
-date_updated: 2026-12-23
+date_updated: 2026-12-28
 ---
 
 # Catalog
@@ -25,15 +25,18 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 
 ## other
 
+- [Add a source](add-source.md)
 - [Glossary](glossary.md) - Alphabetical glossary of sustainability-reporting terms and abbreviations used across the knowledge base.
 - [Home](index.md) - A structured knowledge base on EU sustainability reporting for SMEs.
 - [Insights](insights/index.md) - Cross-domain synthesis pages that combine several standards around a practical question.
+- [Reports — 2004](reports/2004/index.md) - Source documents from 2004 in this knowledge base.
 - [Reports — 2024](reports/2024/index.md) - Source documents from 2024 in this knowledge base.
 - [Reports — 2025](reports/2025/index.md) - Placeholder for source documents ingested during 2025.
 - [Reports — 2026](reports/2026/index.md) - Source documents ingested into the knowledge base during 2026.
 
 ## report
 
+- [How to Calculate GHG Emissions: Scope 1, 2 and 3 Formulas (2026)](reports/2004/how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md) `GHG` - This article explains the methodologies for calculating greenhouse gas (GHG) emissions across three scopes, based on the GHG Protocol Corporate Standard. It provides formulas and data sources for Scope 1 (direct emissions), Scope 2 (indirect emissions from purchased energy), and Scope 3 (all other indirect emissions). The content aligns with recognized standards and includes emission factors from various institutions.
 - [Voluntary Sustainability Reporting Standard for Non-Listed SMEs (VSME)](reports/2024/efrag's-cover-letter-and-cost-benefit-analysis-on-vsme.md) `EFRAG, VSME` - EFRAG conducted a cost-benefit analysis for the Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME), assessing its financial and non-financial impacts on stakeholders. The analysis, prepared by Syntesia Prometeia, was submitted to the European Commission as part of EFRAG's technical advice. The VSME is a voluntary standard for SMEs not subject to the CSRD, and the report highlights the importance of cost-benefit analyses in informing sustainability reporting decisions.
 - [EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME)](reports/2024/vsme-basis-for-conclusions.md) `VSME` - The EFRAG Voluntary Sustainability Reporting Standard for non-listed SMEs (VSME) provides a simplified and standardized framework for SMEs to report on environmental, social, and governance (ESG) issues. Developed through public consultation and field testing, the standard aims to reduce reporting burdens and enhance SMEs' access to green financing. It aligns with the European Sustainability Reporting Standards (ESRS) and includes two modules to address varying levels of reporting complexity.
 - [VSME Feedback Statement](reports/2024/vsme-feedback-statement-from-the-public-consultation.md) `VSME` - EFRAG conducted a public consultation on a voluntary sustainability reporting standard for non-listed SMEs, gathering stakeholder input to inform the development of the final standard. Key themes included the need for online tools, simplifications, and adjustments to the reporting framework. The consultation received 311 online responses and 22 comment letters, highlighting concerns about complexity and the need for guidance.
@@ -45,7 +48,7 @@ Every page in this knowledge base, grouped by type. Machine-readable version: [c
 - [Circular Economy Policies of the European Union](reports/2026/analysing_european_union_circular_econom.md) `Circular-Economy, Climate` - The European Union (EU) has embraced the circular economy (CE) as a central strategy for achieving sustainable development, aiming to create a "sustainable, low-carbon, resource-efficient and competitive economy".
 - [Bold Leadership, Radical Action: What Bristol Residents Want on Climate Change](reports/2026/bold_leadership_radical_action_what_bris.md) `Climate` - Bristol residents express a strong concern about climate change, with a significant emphasis on the need for radical action and citywide leadership.
 - [Carbon Dioxide: A Fact and an Ecological Balance](reports/2026/carbon_di_oxide_a_fact_and_an_ecological.md) `Climate` - Carbon dioxide (COâ‚‚) is a naturally occurring greenhouse gas that plays a critical role in the Earth's climate system. While essential for plant growth and the natural greenhouse effect, excessive concentrations of COâ‚‚ in the atmosphere have become a significant environmental concern due to human-induced emissions.
-- [Carbon Sequestration](reports/2026/carbon_sequestration_methodology_benefit.md) `Climate` - Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (COâ‚‚), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.
+- [Carbon Sequestration](reports/2026/carbon_sequestration_methodology_benefit.md) `Climate` - Carbon sequestration is the process of capturing and storing atmospheric carbon dioxide (CO2), recognized as a key method for reducing carbon levels in the atmosphere, which is a major contributor to global warming and climate change.
 - [Collaborative Networks in Industry 4.0 and Industry 5.0](reports/2026/collaborative_networks_in_industry_4_0_a.md) `Circular-Economy` - Collaborative networks (CNs) are evolving as key enablers of industrial transformation, particularly in the context of Industry 4.0 and the emerging paradigm of Industry 5.0.
 - [Corporate Sustainability Strategies](reports/2026/corp.sust.strategies-specialissuesd_original.md) `SDG, Sustainability-Management` - Corporate sustainability strategies are essential for organizations aiming to integrate sustainability into their operations effectively. This paper explores the development of specific sustainability profiles and maturity levels to guide companies in implementing sustainable practices.
 - [Corporate Value Chain (Scope 3) Accounting and Reporting Standard](reports/2026/corporate-value-chain-accounting-reporing-standard_041613_2.md) `GHG, SDG` - The Corporate Value Chain (Scope 3) Accounting and Reporting Standard provides a framework for companies to quantify and report greenhouse gas emissions from activities along their value chains. It is part of the GHG Protocol suite, offering methodologies to assess and manage indirect emissions, which are critical for comprehensive climate action. The standard supports businesses in aligning with sustainability goals and regulatory requirements by enhancing transparency and data quality.

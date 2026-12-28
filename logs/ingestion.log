@@ -393,3 +393,10 @@
 2026-12-23T16:54:10 [INFO] DONE VSME Basis for Conclusions.pdf → vsme-basis-for-conclusions.md
 2026-12-23T19:21:08 [INFO] FINALIZE_RECONCILE 17 external links recorded
 2026-12-23T19:21:27 [ERROR] FINALIZE_ABORT strict build failed
+2026-12-28T11:13:11 [INFO] START how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:13:15 [INFO] EXTRACTED 16K chars from how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:13:19 [ERROR] FAILED how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html: ollama backend unreachable at http://localhost:11434 (wikipedia-style): [WinError 10061] Kan geen verbinding maken omdat de doelcomputer de verbinding actief heeft geweigerd
+2026-12-28T11:26:16 [INFO] START how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:26:20 [INFO] EXTRACTED 16K chars from how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html
+2026-12-28T11:47:48 [INFO] WRITTEN docs\reports\2004\how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
+2026-12-28T12:07:50 [INFO] DONE how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.html → how-to-calculate-ghg-emissions-scope-1-2-and-3-formulas-2026.md
